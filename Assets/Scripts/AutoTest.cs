@@ -59,6 +59,7 @@ public class AutoTest : MonoBehaviour
         if (System.Array.IndexOf(argv, "-boksYer") >= 0) { yield return DownTest(m); Application.Quit(); yield break; }
         if (System.Array.IndexOf(argv, "-boksYorgun") >= 0) { yield return TiredTest(m); Application.Quit(); yield break; }
         { int gi = System.Array.IndexOf(argv, "-donus"); if (gi >= 0) Fighter.GuardTurn = float.Parse(argv[gi + 1], System.Globalization.CultureInfo.InvariantCulture); }
+        { int mk = System.Array.IndexOf(argv, "-makarna"); if (mk >= 0) Fighter.MakarnaReach = float.Parse(argv[mk + 1], System.Globalization.CultureInfo.InvariantCulture); }
         if (System.Array.IndexOf(argv, "-boksArka") >= 0) { yield return BackGuardTest(m); Application.Quit(); yield break; }
         if (System.Array.IndexOf(argv, "-boksSuperDolum") >= 0) { yield return SuperFill(m); Application.Quit(); yield break; }
         if (System.Array.IndexOf(argv, "-boksTur") >= 0) { yield return MenuTour(m); yield return EndScreenTest(m); L.Dump(); Application.Quit(); yield break; }
@@ -786,7 +787,7 @@ public class AutoTest : MonoBehaviour
                 b.ResetFor(new Vector3(.7f, .95f, 0), Quaternion.Euler(0, back ? 90 : -90, 0), Twist.Normal);
                 sa.Bits = sb.Bits = Pad.None; sb.Stick = Vector3.zero; yield return new WaitForSecondsRealtime(.5f);
                 b.ResetFor(new Vector3(.7f, .95f, 0), Quaternion.Euler(0, back ? 90 : -90, 0), Twist.Normal);
-                float hp = b.Hp, g0 = b.Guard, t0 = Time.unscaledTime; bool guarded = false, dodged = false; float hitT = -1f, guardT0 = -1f;
+                float hp = b.Hp, g0 = b.Guard, t0 = Time.unscaledTime; bool guarded = false, dodged = false; float hitT = -1f, guardT0 = -1f; bool aAtk = false, aDive = false; float minGap = 9f;
                 while (Time.unscaledTime - t0 < 1.4f)
                 {
                     float t = Time.unscaledTime - t0;
@@ -795,12 +796,13 @@ public class AutoTest : MonoBehaviour
                     bool pull = !d.Contains("KAÇ") && d != "arkası dönük, dur" && (!d.Contains("başlayınca") || t > .36f) && (!d.Contains("biraz önce") || t > .2f);
                     sb.Bits = Pad.Touch | (kac ? Pad.DodgeGuard : Pad.None); sb.Stick = pull ? Vector3.right * .8f : Vector3.zero; // saldırandan uzağa (+x)
                     guarded |= b.IsGuarding; dodged |= b.Dodging;
+                    aAtk |= a.AnyAttack; aDive |= a.InDive; minGap = Mathf.Min(minGap, (a.transform.position - b.transform.position).magnitude);
                     if (b.IsGuarding && guardT0 < 0f) guardT0 = t;
                     if (hitT < 0f && (b.Hp < hp - .01f || b.Guard < g0 - .1f)) hitT = t;
                     yield return null;
                 }
                 float face = Vector3.Dot(b.transform.forward, (a.transform.position - b.transform.position).normalized);
-                rep += "\n  " + hit.Item1 + " / " + d + ": hasar=" + (hp - b.Hp).ToString("0.0") + " korundu=" + guarded + (b.Guard < g0 - .1f ? " blok" : "") + " yüzü saldırana=" + (face > .5f) + (dodged ? " KAÇTI" : "") + " gard@" + guardT0.ToString("0.00") + " vuruş@" + hitT.ToString("0.00");
+                rep += "\n  " + hit.Item1 + " / " + d + (aDive ? " [TUTMA]" : "") + (aAtk ? "" : " [vurmadı]") + " yakın=" + minGap.ToString("0.00") + ": hasar=" + (hp - b.Hp).ToString("0.0") + " korundu=" + guarded + (b.Guard < g0 - .1f ? " blok" : "") + " yüzü saldırana=" + (face > .5f) + (dodged ? " KAÇTI" : "") + " gard@" + guardT0.ToString("0.00") + " vuruş@" + hitT.ToString("0.00");
             }
         // Rakip boştayken geri çek: dönüp yürümeli (korunmamalı)
         b.Seats[0].HumanSlot = 1; // oyuncu gibi dönsün

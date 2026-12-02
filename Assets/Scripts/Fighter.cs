@@ -654,7 +654,9 @@ public partial class Fighter : MonoBehaviour
         l.Move = force ?? (trip ? (arm ? Move.DonenYumruk : Move.Celme) : arm ? (heavy ? Move.KocaYumruk : Move.Yumruk) : heavy ? Move.DonenTekme : air ? Move.UcanTekme : Move.Tekme);
         if (force != null) heavy = force == Move.KocaYumruk || force == Move.DonenTekme;
         float big = match.Twist == Twist.DevEldiven ? 1.25f : 1f;
-        float longer = match.Twist == Twist.MakarnaKol ? 1.7f : 1f;
+        // düz yumruk ve tekme hep makarna gibi uzar (UZUN MAKARNA rauntundaki gibi); ağır, dönen ve kombo vuruşları değişmez
+        bool plain = force == null && (l.Move == Move.Yumruk || l.Move == Move.Tekme);
+        float longer = match.Twist == Twist.MakarnaKol || plain ? MakarnaReach : 1f;
         l.Heavy = heavy || l.Move == Move.UcanTekme || l.Move == Move.DonenYumruk; l.FullCharge = charge; l.Connected = false; l.Hit.Clear();
         l.Air = airSpin && l.Move == Move.DonenTekme;
         float reach = 1.25f, len = .42f, dmg = tune.punchDamage, kn = tune.punchKnock, lunge = 3.2f;
@@ -1125,6 +1127,7 @@ public partial class Fighter : MonoBehaviour
     public void TrainHeal() { Hp = MaxHp; }
     /// Süper zor dolar: maçta kişi başı ortalama 1, en çok 2 kez (bot maçlarında ölçüldü).
     public static float SuperFill = .26f; // .17 çok yavaştı
+    public static float MakarnaReach = 1.7f; // düz yumruk/tekme makarna kol uzaması
     public static float GuardTurn = 600f; // arkaya dönüş hızı (derece/sn)
     public void GainSuper(float v) { if (!KnockedOut) Super = spent ? 0f : Mathf.Min(100f, Super + v * (v > 0f ? SuperFill * Kit.SuperGain * SuperMul * (V(Upgrades.Up.Super) >= 4 ? 1.3f : V(Upgrades.Up.Super) >= 2 ? 1.15f : 1f) : 1f)); }
     public float DrainSuper(float v) { float t = Mathf.Min(Super, v); Super -= t; return t; }
