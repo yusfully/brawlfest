@@ -1,0 +1,18 @@
+Library/
+Temp/
+Logs/
+obj/
+Build/
+UserSettings/
+*.csproj
+*.sln
+Captures/
+MemoryCaptures/
+.vs/
+.idea/
+.DS_Store
+*.dmg
+# Unity Asset Store kurulum paketleri (100 MB'tan büyük, projede gerekmez)
+*.unitypackage
+# testlerin yanlışlıkla bıraktığı boş dosyalar
+/-boks*

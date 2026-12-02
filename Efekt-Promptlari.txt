@@ -1,0 +1,62 @@
+DAYAK FESTIVALI - EFEKT PROMPTLARI
+Her satir ayri bir efekt. ElevenLabs Sound Effects'e tek tek yapistir (sure 0.5-2 sn).
+
+1 Yumruk:
+punchy cartoon punch impact, meaty thud with snappy slap, fighting game hit, short
+
+2 Tekme:
+heavy cartoon kick impact, deep body thump with whoosh, fighting game, short
+
+3 Agir vurus:
+massive heavy punch impact, bass boom, crunchy smack, fighting game, short
+
+4 Blok / gard:
+boxing glove block, muffled padded thud, defensive parry, short
+
+5 Savrulma:
+fast swing whoosh, air swipe, quick punch miss, short
+
+6 Ziplama:
+cartoon boing spring bounce, playful, short
+
+7 Altin / odul:
+bright coin ding, reward chime, sparkly, short
+
+8 Raunt zili:
+boxing ring bell ding ding, arena, clear
+
+9 Kayma:
+cartoon slip on banana peel, squeaky skid, funny
+
+10 Ezilme / yapisma:
+wet cartoon splat, gooey squish, funny
+
+11 Gicirti:
+rubber toy squeak, cartoon, short
+
+12 Nakavt:
+big knockout impact, slow motion heavy punch, crowd gasp, dramatic boom
+
+13 Kombo:
+rapid combo punch flurry, three quick hits, fighting game
+
+14 Pop:
+cartoon pop burst, bubble pop, punchy, short
+
+15 Super baslangici:
+super move charge up, rising energy whoosh into power burst, anime fighting game
+
+16 Tuzak patlamasi:
+cartoon bomb explosion, comic boom with debris, short
+
+17 Elektrik:
+electric zap shock, crackling lightning hit, short
+
+18 Ates:
+fire whoosh burst, flame blast, short
+
+19 Kalabalik:
+arena crowd cheering and applauding, excited, loopable
+
+20 Yumurta kirilma:
+egg crack then magical sparkle reveal, reward, short

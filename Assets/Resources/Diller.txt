@@ -1,0 +1,1284 @@
+## tr	en	zh	ja	de	es	pt	ru	fr	it
+Kovboy Patates	Cowboy Potato	牛仔土豆	カウボーイポテト	Cowboy-Kartoffel	Papa Vaquera	Batata Caubói	Картошка-ковбой	Patate Cowboy	Patata Cowboy
+Uzun kol: menzil +%#	Long arms: reach +#%	长臂：范围 +#%	長い腕：リーチ +#%	Lange Arme: Reichweite +#%	Brazos largos: alcance +#%	Braços longos: alcance +#%	Длинные руки: дальность +#%	Bras longs : portée +#%	Braccia lunghe: portata +#%
+KEMENT	LASSO	套索	投げ縄	LASSO	LAZO	LAÇO	ЛАССО	LASSO	LAZO
+Meksikalı Turşu	Mexican Pickle	墨西哥酸黄瓜	メキシカンピクルス	Mexikanische Gurke	Pepinillo Mexicano	Picles Mexicano	Мексиканский огурчик	Cornichon Mexicain	Cetriolino Messicano
+Minik ve çok hızlı: hız +%#, can -%#	Tiny and very fast: speed +#%, HP -#%	小巧极快：速度 +#%，生命 -#%	小さくて超速い：速度 +#%、体力 -#%	Winzig und sehr schnell: Tempo +#%, LP -#%	Diminuto y muy rápido: velocidad +#%, vida -#%	Minúsculo e muito rápido: velocidade +#%, vida -#%	Крошечный и очень быстрый: скорость +#%, здоровье -#%	Minuscule et très rapide : vitesse +#%, PV -#%	Minuscolo e velocissimo: velocità +#%, vita -#%
+EJDER NEFESİ	DRAGON BREATH	龙之吐息	ドラゴンブレス	DRACHENATEM	ALIENTO DE DRAGÓN	BAFO DE DRAGÃO	ДЫХАНИЕ ДРАКОНА	SOUFFLE DU DRAGON	SOFFIO DEL DRAGO
+Basketçi Domates	Baller Tomato	篮球番茄	バスケトマト	Basketball-Tomate	Tomate Basquetbolista	Tomate Jogador de Basquete	Помидор-баскетболист	Tomate Basketteuse	Pomodoro Cestista
+Yüksek zıplama, menzil +%#	High jump, reach +#%	高跳，范围 +#%	高いジャンプ、リーチ +#%	Hoher Sprung, Reichweite +#%	Salto alto, alcance +#%	Pulo alto, alcance +#%	Высокий прыжок, дальность +#%	Grand saut, portée +#%	Salto alto, portata +#%
+SMAÇ	SLAM DUNK	扣篮	ダンク	SLAM DUNK	MATE	ENTERRADA	СЛЭМ-ДАНК	SMASH	SCHIACCIATA
+Asker Limon	Soldier Lemon	士兵柠檬	兵隊レモン	Soldaten-Zitrone	Limón Soldado	Limão Soldado	Лимон-солдат	Citron Soldat	Limone Soldato
+Sağlam gard +%#	Solid guard +#%	坚固防御 +#%	鉄壁ガード +#%	Starke Deckung +#%	Guardia sólida +#%	Guarda sólida +#%	Крепкая защита +#%	Garde solide +#%	Guardia solida +#%
+BOMBA YAĞMURU	BOMB RAIN	炸弹雨	ボムの雨	BOMBENREGEN	LLUVIA DE BOMBAS	CHUVA DE BOMBAS	БОМБОВЫЙ ДОЖДЬ	PLUIE DE BOMBES	PIOGGIA DI BOMBE
+Çöl Beyi Yumurta	Desert Lord Egg	沙漠之王鸡蛋	砂漠の王エッグ	Wüstenfürst-Ei	Huevo Señor del Desierto	Ovo Senhor do Deserto	Яйцо-повелитель пустыни	Œuf Seigneur du Désert	Uovo Signore del Deserto
+İri ve dayanıklı: can +%#, yavaş	Big and tough: HP +#%, slow	高大耐打：生命 +#%，较慢	大きくタフ：体力 +#%、遅い	Groß und zäh: LP +#%, langsam	Grande y resistente: vida +#%, lento	Grande e resistente: vida +#%, lento	Большой и крепкий: здоровье +#%, медленный	Grand et costaud : PV +#%, lent	Grosso e resistente: vita +#%, lento
+KUM HORTUMU	SAND TWISTER	沙尘龙卷	砂の竜巻	SANDHOSE	TORNADO DE ARENA	TORNADO DE AREIA	ПЕСЧАНЫЙ СМЕРЧ	TORNADE DE SABLE	TROMBA DI SABBIA
+Aşçı Kaşar	Chef Cheddar	厨师奶酪	シェフチーズ	Koch-Käse	Queso Chef	Queijo Chef	Сыр-повар	Fromage Chef	Formaggio Chef
+Cam top: vuruş +%#, can -%#	Glass cannon: hit +#%, HP -#%	玻璃大炮：攻击 +#%，生命 -#%	ガラスの大砲：攻撃 +#%、体力 -#%	Glaskanone: Schlag +#%, LP -#%	Cañón de cristal: golpe +#%, vida -#%	Canhão de vidro: golpe +#%, vida -#%	Стеклянная пушка: удар +#%, здоровье -#%	Canon de verre : frappe +#%, PV -#%	Cannone di vetro: colpo +#%, vita -#%
+DEV TOST	GIANT TOAST	巨型吐司	巨大トースト	RIESENTOAST	TOSTADA GIGANTE	TORRADA GIGANTE	ГИГАНТСКИЙ ТОСТ	TOAST GÉANT	TOAST GIGANTE
+Astronot Patlıcan	Astronaut Eggplant	宇航员茄子	宇宙飛行士ナス	Astronauten-Aubergine	Berenjena Astronauta	Berinjela Astronauta	Баклажан-астронавт	Aubergine Astronaute	Melanzana Astronauta
+Ufak ve uçarı: hız +%#, süzülür ama kolay savrulur	Small and floaty: speed +#%, glides but gets knocked away easily	小巧轻盈：速度 +#%，会滑翔但易被击飞	小さくふわふわ：速度 +#%、滑空するが飛ばされやすい	Klein und leicht: Tempo +#%, gleitet, fliegt aber leicht weg	Pequeño y ligero: velocidad +#%, planea pero sale volando fácil	Pequeno e leve: velocidade +#%, plana mas voa fácil	Маленький и лёгкий: скорость +#%, парит, но легко отлетает	Petit et léger : vitesse +#%, plane mais s'envole facilement	Piccolo e leggero: velocità +#%, plana ma vola via facilmente
+UFO KAÇIRMASI	UFO ABDUCTION	UFO绑架	UFOさらい	UFO-ENTFÜHRUNG	ABDUCCIÓN OVNI	ABDUÇÃO ÓVNI	ПОХИЩЕНИЕ НЛО	ENLÈVEMENT OVNI	RAPIMENTO UFO
+Viking Tofu	Viking Tofu	维京豆腐	バイキング豆腐	Wikinger-Tofu	Tofu Vikingo	Tofu Viking	Тофу-викинг	Tofu Viking	Tofu Vichingo
+İri ve güçlü: vuruş +%#, can +%#, yavaş	Big and strong: hit +#%, HP +#%, slow	高大强壮：攻击 +#%，生命 +#%，较慢	大きく強い：攻撃 +#%、体力 +#%、遅い	Groß und stark: Schlag +#%, LP +#%, langsam	Grande y fuerte: golpe +#%, vida +#%, lento	Grande e forte: golpe +#%, vida +#%, lento	Большой и сильный: удар +#%, здоровье +#%, медленный	Grand et fort : frappe +#%, PV +#%, lent	Grosso e forte: colpo +#%, vita +#%, lento
+VİKİNG GEMİSİ	VIKING SHIP	维京战船	バイキング船	WIKINGERSCHIFF	BARCO VIKINGO	NAVIO VIKING	КОРАБЛЬ ВИКИНГОВ	DRAKKAR VIKING	NAVE VICHINGA
+Ninja Zeytin	Ninja Olive	忍者橄榄	忍者オリーブ	Ninja-Olive	Aceituna Ninja	Azeitona Ninja	Оливка-ниндзя	Olive Ninja	Oliva Ninja
+Küçük gölge: hız +%#, iki kat kaçar, can -%#	Little shadow: speed +#%, double dodge, HP -#%	小小影子：速度 +#%，双倍闪避，生命 -#%	小さな影：速度 +#%、回避2倍、体力 -#%	Kleiner Schatten: Tempo +#%, doppeltes Ausweichen, LP -#%	Pequeña sombra: velocidad +#%, esquiva doble, vida -#%	Pequena sombra: velocidade +#%, esquiva dupla, vida -#%	Маленькая тень: скорость +#%, двойное уклонение, здоровье -#%	Petite ombre : vitesse +#%, double esquive, PV -#%	Piccola ombra: velocità +#%, doppia schivata, vita -#%
+BİN KESİK	THOUSAND CUTS	千刀斩	千の斬撃	TAUSEND SCHNITTE	MIL CORTES	MIL CORTES	ТЫСЯЧА ПОРЕЗОВ	MILLE ENTAILLES	MILLE TAGLI
+Korsan Muz	Pirate Banana	海盗香蕉	海賊バナナ	Piraten-Banane	Plátano Pirata	Banana Pirata	Банан-пират	Banane Pirate	Banana Pirata
+Minik ve hızlı: hız +%#, can -%#, muz kabuğu bırakır	Tiny and fast: speed +#%, HP -#%, drops banana peels	小巧快速：速度 +#%，生命 -#%，会丢香蕉皮	小さく速い：速度 +#%、体力 -#%、バナナの皮を落とす	Winzig und schnell: Tempo +#%, LP -#%, lässt Bananenschalen fallen	Diminuto y rápido: velocidad +#%, vida -#%, suelta cáscaras	Minúsculo e rápido: velocidade +#%, vida -#%, solta cascas	Крошечный и быстрый: скорость +#%, здоровье -#%, бросает кожуру	Minuscule et rapide : vitesse +#%, PV -#%, lâche des peaux de banane	Minuscolo e veloce: velocità +#%, vita -#%, lascia bucce
+İNSAN TOPU	HUMAN CANNONBALL	人肉炮弹	人間大砲	MENSCHLICHE KANONENKUGEL	BALA HUMANA	BALA HUMANA	ЖИВОЕ ЯДРО	HOMME-CANON	PALLA DI CANNONE UMANA
+DJ Mantar	DJ Mushroom	DJ蘑菇	DJキノコ	DJ Pilz	DJ Champiñón	DJ Cogumelo	Диджей Гриб	DJ Champignon	DJ Fungo
+Süperi %# hızlı dolar	Super charges #% faster	大招充能快 #%	スーパーが #% 速くたまる	Super lädt #% schneller	El súper carga #% más rápido	O super carrega #% mais rápido	Супер заряжается на #% быстрее	Le super se charge #% plus vite	Il super si carica il #% più veloce
+ZORLA DANS	FORCED DANCE	强制跳舞	強制ダンス	ZWANGSTANZ	BAILE FORZADO	DANÇA FORÇADA	ПРИНУДИТЕЛЬНЫЙ ТАНЕЦ	DANSE FORCÉE	BALLO FORZATO
+Doktor Brokoli	Doctor Broccoli	西兰花医生	ドクターブロッコリー	Doktor Brokkoli	Doctor Brócoli	Doutor Brócolis	Доктор Брокколи	Docteur Brocoli	Dottor Broccolo
+Yavaş yavaş iyileşir, vuruşu biraz zayıf	Slowly heals, slightly weaker hits	缓慢回血，攻击略弱	じわじわ回復、攻撃はやや弱い	Heilt langsam, schlägt etwas schwächer	Se cura poco a poco, golpea un poco más flojo	Cura aos poucos, golpe um pouco mais fraco	Медленно лечится, бьёт чуть слабее	Se soigne lentement, frappe un peu moins fort	Si cura lentamente, colpi un po' più deboli
+DEV İĞNE	GIANT NEEDLE	巨型针筒	巨大注射	RIESENSPRITZE	AGUJA GIGANTE	AGULHA GIGANTE	ГИГАНТСКИЙ УКОЛ	AIGUILLE GÉANTE	SIRINGA GIGANTE
+Sumo Karpuz	Sumo Watermelon	相扑西瓜	スモウスイカ	Sumo-Melone	Sandía Sumo	Melancia Sumô	Арбуз-сумоист	Pastèque Sumo	Anguria Sumo
+DEV: can +%#, vuruş +%#, çok yavaş, savrulmaz	GIANT: HP +#%, hit +#%, very slow, can't be knocked away	巨人：生命 +#%，攻击 +#%，很慢，不会被击飞	巨体：体力 +#%、攻撃 +#%、とても遅い、飛ばされない	RIESE: LP +#%, Schlag +#%, sehr langsam, unverrückbar	GIGANTE: vida +#%, golpe +#%, muy lento, no sale volando	GIGANTE: vida +#%, golpe +#%, muito lento, não voa	ГИГАНТ: здоровье +#%, удар +#%, очень медленный, не отлетает	GÉANT : PV +#%, frappe +#%, très lent, inébranlable	GIGANTE: vita +#%, colpo +#%, lentissimo, non vola via
+GÖBEK BOMBASI	BELLY BOMB	肚皮炸弹	おなかボム	BAUCHBOMBE	BOMBA DE PANZA	BOMBA DE BARRIGA	БОМБА ПУЗОМ	BOMBE DE BIDON	BOMBA DI PANCIA
+Terlikli Teyze Lahana	Slipper Auntie Cabbage	拖鞋阿姨卷心菜	スリッパおばさんキャベツ	Pantoffel-Tante Kohl	Tía Repollo de Chancla	Tia Repolho do Chinelo	Тётушка Капуста с тапком	Tata Chou à la Pantoufle	Zia Cavolo con la Ciabatta
+Terlik sert: vuruş +%#, parry iki kat	Hard slipper: hit +#%, double parry	拖鞋超硬：攻击 +#%，双倍格挡反击	硬いスリッパ：攻撃 +#%、パリィ2倍	Harter Pantoffel: Schlag +#%, doppelte Parade	Chancla dura: golpe +#%, parada doble	Chinelo duro: golpe +#%, aparada dupla	Жёсткий тапок: удар +#%, двойное парирование	Pantoufle dure : frappe +#%, parade doublée	Ciabatta dura: colpo +#%, parata doppia
+TERLİK YAĞMURU	SLIPPER STORM	拖鞋雨	スリッパの雨	PANTOFFELREGEN	LLUVIA DE CHANCLAS	CHUVA DE CHINELOS	ДОЖДЬ ИЗ ТАПОК	PLUIE DE PANTOUFLES	PIOGGIA DI CIABATTE
+Dönerci Biber	Kebab Pepper	烤肉辣椒	ケバブペッパー	Döner-Paprika	Pimiento Kebab	Pimentão do Kebab	Перец-шаурмист	Poivron Kebab	Peperone Kebab
+Dönen vuruşları uzun: +%#	Longer spinning hits: +#%	旋转攻击更远：+#%	回転攻撃が長い：+#%	Längere Drehschläge: +#%	Golpes giratorios más largos: +#%	Golpes giratórios mais longos: +#%	Длинные круговые удары: +#%	Coups tournants plus longs : +#%	Colpi rotanti più lunghi: +#%
+DEV DÖNER	GIANT KEBAB	巨型烤肉	巨大ケバブ	RIESENDÖNER	KEBAB GIGANTE	KEBAB GIGANTE	ГИГАНТСКАЯ ШАУРМА	KEBAB GÉANT	KEBAB GIGANTE
+Kral Ananas	King Pineapple	菠萝国王	キングパイナップル	König Ananas	Rey Piña	Rei Abacaxi	Король Ананас	Roi Ananas	Re Ananas
+Dikenli: hasarın %#'i vurana döner, can +%#	Spiky: #% of damage reflects back, HP +#%	带刺：反弹 #% 伤害，生命 +#%	トゲトゲ：ダメージの #% を反射、体力 +#%	Stachelig: #% Schaden wird zurückgeworfen, LP +#%	Espinoso: devuelve el #% del daño, vida +#%	Espinhoso: devolve #% do dano, vida +#%	Колючий: #% урона возвращается, здоровье +#%	Épineux : renvoie #% des dégâts, PV +#%	Spinoso: rimanda il #% dei danni, vita +#%
+KRAL MÜHRÜ	ROYAL SEAL	国王印玺	王の紋章	KÖNIGSSIEGEL	SELLO REAL	SELO REAL	КОРОЛЕВСКАЯ ПЕЧАТЬ	SCEAU ROYAL	SIGILLO REALE
+Rockçı Havuç	Rocker Carrot	摇滚胡萝卜	ロッカーニンジン	Rocker-Karotte	Zanahoria Rockera	Cenoura Roqueira	Морковка-рокер	Carotte Rockeuse	Carota Rocker
+Cam top: vuruş +%#, can -%#	Glass cannon: hit +#%, HP -#%	玻璃大炮：攻击 +#%，生命 -#%	ガラスの大砲：攻撃 +#%、体力 -#%	Glaskanone: Schlag +#%, LP -#%	Cañón de cristal: golpe +#%, vida -#%	Canhão de vidro: golpe +#%, vida -#%	Стеклянная пушка: удар +#%, здоровье -#%	Canon de verre : frappe +#%, PV -#%	Cannone di vetro: colpo +#%, vita -#%
+GİTAR SOLOSU	GUITAR SOLO	吉他独奏	ギターソロ	GITARRENSOLO	SOLO DE GUITARRA	SOLO DE GUITARRA	ГИТАРНОЕ СОЛО	SOLO DE GUITARE	ASSOLO DI CHITARRA
+Futbolcu Köfte	Footballer Meatball	足球肉丸	サッカーミートボール	Fußballer-Frikadelle	Albóndiga Futbolista	Almôndega Jogadora	Котлета-футболист	Boulette Footballeuse	Polpetta Calciatrice
+Hızlı ayak: hız +%#, çabuk kaçar	Quick feet: speed +#%, fast dodge	快脚：速度 +#%，闪避快	俊足：速度 +#%、すばやく回避	Flinke Füße: Tempo +#%, schnelles Ausweichen	Pies rápidos: velocidad +#%, esquiva rápida	Pés rápidos: velocidade +#%, esquiva rápida	Быстрые ноги: скорость +#%, быстрое уклонение	Pieds rapides : vitesse +#%, esquive rapide	Piedi veloci: velocità +#%, schivata rapida
+RÖVEŞATA	BICYCLE KICK	倒挂金钩	オーバーヘッド	FALLRÜCKZIEHER	CHILENA	BICICLETA	ПЕРЕВОРОТ	RETOURNÉ	ROVESCIATA
+Büyücü Sarımsak	Wizard Garlic	巫师大蒜	魔法使いニンニク	Zauberer-Knoblauch	Ajo Mago	Alho Mago	Чеснок-волшебник	Ail Sorcier	Aglio Mago
+Büyülü: gard +%#, süper %# hızlı, can -%#	Magical: guard +#%, super #% faster, HP -#%	魔法：防御 +#%，大招快 #%，生命 -#%	魔法：ガード +#%、スーパー #% 速い、体力 -#%	Magisch: Deckung +#%, Super #% schneller, LP -#%	Mágico: guardia +#%, súper #% más rápido, vida -#%	Mágico: guarda +#%, super #% mais rápido, vida -#%	Магический: защита +#%, супер на #% быстрее, здоровье -#%	Magique : garde +#%, super #% plus rapide, PV -#%	Magico: guardia +#%, super #% più veloce, vita -#%
+ŞİMŞEK BÜYÜSÜ	LIGHTNING SPELL	闪电魔法	雷の呪文	BLITZZAUBER	HECHIZO RELÁMPAGO	FEITIÇO DE RAIO	ЗАКЛИНАНИЕ МОЛНИИ	SORT DE FOUDRE	INCANTESIMO FULMINE
+Tenisçi Turp	Tennis Radish	网球萝卜	テニス大根	Tennis-Rettich	Rábano Tenista	Rabanete Tenista	Редиска-теннисист	Radis Tennisman	Ravanello Tennista
+Çevik: hız +%#, menzil +%#, can -%#	Agile: speed +#%, reach +#%, HP -#%	敏捷：速度 +#%，范围 +#%，生命 -#%	身軽：速度 +#%、リーチ +#%、体力 -#%	Wendig: Tempo +#%, Reichweite +#%, LP -#%	Ágil: velocidad +#%, alcance +#%, vida -#%	Ágil: velocidade +#%, alcance +#%, vida -#%	Ловкий: скорость +#%, дальность +#%, здоровье -#%	Agile : vitesse +#%, portée +#%, PV -#%	Agile: velocità +#%, portata +#%, vita -#%
+AS SERVİSİ	ACE SERVE	发球得分	サービスエース	ASS-AUFSCHLAG	SAQUE DIRECTO	SAQUE ACE	ЭЙС	SERVICE GAGNANT	ACE
+Sersem Üzüm	Dizzy Grape	晕头葡萄	フラフラブドウ	Schwindel-Traube	Uva Mareada	Uva Tonta	Ошалелый Виноград	Raisin Étourdi	Uva Stordita
+Sallanır: kaçışı # kat hızlı, can +%#, hız -%#	Wobbly: dodge #x faster, HP +#%, speed -#%	摇摇晃晃：闪避快 # 倍，生命 +#%，速度 -#%	ふらふら：回避 # 倍速、体力 +#%、速度 -#%	Wackelig: #x schneller ausweichen, LP +#%, Tempo -#%	Tambaleante: esquiva #x más rápido, vida +#%, velocidad -#%	Cambaleante: esquiva #x mais rápido, vida +#%, velocidade -#%	Шатается: уклонение в # раза быстрее, здоровье +#%, скорость -#%	Titubant : esquive #x plus rapide, PV +#%, vitesse -#%	Barcollante: schivata #x più veloce, vita +#%, velocità -#%
+SERSEM YUMRUK	DIZZY FIST	醉拳	フラフラ拳	TAUMELFAUST	PUÑO MAREADO	PUNHO TONTO	ШАТКИЙ КУЛАК	POING ÉTOURDI	PUGNO STORDITO
+Şişko Nohut	Chubby Chickpea	胖鹰嘴豆	ぽっちゃりひよこ豆	Pummel-Kichererbse	Garbanzo Gordito	Grão-de-Bico Gordinho	Пухлый Нут	Pois Chiche Dodu	Cece Paffuto
+Tombul: can +%#, ağır vurur +%#, hız -%#	Chubby: HP +#%, hits harder +#%, speed -#%	胖嘟嘟：生命 +#%，攻击更重 +#%，速度 -#%	ぽっちゃり：体力 +#%、重い一撃 +#%、速度 -#%	Pummelig: LP +#%, schlägt härter +#%, Tempo -#%	Gordito: vida +#%, golpea más fuerte +#%, velocidad -#%	Gordinho: vida +#%, bate mais forte +#%, velocidade -#%	Пухлый: здоровье +#%, бьёт сильнее +#%, скорость -#%	Dodu : PV +#%, frappe plus fort +#%, vitesse -#%	Paffuto: vita +#%, colpisce più forte +#%, velocità -#%
+GAZ BOMBASI	GAS BOMB	毒气炸弹	ガスボム	GASBOMBE	BOMBA DE GAS	BOMBA DE GÁS	ГАЗОВАЯ БОМБА	BOMBE À GAZ	BOMBA A GAS
+Gen Z Çikolata	Gen Z Chocolate	Z世代巧克力	Z世代チョコ	Gen-Z-Schokolade	Chocolate Gen Z	Chocolate Geração Z	Шоколадка зумер	Chocolat Gen Z	Cioccolato Gen Z
+Viral: süper %# hızlı dolar, hız +%#, can -%#	Viral: super charges #% faster, speed +#%, HP -#%	爆红：大招充能快 #%，速度 +#%，生命 -#%	バズり：スーパー #% 速くたまる、速度 +#%、体力 -#%	Viral: Super lädt #% schneller, Tempo +#%, LP -#%	Viral: súper carga #% más rápido, velocidad +#%, vida -#%	Viral: super carrega #% mais rápido, velocidade +#%, vida -#%	Вирусный: супер на #% быстрее, скорость +#%, здоровье -#%	Viral : super #% plus rapide, vitesse +#%, PV -#%	Virale: super #% più veloce, velocità +#%, vita -#%
+CANLI YAYIN	LIVE STREAM	直播	生配信	LIVESTREAM	DIRECTO	LIVE	ПРЯМОЙ ЭФИР	LIVE	DIRETTA
+CAM TOP	GLASS CANNON	玻璃大炮	ガラスの大砲	GLASKANONE	CAÑÓN DE CRISTAL	CANHÃO DE VIDRO	СТЕКЛЯННАЯ ПУШКА	CANON DE VERRE	CANNONE DI VETRO
+DEV	GIANT	巨人	巨体	RIESE	GIGANTE	GIGANTE	ГИГАНТ	GÉANT	GIGANTE
+HIZLI	FAST	快速	スピード	SCHNELL	RÁPIDO	RÁPIDO	БЫСТРЫЙ	RAPIDE	VELOCE
+SAVUNMACI	DEFENDER	防守	ディフェンダー	VERTEIDIGER	DEFENSOR	DEFENSOR	ЗАЩИТНИК	DÉFENSEUR	DIFENSORE
+DENGELİ	BALANCED	均衡	バランス	AUSGEWOGEN	EQUILIBRADO	EQUILIBRADO	СБАЛАНСИРОВАННЫЙ	ÉQUILIBRÉ	EQUILIBRATO
+GÜMMM!	BOOOM!	轰！	ドーン！	BUMMM!	¡BUUUM!	BUUUM!	БУМММ!	BOUM !	BUUUM!
+DÖNEN YUMRUK	SPINNING PUNCH	旋转拳	回転パンチ	DREHSCHLAG	PUÑO GIRATORIO	SOCO GIRATÓRIO	УДАР С РАЗВОРОТА	COUP DE POING TOURNANT	PUGNO ROTANTE
+DÖNEN TEKME	SPINNING KICK	旋风腿	回し蹴り	DREHKICK	PATADA GIRATORIA	CHUTE GIRATÓRIO	УДАР НОГОЙ С РАЗВОРОТА	COUP DE PIED RETOURNÉ	CALCIO ROTANTE
+ÖZEL TUTUŞ	SPECIAL GRAB	特殊擒拿	特殊つかみ	SPEZIALGRIFF	AGARRE ESPECIAL	AGARRÃO ESPECIAL	ОСОБЫЙ ЗАХВАТ	PRISE SPÉCIALE	PRESA SPECIALE
+FIRLAT	THROW	投掷	投げる	WERFEN	LANZAR	ARREMESSAR	БРОСОК	LANCER	LANCIA
+ÇELME	TRIP	绊腿	足払い	BEINSTELLEN	ZANCADILLA	RASTEIRA	ПОДНОЖКА	CROCHE-PIED	SGAMBETTO
+ÖZEL VURUŞ	SPECIAL HIT	特殊攻击	特殊攻撃	SPEZIALSCHLAG	GOLPE ESPECIAL	GOLPE ESPECIAL	ОСОБЫЙ УДАР	COUP SPÉCIAL	COLPO SPECIALE
+ATIŞ	SHOT	射击	ショット	SCHUSS	DISPARO	TIRO	ВЫСТРЕЛ	TIR	TIRO
+TUZAK	TRAP	陷阱	トラップ	FALLE	TRAMPA	ARMADILHA	ЛОВУШКА	PIÈGE	TRAPPOLA
+DALIŞ	DIVE	俯冲	ダイブ	SPRUNG	PLANCHA	MERGULHO	НЫРОК	PLONGEON	TUFFO
+UÇAN TEKME	FLYING KICK	飞踢	飛び蹴り	FLUGKICK	PATADA VOLADORA	VOADORA	УДАР В ПРЫЖКЕ	COUP DE PIED SAUTÉ	CALCIO VOLANTE
+KOMBO TEKME	KICK COMBO	连环踢	キックコンボ	KICK-KOMBO	COMBO DE PATADAS	COMBO DE CHUTES	КОМБО НОГАМИ	COMBO DE COUPS DE PIED	COMBO DI CALCI
+KOMBO YUMRUK	PUNCH COMBO	连环拳	パンチコンボ	SCHLAG-KOMBO	COMBO DE PUÑOS	COMBO DE SOCOS	КОМБО РУКАМИ	COMBO DE POINGS	COMBO DI PUGNI
+APARKAT	UPPERCUT	上勾拳	アッパーカット	AUFWÄRTSHAKEN	GANCHO ASCENDENTE	GANCHO	АППЕРКОТ	UPPERCUT	MONTANTE
+KOCA YUMRUK	BIG PUNCH	重拳	ビッグパンチ	MEGASCHLAG	PUÑETAZO	SOCÃO	МОЩНЫЙ УДАР	GROS COUP	PUGNO POTENTE
+Sol Kol	Left Arm	左臂	左腕	Linker Arm	Brazo izquierdo	Braço esquerdo	Левая рука	Bras gauche	Braccio sinistro
+Sağ Kol	Right Arm	右臂	右腕	Rechter Arm	Brazo derecho	Braço direito	Правая рука	Bras droit	Braccio destro
+Sol Bacak	Left Leg	左腿	左脚	Linkes Bein	Pierna izquierda	Perna esquerda	Левая нога	Jambe gauche	Gamba sinistra
+Sağ Bacak	Right Leg	右腿	右脚	Rechtes Bein	Pierna derecha	Perna direita	Правая нога	Jambe droite	Gamba destra
+DEV ELDİVENLER!	GIANT GLOVES!	巨型拳套！	巨大グローブ！	RIESENHANDSCHUHE!	¡GUANTES GIGANTES!	LUVAS GIGANTES!	ГИГАНТСКИЕ ПЕРЧАТКИ!	GANTS GÉANTS !	GUANTONI GIGANTI!
+AY YERÇEKİMİ!	MOON GRAVITY!	月球重力！	月の重力！	MONDSCHWERKRAFT!	¡GRAVEDAD LUNAR!	GRAVIDADE LUNAR!	ЛУННАЯ ГРАВИТАЦИЯ!	GRAVITÉ LUNAIRE !	GRAVITÀ LUNARE!
+BUZ PİSTİ!	ICE RINK!	溜冰场！	アイスリンク！	EISBAHN!	¡PISTA DE HIELO!	PISTA DE GELO!	КАТОК!	PATINOIRE !	PISTA DI GHIACCIO!
+LASTİK KAFES!	RUBBER CAGE!	橡胶笼！	ゴムのケージ！	GUMMIKÄFIG!	¡JAULA DE GOMA!	JAULA DE BORRACHA!	РЕЗИНОВАЯ КЛЕТКА!	CAGE EN CAOUTCHOUC !	GABBIA DI GOMMA!
+UZUN MAKARNA!	NOODLE ARMS!	面条手臂！	ヌードル腕！	NUDELARME!	¡BRAZOS DE FIDEO!	BRAÇOS DE MACARRÃO!	РУКИ-МАКАРОНЫ!	BRAS SPAGHETTI !	BRACCIA DI SPAGHETTI!
+UZUVLAR KARIŞTI!	LIMBS MIXED UP!	四肢错乱！	手足がごちゃまぜ！	GLIEDER VERTAUSCHT!	¡EXTREMIDADES CAMBIADAS!	MEMBROS TROCADOS!	КОНЕЧНОСТИ ПЕРЕПУТАЛИСЬ!	MEMBRES MÉLANGÉS !	ARTI SCAMBIATI!
+KLASİK RAUNT	CLASSIC ROUND	经典回合	クラシックラウンド	KLASSISCHE RUNDE	RONDA CLÁSICA	ROUND CLÁSSICO	КЛАССИЧЕСКИЙ РАУНД	ROUND CLASSIQUE	ROUND CLASSICO
+Hareket	Move	移动	移動	Bewegen	Moverse	Mover	Движение	Déplacement	Movimento
+Vuruş (kol / bacak)	Hit (arm / leg)	攻击（手 / 脚）	攻撃（腕 / 脚）	Schlag (Arm / Bein)	Golpe (brazo / pierna)	Golpe (braço / perna)	Удар (рука / нога)	Coup (bras / jambe)	Colpo (braccio / gamba)
+Kaçma	Dodge	闪避	回避	Ausweichen	Esquivar	Esquivar	Уклон	Esquive	Schivata
+Savunma	Defense	防御	防御	Abwehr	Defensa	Defesa	Защита	Défense	Difesa
+Nefes	Stamina	体力	スタミナ	Ausdauer	Aguante	Fôlego	Выносливость	Endurance	Resistenza
+Zor mod	Hard mode	困难模式	ハードモード	Schwerer Modus	Modo difícil	Modo difícil	Сложный режим	Mode difficile	Modalità difficile
+Takım	Team	团队	チーム	Team	Equipo	Equipe	Команда	Équipe	Squadra
+Maç	Match	比赛	試合	Match	Partida	Partida	Матч	Match	Partita
+Görünüm	Look	外观	見た目	Aussehen	Aspecto	Visual	Внешний вид	Apparence	Aspetto
+Gülme	Laugh	大笑	笑う	Lachen	Reír	Rir	Смех	Rire	Ridere
+Kızgın	Angry	生气	怒り	Wütend	Enfadado	Bravo	Злость	En colère	Arrabbiato
+Ağlama	Cry	哭泣	泣く	Weinen	Llorar	Chorar	Плач	Pleurer	Piangere
+Havalı	Cool	酷	クール	Cool	Guay	Maneiro	Круто	Cool	Figo
+Şaşkın	Shocked	惊讶	びっくり	Verblüfft	Sorprendido	Chocado	Шок	Surpris	Sorpreso
+Ateş	Fire	火焰	炎	Feuer	Fuego	Fogo	Огонь	Feu	Fuoco
+KORUNDU!	BLOCKED!	挡住了！	ガード！	GEBLOCKT!	¡BLOQUEADO!	BLOQUEADO!	БЛОК!	BLOQUÉ !	PARATO!
+SPAGAAAT!	SPLITS!	劈叉！	開脚！	SPAGAAAT!	¡ESPAGAAAT!	ESPACATE!	ШПАГААТ!	GRAND ÉCART !	SPACCATA!
+NEFES NEFESE!	OUT OF BREATH!	气喘吁吁！	息切れ！	AUSSER ATEM!	¡SIN ALIENTO!	SEM FÔLEGO!	ЗАПЫХАЛСЯ!	ESSOUFFLÉ !	SENZA FIATO!
+HOOOP!	WHOOPS!	嘿哟！	ほいっ！	HOPPLA!	¡HOOOP!	OPA!	ОП-ПА!	HOP !	OPLÀ!
+BAŞI DÖNDÜ!	DIZZY!	头晕了！	目が回った！	SCHWINDELIG!	¡MAREADO!	TONTO!	ГОЛОВА КРУЖИТСЯ!	ÉTOURDI !	STORDITO!
+BOŞA!	WHIFF!	落空！	スカッ！	DANEBEN!	¡AL AIRE!	NO AR!	МИМО!	DANS LE VIDE !	A VUOTO!
+SURATA TEKME!	KICK IN THE FACE!	踢脸！	顔面キック！	TRITT INS GESICHT!	¡PATADA EN LA CARA!	CHUTE NA CARA!	УДАР В ЛИЦО!	COUP DE PIED AU VISAGE !	CALCIO IN FACCIA!
+MİSİLLEME!	PAYBACK!	反击！	仕返し！	VERGELTUNG!	¡REVANCHA!	REVIDE!	ОТВЕТКА!	VENGEANCE !	RIVINCITA!
+TAKIM İŞİ!	TEAMWORK!	团队合作！	チームワーク！	TEAMWORK!	¡TRABAJO EN EQUIPO!	TRABALHO EM EQUIPE!	КОМАНДНАЯ РАБОТА!	TRAVAIL D'ÉQUIPE !	LAVORO DI SQUADRA!
+KOMBO x	COMBO x	连击 x	コンボ x	KOMBO x	COMBO x	COMBO x	КОМБО x	COMBO x	COMBO x
+ISKALADI!	MISSED!	打空了！	ミス！	VERFEHLT!	¡FALLÓ!	ERROU!	ПРОМАХ!	RATÉ !	MANCATO!
+TUTTU!	GOT YOU!	抓住了！	つかんだ！	GEPACKT!	¡TE PILLÉ!	PEGUEI!	ПОПАЛСЯ!	ATTRAPÉ !	PRESO!
+ÇELME!	TRIP!	绊倒！	足払い！	BEINCHEN!	¡ZANCADILLA!	RASTEIRA!	ПОДНОЖКА!	CROCHE-PIED !	SGAMBETTO!
+BEN SENDENİM!	I'M ON YOUR SIDE!	我是你这边的！	味方だよ！	ICH BIN AUF DEINER SEITE!	¡SOY DE LOS TUYOS!	TÔ DO SEU LADO!	Я ЗА ТЕБЯ!	JE SUIS DE TON CÔTÉ !	SONO DALLA TUA PARTE!
+YEMEZLER!	NOPE!	休想！	効かない！	VERGISS ES!	¡NI HABLAR!	NEM VEM!	НЕ ВЫЙДЕТ!	MÊME PAS !	NEANCHE PER SOGNO!
+GARD GİTTİ!	GUARD BROKEN!	防御被破！	ガードブレイク！	DECKUNG WEG!	¡GUARDIA ROTA!	GUARDA QUEBRADA!	ЗАЩИТА ПРОБИТА!	GARDE BRISÉE !	GUARDIA ROTTA!
+KONTRA!	COUNTER!	反击！	カウンター！	KONTER!	¡CONTRAATAQUE!	CONTRA-ATAQUE!	КОНТРУДАР!	CONTRE !	CONTRATTACCO!
+YERE!	DOWN!	倒地！	ダウン！	AM BODEN!	¡AL SUELO!	NO CHÃO!	НА ПОЛ!	AU TAPIS !	A TERRA!
+YERDE DE YER!	NO MERCY!	补刀！	追い打ち！	NACHGETRETEN!	¡SIN PIEDAD!	SEM PIEDADE!	ДОБИВАНИЕ!	SANS PITIÉ !	SENZA PIETÀ!
+BU RAUNTUN SÜPERİ BİTTİ	SUPER USED THIS ROUND	本回合大招已用完	このラウンドのスーパーは使用済み	SUPER DIESE RUNDE VERBRAUCHT	SÚPER YA USADO ESTA RONDA	SUPER JÁ USADO NESTE ROUND	СУПЕР В ЭТОМ РАУНДЕ ИСПОЛЬЗОВАН	SUPER DÉJÀ UTILISÉ CE ROUND	SUPER GIÀ USATO IN QUESTO ROUND
+SÜPER %	SUPER %	大招 %	スーパー %	SUPER %	SÚPER %	SUPER %	СУПЕР %	SUPER %	SUPER %
+SIRANI BEKLE!	WAIT YOUR TURN!	等你的回合！	順番を待って！	WARTE, BIS DU DRAN BIST!	¡ESPERA TU TURNO!	ESPERE SUA VEZ!	ЖДИ СВОЕЙ ОЧЕРЕДИ!	ATTENDS TON TOUR !	ASPETTA IL TUO TURNO!
+YAKININDA RAKİP YOK	NO RIVAL NEARBY	附近没有对手	近くに相手がいない	KEIN GEGNER IN DER NÄHE	NINGÚN RIVAL CERCA	NENHUM RIVAL POR PERTO	РЯДОМ НЕТ СОПЕРНИКА	AUCUN RIVAL À PROXIMITÉ	NESSUN RIVALE VICINO
+GÖBEEEK!	BELLYYY!	肚皮！	おなかー！	BAUUUCH!	¡PANZAAA!	BARRIGAAA!	ПУЗООО!	BIDOOON !	PANCIAAA!
+ŞAAAP!	SLAAAP!	啪！	バシッ！	KLATSCH!	¡ZAAAS!	PAAAF!	ШЛЁП!	PAF !	SCIAF!
+SMAAAÇ!	DUUUNK!	扣篮！	ダーンク！	DUUUNK!	¡MAAATE!	ENTERRADAAA!	ДААААНК!	SMAAASH !	SCHIACCIAAA!
+KRİTİK!	CRITICAL!	暴击！	クリティカル！	KRITISCH!	¡CRÍTICO!	CRÍTICO!	КРИТ!	CRITIQUE !	CRITICO!
+KAYDIII!	SLIIIP!	滑倒了！	すべったー！	AUSGERUTSCHT!	¡RESBALÓÓÓ!	ESCORREGOU!	ПОСКОЛЬЗНУЛСЯ!	GLISSÉ !	SCIVOLATO!
+BAYILDI!	KO'D!	晕倒了！	気絶！	K. O.!	¡K. O.!	NOCAUTE!	НОКАУТ!	K.-O. !	K.O.!
+ŞLAAAP!	SHLAAAP!	啪嗒！	ビターン！	PATSCH!	¡CHAAAS!	PLAAAF!	ШМЯК!	SHLAAAP !	SCIAAAF!
+PAT!	POW!	砰！	パン！	PAFF!	¡PAF!	PÁ!	ПАФ!	PAF !	PAF!
+ÇAT!	CRACK!	咔！	バキッ！	KRACH!	¡CRAC!	CRAC!	ТРЕСЬ!	CRAC !	CRAC!
+ŞAP!	SLAP!	啪！	ピシャ！	KLATSCH!	¡ZAS!	PLAF!	ШЛЕП!	CLAC !	SCIAF!
+TOK!	THUNK!	咚！	ゴン！	TOK!	¡TOC!	TOC!	ТУК!	TOC !	TOC!
+PIT!	PIT!	噗！	ピッ！	PITT!	¡PIT!	PIT!	ПИТ!	PIT !	PIT!
+GÜM!	BOOM!	嘭！	ドン！	BUMM!	¡BUM!	BUM!	БУМ!	BOUM !	BUM!
+KÜT!	THUD!	咚！	ドスッ！	RUMMS!	¡PUM!	TUM!	БАЦ!	BAM !	TUM!
+OHA!	WHOA!	哇！	うわっ！	WOAH!	¡OSTRAS!	CARACA!	ОГО!	OUAH !	ACCIDENTI!
+BAAAM!	BAAAM!	嘭！	バーン！	BAAAM!	¡BAAAM!	BAAAM!	БААААМ!	BAAAM !	BAAAM!
+ANNEM!	MOMMY!	妈呀！	ママー！	MAMA!	¡MAMÁ!	MAMÃE!	МАМОЧКИ!	MAMAN !	MAMMA!
+BALDIRIM!	MY SHIN!	我的小腿！	すねがー！	MEIN SCHIENBEIN!	¡MI ESPINILLA!	MINHA CANELA!	МОЯ ГОЛЕНЬ!	MON TIBIA !	LA MIA TIBIA!
+ŞAK!	SMACK!	啪！	バチッ！	ZACK!	¡ZAS!	PÁ!	ШАРАХ!	VLAN !	ZAC!
+AY DİZİM!	OW, MY KNEE!	哎哟我的膝盖！	ひざがー！	AUA, MEIN KNIE!	¡AY, MI RODILLA!	AI, MEU JOELHO!	АЙ, КОЛЕНО!	AÏE, MON GENOU !	AHI, IL GINOCCHIO!
+ŞAAAK!	SMAAACK!	啪啪！	バチーン！	ZAAACK!	¡ZAAAS!	PÁÁÁ!	ШАРААХ!	VLAAAN !	ZAAAC!
+UÇAN TEKME!	FLYING KICK!	飞踢！	飛び蹴り！	FLUGKICK!	¡PATADA VOLADORA!	VOADORA!	УДАР В ПРЫЖКЕ!	COUP DE PIED SAUTÉ !	CALCIO VOLANTE!
+ÇOTANK!	CLONK!	咣当！	ガコン！	KLONK!	¡CLONC!	CLONC!	БДЫЩ!	CLONK !	CLONC!
+TUZAK HAKKIN BİTTİ	NO TRAPS LEFT	陷阱用完了	トラップ切れ	KEINE FALLEN MEHR	SIN TRAMPAS	SEM ARMADILHAS	ЛОВУШКИ ЗАКОНЧИЛИСЬ	PLUS DE PIÈGES	TRAPPOLE FINITE
+BUM!	BOOM!	轰！	ドカン！	BUMM!	¡BUM!	BUM!	БУМ!	BOUM !	BUM!
+MAYINA BASTIN!	YOU STEPPED ON A MINE!	你踩到地雷了！	地雷を踏んだ！	AUF EINE MINE GETRETEN!	¡PISASTE UNA MINA!	PISOU NUMA MINA!	НАСТУПИЛ НА МИНУ!	TU AS MARCHÉ SUR UNE MINE !	HAI PESTATO UNA MINA!
+YAKALANDI!	CAUGHT!	被抓住了！	捕まった！	GEFANGEN!	¡ATRAPADO!	PEGO!	ПОЙМАН!	PRIS !	PRESO!
+KAPANA KISILDIN!	YOU'RE TRAPPED!	你被困住了！	罠にかかった！	IN DER FALLE!	¡ATRAPADO!	PRESO NA ARMADILHA!	ТЫ В ЛОВУШКЕ!	PIÉGÉ !	IN TRAPPOLA!
+YAPIŞTI!	STUCK!	粘住了！	くっついた！	KLEBT FEST!	¡PEGADO!	GRUDOU!	ПРИЛИП!	COLLÉ !	INCOLLATO!
+AYAKLARIN YAPIŞTI!	YOUR FEET ARE STUCK!	脚被粘住了！	足がくっついた！	DEINE FÜSSE KLEBEN!	¡PIES PEGADOS!	PÉS GRUDADOS!	НОГИ ПРИЛИПЛИ!	PIEDS COLLÉS !	PIEDI INCOLLATI!
+GAZ BULUTU	GAS CLOUD	毒气云	ガス雲	GASWOLKE	NUBE DE GAS	NUVEM DE GÁS	ГАЗОВОЕ ОБЛАКО	NUAGE DE GAZ	NUVOLA DI GAS
+SERSEMLEDİ!	STUNNED!	晕眩！	スタン！	BETÄUBT!	¡ATURDIDO!	ATORDOADO!	ОГЛУШЁН!	ÉTOURDI !	STORDITO!
+DİKENE BASTIN, BAŞIN DÖNÜYOR!	SPIKES! YOU'RE DIZZY!	踩到刺了，头晕了！	トゲを踏んで目が回る！	STACHELN! DIR IST SCHWINDELIG!	¡PINCHOS! ¡ESTÁS MAREADO!	ESPINHOS! VOCÊ ESTÁ TONTO!	ШИПЫ! ГОЛОВА КРУЖИТСЯ!	ÉPINES ! TU AS LE TOURNIS !	SPINE! TI GIRA LA TESTA!
+KAYDI!	SLIPPED!	滑倒了！	すべった！	AUSGERUTSCHT!	¡RESBALÓ!	ESCORREGOU!	ПОСКОЛЬЗНУЛСЯ!	GLISSÉ !	SCIVOLATO!
+KAYIP DÜŞTÜN!	YOU SLIPPED AND FELL!	你滑倒了！	すべって転んだ！	AUSGERUTSCHT UND HINGEFALLEN!	¡TE RESBALASTE Y CAÍSTE!	ESCORREGOU E CAIU!	ПОСКОЛЬЗНУЛСЯ И УПАЛ!	TU AS GLISSÉ ET CHUTÉ !	SEI SCIVOLATO E CADUTO!
+ISKA!	MISS!	未命中！	ミス！	DANEBEN!	¡FALLO!	ERROU!	МИМО!	RATÉ !	MANCATO!
+ORTAK SÜPER	TEAM SUPER	合体大招	合体スーパー	TEAM-SUPER	SÚPER DE EQUIPO	SUPER EM EQUIPE	КОМАНДНЫЙ СУПЕР	SUPER D'ÉQUIPE	SUPER DI SQUADRA
+DAHA HAZIR DEĞİL	NOT READY YET	还没准备好	まだ準備できていない	NOCH NICHT BEREIT	AÚN NO ESTÁ LISTO	AINDA NÃO ESTÁ PRONTO	ЕЩЁ НЕ ГОТОВО	PAS ENCORE PRÊT	NON ANCORA PRONTO
+DAAAN!	DAAANG!	当！	ダーン！	DAAANG!	¡DAAAN!	DAAAN!	ДААААН!	DAAANG !	DAAAN!
+PAAAT!	POOOW!	砰！	パーン！	PAAAFF!	¡PAAAF!	PÁÁÁ!	ПААААФ!	PAAAF !	PAAAF!
+BZZT!	BZZT!	滋！	ビリッ！	BZZT!	¡BZZT!	BZZT!	БЗЗТ!	BZZT !	BZZT!
+BZZZZT!	BZZZZT!	滋滋！	ビリビリッ！	BZZZZT!	¡BZZZZT!	BZZZZT!	БЗЗЗЗТ!	BZZZZT !	BZZZZT!
+YAŞIYOOOR!	IT'S ALIIIVE!	复活了！	生きてるー！	ES LEEEBT!	¡ESTÁ VIVOOO!	ESTÁ VIVOOO!	ОН ЖИВООЙ!	IL EST VIVAAANT !	È VIVOOO!
+HADİ EVE!	GO HOME!	回家吧！	おうちに帰れ！	AB NACH HAUSE!	¡A CASA!	VAI PRA CASA!	ИДИ ДОМОЙ!	RENTRE CHEZ TOI !	TORNA A CASA!
+AFİYET OLSUN!	ENJOY YOUR MEAL!	请慢用！	召し上がれ！	GUTEN APPETIT!	¡QUE APROVECHE!	BOM APETITE!	ПРИЯТНОГО АППЕТИТА!	BON APPÉTIT !	BUON APPETITO!
+DIRIIİNG!	DRIIING!	叮铃铃！	リリリーン！	KLINGELING!	¡RIIING!	TRIIIM!	ДЗЫЫНЬ!	DRIIING !	DRIIIN!
+SAHNEDEN İN!	GET OFF THE STAGE!	滚下台！	ステージから降りろ！	RUNTER VON DER BÜHNE!	¡BÁJATE DEL ESCENARIO!	SAI DO PALCO!	ВОН СО СЦЕНЫ!	DESCENDS DE SCÈNE !	SCENDI DAL PALCO!
+KAPUT!	KAPUT!	完蛋！	おしまい！	KAPUTT!	¡KAPUT!	JÁ ERA!	КАПУТ!	KAPUT !	KAPUT!
+KAÇTI!	ESCAPED!	逃走了！	逃げた！	ENTKOMMEN!	¡SE ESCAPÓ!	FUGIU!	СБЕЖАЛ!	ÉCHAPPÉ !	SCAPPATO!
+OUT!	OUT!	出界！	アウト！	AUS!	¡FUERA!	FORA!	АУТ!	OUT !	FUORI!
+POK!	POK!	啵！	ポコッ！	POK!	¡POC!	POC!	ПОК!	POK !	POC!
+AAAS!	AAACE!	发球得分！	エーース！	AAASS!	¡AAACE!	AAACE!	ЭЭЭЙС!	AAACE !	AAACE!
+ZİNCİR x	CHAIN x	连锁 x	チェーン x	KETTE x	CADENA x	CORRENTE x	ЦЕПЬ x	CHAÎNE x	CATENA x
+İPPON!	IPPON!	一本！	一本！	IPPON!	¡IPPON!	IPPON!	ИППОН!	IPPON !	IPPON!
+Sıralama sadece telefonda (Game Center)	Rankings only on phone (Game Center)	排行榜仅限手机（Game Center）	ランキングはスマホのみ（Game Center）	Rangliste nur auf dem Handy (Game Center)	Clasificación solo en el móvil (Game Center)	Ranking só no celular (Game Center)	Рейтинг только на телефоне (Game Center)	Classement uniquement sur mobile (Game Center)	Classifica solo sul telefono (Game Center)
+ALTIPATLAR	SIX-SHOOTER	左轮枪	六連発	REVOLVER	REVÓLVER	REVÓLVER	РЕВОЛЬВЕР	REVOLVER	REVOLVER
+ACI BİBER BOMBASI	HOT PEPPER BOMB	辣椒炸弹	激辛ペッパーボム	CHILIBOMBE	BOMBA DE CHILE	BOMBA DE PIMENTA	ПЕРЕЧНАЯ БОМБА	BOMBE PIMENT	BOMBA AL PEPERONCINO
+BASKET TOPU	BASKETBALL	篮球	バスケットボール	BASKETBALL	BALÓN DE BALONCESTO	BOLA DE BASQUETE	БАСКЕТБОЛЬНЫЙ МЯЧ	BALLON DE BASKET	PALLONE DA BASKET
+EL BOMBASI	GRENADE	手榴弹	手榴弾	HANDGRANATE	GRANADA	GRANADA	ГРАНАТА	GRENADE	GRANATA
+KUM TOPU	SAND BALL	沙球	砂玉	SANDKUGEL	BOLA DE ARENA	BOLA DE AREIA	ПЕСЧАНЫЙ ШАР	BOULE DE SABLE	PALLA DI SABBIA
+ERİMİŞ PEYNİR	MELTED CHEESE	融化奶酪	とろけるチーズ	GESCHMOLZENER KÄSE	QUESO FUNDIDO	QUEIJO DERRETIDO	РАСПЛАВЛЕННЫЙ СЫР	FROMAGE FONDU	FORMAGGIO FUSO
+LAZER	LASER	激光	レーザー	LASER	LÁSER	LASER	ЛАЗЕР	LASER	LASER
+FIRLATMA BALTASI	THROWING AXE	飞斧	投げ斧	WURFAXT	HACHA ARROJADIZA	MACHADO DE ARREMESSO	МЕТАТЕЛЬНЫЙ ТОПОР	HACHE DE LANCER	ASCIA DA LANCIO
+ZEHİRLİ SHURİKEN	POISON SHURIKEN	毒手里剑	毒手裏剣	GIFT-SHURIKEN	SHURIKEN VENENOSO	SHURIKEN VENENOSO	ЯДОВИТЫЙ СЮРИКЕН	SHURIKEN EMPOISONNÉ	SHURIKEN AVVELENATO
+TOP GÜLLESİ	CANNONBALL	炮弹	砲弾	KANONENKUGEL	BALA DE CAÑÓN	BALA DE CANHÃO	ПУШЕЧНОЕ ЯДРО	BOULET DE CANON	PALLA DI CANNONE
+SPOR BULUTU	SPORE CLOUD	孢子云	胞子の雲	SPORENWOLKE	NUBE DE ESPORAS	NUVEM DE ESPOROS	ОБЛАКО СПОР	NUAGE DE SPORES	NUVOLA DI SPORE
+AŞI ŞIRINGASI	VACCINE SYRINGE	疫苗针	ワクチン注射	IMPFSPRITZE	JERINGA	SERINGA	ШПРИЦ С ВАКЦИНОЙ	SERINGUE	SIRINGA
+KOCA KARPUZ	HUGE WATERMELON	大西瓜	特大スイカ	RIESENMELONE	SANDÍA ENORME	MELANCIA ENORME	ОГРОМНЫЙ АРБУЗ	ÉNORME PASTÈQUE	ANGURIA ENORME
+UÇAN TERLİK	FLYING SLIPPER	飞拖鞋	飛ぶスリッパ	FLIEGENDER PANTOFFEL	CHANCLA VOLADORA	CHINELO VOADOR	ЛЕТАЮЩИЙ ТАПОК	PANTOUFLE VOLANTE	CIABATTA VOLANTE
+ŞİŞ	SKEWER	烤串	串	SPIESS	BROCHETA	ESPETO	ШАМПУР	BROCHETTE	SPIEDINO
+BUZ ŞERBETİ	ICE SORBET	冰沙	かき氷	EISSORBET	SORBETE HELADO	SORVETE GELADO	ЛЕДЯНОЙ ЩЕРБЕТ	SORBET GLACÉ	SORBETTO
+AMFİ BOMBASI	AMP BOMB	音箱炸弹	アンプボム	VERSTÄRKERBOMBE	BOMBA AMPLI	BOMBA AMPLI	БОМБА-УСИЛИТЕЛЬ	BOMBE AMPLI	BOMBA AMPLI
+ŞUT	SHOT	射门	シュート	SCHUSS	CHUT	CHUTE	УДАР ПО МЯЧУ	TIR	TIRO
+BUZ BÜYÜSÜ	ICE SPELL	冰冻魔法	氷の呪文	EISZAUBER	HECHIZO DE HIELO	FEITIÇO DE GELO	ЛЕДЯНОЕ ЗАКЛИНАНИЕ	SORT DE GLACE	INCANTESIMO DI GHIACCIO
+TENİS TOPU	TENNIS BALL	网球	テニスボール	TENNISBALL	PELOTA DE TENIS	BOLA DE TÊNIS	ТЕННИСНЫЙ МЯЧ	BALLE DE TENNIS	PALLINA DA TENNIS
+ÜZÜM SALKIMI	GRAPE BUNCH	一串葡萄	ブドウの房	TRAUBENBÜNDEL	RACIMO DE UVAS	CACHO DE UVAS	ГРОЗДЬ ВИНОГРАДА	GRAPPE DE RAISIN	GRAPPOLO D'UVA
+NOHUT MERMİSİ	CHICKPEA BULLET	鹰嘴豆子弹	ひよこ豆弾	KICHERERBSEN-KUGEL	BALA DE GARBANZO	BALA DE GRÃO-DE-BICO	НУТОВАЯ ПУЛЯ	BALLE DE POIS CHICHE	PROIETTILE DI CECE
+KADAYIF BOMBASI	KADAYIF BOMB	卡达耶夫炸弹	カダイフボム	KADAYIF-BOMBE	BOMBA DE KADAYIF	BOMBA DE KADAYIF	БОМБА КАДАИФ	BOMBE KADAYIF	BOMBA KADAYIF
+AYI KAPANI	BEAR TRAP	捕熊夹	トラバサミ	BÄRENFALLE	CEPO	ARMADILHA DE URSO	МЕДВЕЖИЙ КАПКАН	PIÈGE À OURS	TAGLIOLA
+KAKTÜS	CACTUS	仙人掌	サボテン	KAKTUS	CACTUS	CACTO	КАКТУС	CACTUS	CACTUS
+DOMATES SUYU	TOMATO JUICE	番茄汁	トマトジュース	TOMATENSAFT	ZUMO DE TOMATE	SUCO DE TOMATE	ТОМАТНЫЙ СОК	JUS DE TOMATE	SUCCO DI POMODORO
+MAYIN	MINE	地雷	地雷	MINE	MINA	MINA	МИНА	MINE	MINA
+BATAK KUM	QUICKSAND	流沙	流砂	TREIBSAND	ARENAS MOVEDIZAS	AREIA MOVEDIÇA	ЗЫБУЧИЙ ПЕСОК	SABLES MOUVANTS	SABBIE MOBILI
+YAĞ BİRİKİNTİSİ	OIL SLICK	油渍	油だまり	ÖLFLECK	MANCHA DE ACEITE	POÇA DE ÓLEO	МАСЛЯНАЯ ЛУЖА	FLAQUE D'HUILE	CHIAZZA D'OLIO
+UZAY MAYINI	SPACE MINE	太空地雷	宇宙地雷	WELTRAUMMINE	MINA ESPACIAL	MINA ESPACIAL	КОСМИЧЕСКАЯ МИНА	MINE SPATIALE	MINA SPAZIALE
+KALKAN DİKENİ	SHIELD SPIKE	盾刺	盾のトゲ	SCHILDSTACHEL	PÚA DE ESCUDO	ESPINHO DE ESCUDO	ШИП ЩИТА	PIQUE DE BOUCLIER	SPUNTONE DA SCUDO
+ÇELİK DİKEN	STEEL SPIKES	钢刺	鋼のトゲ	STAHLSTACHELN	PÚAS DE ACERO	ESPINHOS DE AÇO	СТАЛЬНЫЕ ШИПЫ	PIQUES D'ACIER	SPUNTONI D'ACCIAIO
+MUZ KABUĞU	BANANA PEEL	香蕉皮	バナナの皮	BANANENSCHALE	CÁSCARA DE PLÁTANO	CASCA DE BANANA	БАНАНОВАЯ КОЖУРА	PEAU DE BANANE	BUCCIA DI BANANA
+YAPIŞKAN PİST	STICKY FLOOR	粘地板	ネバネバ床	KLEBEBODEN	SUELO PEGAJOSO	PISO GRUDENTO	ЛИПКИЙ ПОЛ	SOL COLLANT	PAVIMENTO APPICCICOSO
+ALÇI	PLASTER	石膏	ギプス	GIPS	ESCAYOLA	GESSO	ГИПС	PLÂTRE	GESSO
+KARPUZ KABUĞU	MELON RIND	西瓜皮	スイカの皮	MELONENSCHALE	CÁSCARA DE SANDÍA	CASCA DE MELANCIA	АРБУЗНАЯ КОРКА	ÉCORCE DE PASTÈQUE	BUCCIA D'ANGURIA
+FARE KAPANI	MOUSETRAP	捕鼠夹	ネズミ捕り	MAUSEFALLE	RATONERA	RATOEIRA	МЫШЕЛОВКА	TAPETTE À SOURIS	TRAPPOLA PER TOPI
+MANGAL KÖMÜRÜ	BBQ COALS	烧烤炭	BBQの炭	GRILLKOHLE	BRASAS	BRASAS	УГЛИ ДЛЯ МАНГАЛА	BRAISES	BRACI
+DİKENLİ TAÇ	SPIKY CROWN	荆棘王冠	トゲの王冠	STACHELKRONE	CORONA DE PÚAS	COROA DE ESPINHOS	КОЛЮЧАЯ КОРОНА	COURONNE D'ÉPINES	CORONA DI SPINE
+PEDAL MAYINI	PEDAL MINE	踏板地雷	ペダル地雷	PEDALMINE	MINA DE PEDAL	MINA DE PEDAL	ПЕДАЛЬНАЯ МИНА	MINE À PÉDALE	MINA A PEDALE
+ÇİM ÇAMURU	GRASS MUD	草地泥	芝の泥	RASENSCHLAMM	BARRO DE CÉSPED	LAMA DE GRAMA	ГРЯЗЬ С ГАЗОНА	BOUE DE PELOUSE	FANGO D'ERBA
+BÜYÜ ÇEMBERİ	MAGIC CIRCLE	魔法阵	魔法陣	ZAUBERKREIS	CÍRCULO MÁGICO	CÍRCULO MÁGICO	МАГИЧЕСКИЙ КРУГ	CERCLE MAGIQUE	CERCHIO MAGICO
+FİLE	NET	网	ネット	NETZ	RED	REDE	СЕТКА	FILET	RETE
+ÜZÜM KABUĞU	GRAPE SKIN	葡萄皮	ブドウの皮	TRAUBENSCHALE	PIEL DE UVA	CASCA DE UVA	ВИНОГРАДНАЯ КОЖИЦА	PEAU DE RAISIN	BUCCIA D'UVA
+FISTIK KREMASI	PISTACHIO CREAM	开心果酱	ピスタチオクリーム	PISTAZIENCREME	CREMA DE PISTACHO	CREME DE PISTACHE	ФИСТАШКОВЫЙ КРЕМ	CRÈME DE PISTACHE	CREMA DI PISTACCHIO
+Kavisle atılır, düştüğü yerde PATLAR	Lobbed in an arc, EXPLODES where it lands	抛物线投掷，落地即爆炸	弧を描いて飛び、落ちた場所で爆発	Im Bogen geworfen, EXPLODIERT beim Aufprall	Se lanza en arco y EXPLOTA al caer	Lançado em arco, EXPLODE onde cai	Летит дугой и ВЗРЫВАЕТСЯ при падении	Lancé en cloche, EXPLOSE à l'impact	Lanciato ad arco, ESPLODE dove cade
+Yapışır: rakip # sn çok yavaşlar	Sticks: rival is very slow for #s	粘住：对手大幅减速 # 秒	くっつく：相手が #秒 大幅に遅くなる	Klebt: Gegner #s stark verlangsamt	Se pega: el rival va muy lento #s	Gruda: rival fica muito lento por #s	Липнет: соперник сильно замедлен на # с	Colle : l'adversaire est très ralenti #s	Si attacca: il rivale rallenta molto per #s
+Dondurur: rakip # sn yavaşlar	Freezes: rival slows for #s	冰冻：对手减速 # 秒	凍らせる：相手が #秒 遅くなる	Friert ein: Gegner #s verlangsamt	Congela: el rival va lento #s	Congela: rival fica lento por #s	Замораживает: соперник замедлен на # с	Gèle : l'adversaire ralentit #s	Congela: il rivale rallenta per #s
+Zehirler: canı # sn erir	Poisons: HP drains for #s	中毒：持续掉血 # 秒	毒：#秒 体力が減る	Vergiftet: LP schwinden #s lang	Envenena: pierde vida durante #s	Envenena: vida cai por #s	Отравляет: здоровье тает # с	Empoisonne : PV fondent pendant #s	Avvelena: la vita cala per #s
+Hızlı, rakibi kovalar	Fast, chases the rival	速度快，追踪对手	速い、相手を追いかける	Schnell, verfolgt den Gegner	Rápido, persigue al rival	Rápido, persegue o rival	Быстрый, преследует соперника	Rapide, poursuit l'adversaire	Veloce, insegue il rivale
+Basan havaya uçar	Whoever steps on it flies up	踩到的人会飞上天	踏むと宙を舞う	Wer drauftritt, fliegt hoch	Quien la pisa sale volando	Quem pisa voa longe	Наступивший взлетает	Celui qui marche dessus s'envole	Chi la calpesta vola via
+Basanı yakalar, # sn kıpırdayamaz	Catches whoever steps on it, can't move for #s	踩到会被夹住，# 秒无法动弹	踏んだ相手を捕まえ、#秒 動けない	Fängt das Opfer, #s bewegungsunfähig	Atrapa a quien la pisa, no se mueve #s	Prende quem pisa, não se mexe por #s	Ловит наступившего, # с без движения	Attrape celui qui marche dessus, immobile #s	Cattura chi la calpesta, immobile per #s
+Basan yapışır, # sn sürünür	Whoever steps on it sticks and crawls for #s	踩到会被粘住，爬行 # 秒	踏むとくっつき、#秒 はいずる	Wer drauftritt, klebt fest und kriecht #s	Quien la pisa se pega y se arrastra #s	Quem pisa gruda e se arrasta por #s	Наступивший прилипает и ползёт # с	Celui qui marche dessus colle et rampe #s	Chi la calpesta resta attaccato e striscia per #s
+Basana batar, geri savurur	Pricks whoever steps on it and knocks them back	刺伤踩到的人并将其击退	踏むと刺さって吹き飛ばす	Sticht und schleudert zurück	Pincha a quien la pisa y lo lanza atrás	Fura quem pisa e joga para trás	Колет наступившего и отбрасывает	Pique celui qui marche dessus et le repousse	Punge chi la calpesta e lo respinge
+Basan kayıp yere yapışır	Whoever steps on it slips and is stuck on the floor	踩到会滑倒并粘在地上	踏むとすべって床に張り付く	Wer drauftritt, rutscht aus und klebt am Boden	Quien la pisa resbala y se queda pegado al suelo	Quem pisa escorrega e gruda no chão	Наступивший падает и прилипает к полу	Celui qui marche dessus glisse et reste collé au sol	Chi la calpesta scivola e resta incollato a terra
+Kaygan	Slippery	湿滑	すべりやすい	Rutschig	Resbaladizo	Escorregadio	Скользкий	Glissant	Scivoloso
+# maç oyna	Play # matches	进行 # 场比赛	# 試合プレイ	Spiele # Matches	Juega # partidas	Jogue # partidas	Сыграй # матча	Joue # matchs	Gioca # partite
+# maç kazan	Win # matches	赢得 # 场比赛	# 試合勝つ	Gewinne # Matches	Gana # partidas	Vença # partidas	Выиграй # матча	Gagne # matchs	Vinci # partite
+# nakavt yap	Score # knockouts	击倒 # 次	# 回ノックアウト	Schaffe # K.-o.s	Consigue # nocauts	Faça # nocautes	Отправь в нокаут # раз	Fais # K.-O.	Fai # K.O.
+Özel tutuşla # kez vur	Land # special grabs	用特殊擒拿命中 # 次	特殊つかみを # 回当てる	Triff # Mal mit dem Spezialgriff	Acierta # agarres especiales	Acerte # agarrões especiais	Проведи # особых захвата	Réussis # prises spéciales	Metti a segno # prese speciali
+# kombo bitir	Finish # combos	完成 # 次连击	# コンボを決める	Beende # Kombos	Completa # combos	Complete # combos	Заверши # комбо	Termine # combos	Completa # combo
+Fırlatmayla # kez vur	Hit # times with throws	用投掷命中 # 次	投げで # 回当てる	Triff # Mal mit Würfen	Acierta # lanzamientos	Acerte # arremessos	Попади броском # раз	Touche # fois avec des lancers	Colpisci # volte con i lanci
+Zor botlara karşı kazan	Win against hard bots	战胜困难机器人	強いボットに勝つ	Gewinne gegen schwere Bots	Gana contra bots difíciles	Vença bots difíceis	Победи сложных ботов	Gagne contre des bots difficiles	Vinci contro bot difficili
+Herkes Tek'te şampiyon ol	Become champion in Free-for-All	在混战中夺冠	バトロワで優勝	Werde Champion im Jeder-gegen-Jeden	Sé campeón en Todos contra todos	Seja campeão no Todos contra todos	Стань чемпионом в режиме «Каждый сам за себя»	Deviens champion en Chacun pour soi	Diventa campione in Tutti contro tutti
+# galibiyet: ŞAMPİYON YUMURTASI kazandın!	# wins: you earned a CHAMPION EGG!	# 场胜利：获得冠军蛋！	# 勝：チャンピオンエッグ獲得！	# Siege: CHAMPION-EI gewonnen!	# victorias: ¡ganaste un HUEVO DE CAMPEÓN!	# vitórias: você ganhou um OVO DE CAMPEÃO!	# побед: ты получил ЯЙЦО ЧЕМПИОНА!	# victoires : tu as gagné un ŒUF DE CHAMPION !	# vittorie: hai vinto un UOVO DEL CAMPIONE!
+Günün tüm hedefleri: SÜRPRİZ YUMURTA!	All daily goals: SURPRISE EGG!	完成今日全部目标：惊喜蛋！	今日の目標すべて達成：サプライズエッグ！	Alle Tagesziele: ÜBERRASCHUNGSEI!	Todos los objetivos del día: ¡HUEVO SORPRESA!	Todas as metas do dia: OVO SURPRESA!	Все цели дня: ЯЙЦО-СЮРПРИЗ!	Tous les objectifs du jour : ŒUF SURPRISE !	Tutti gli obiettivi del giorno: UOVO SORPRESA!
+#. gün: ŞAMPİYON YUMURTASI!	Day #: CHAMPION EGG!	第 # 天：冠军蛋！	# 日目：チャンピオンエッグ！	Tag #: CHAMPION-EI!	Día #: ¡HUEVO DE CAMPEÓN!	Dia #: OVO DE CAMPEÃO!	День #: ЯЙЦО ЧЕМПИОНА!	Jour # : ŒUF DE CHAMPION !	Giorno #: UOVO DEL CAMPIONE!
+#. gün: +# altın	Day #: +# gold	第 # 天：+# 金币	# 日目：+# ゴールド	Tag #: +# Gold	Día #: +# oro	Dia #: +# ouro	День #: +# золота	Jour # : +# or	Giorno #: +# oro
+altın	gold	金币	ゴールド	Gold	oro	ouro	золота	or	oro
+# maç oynadın: SÜRPRİZ YUMURTA!	You played # matches: SURPRISE EGG!	已进行 # 场比赛：惊喜蛋！	# 試合プレイ：サプライズエッグ！	# Matches gespielt: ÜBERRASCHUNGSEI!	Jugaste # partidas: ¡HUEVO SORPRESA!	Você jogou # partidas: OVO SURPRESA!	Сыграно # матча: ЯЙЦО-СЮРПРИЗ!	Tu as joué # matchs : ŒUF SURPRISE !	Hai giocato # partite: UOVO SORPRESA!
+YENİ KARAKTER!	NEW FIGHTER!	新角色！	新キャラ！	NEUER KÄMPFER!	¡NUEVO LUCHADOR!	NOVO LUTADOR!	НОВЫЙ БОЕЦ!	NOUVEAU COMBATTANT !	NUOVO LOTTATORE!
+VURUŞ STİLİ!	HIT STYLE!	攻击风格！	攻撃スタイル！	SCHLAGSTIL!	¡ESTILO DE GOLPE!	ESTILO DE GOLPE!	СТИЛЬ УДАРА!	STYLE DE FRAPPE !	STILE DI COLPO!
+YENİ SÜS!	NEW ACCESSORY!	新配饰！	新アクセサリー！	NEUES ACCESSOIRE!	¡NUEVO ACCESORIO!	NOVO ACESSÓRIO!	НОВЫЙ АКСЕССУАР!	NOUVEL ACCESSOIRE !	NUOVO ACCESSORIO!
+KARAKTER XP	FIGHTER XP	角色经验	キャラXP	KÄMPFER-XP	XP DEL LUCHADOR	XP DO LUTADOR	ОПЫТ БОЙЦА	XP DU COMBATTANT	XP LOTTATORE
+güçleniyor	is getting stronger	正在变强	が強くなっている	wird stärker	se hace más fuerte	está ficando mais forte	становится сильнее	devient plus fort	diventa più forte
+ALTIN	GOLD	金币	ゴールド	GOLD	ORO	OURO	ЗОЛОТО	OR	ORO
+Mağazada harca	Spend it in the shop	去商店花掉	ショップで使おう	Im Shop ausgeben	Gástalo en la tienda	Gaste na loja	Потрать в магазине	Dépense-le en boutique	Spendilo nel negozio
+ONLINE:	ONLINE:	在线：	オンライン：	ONLINE:	EN LÍNEA:	ONLINE:	ОНЛАЙН:	EN LIGNE :	ONLINE:
+oyuncu	players	名玩家	人	Spieler	jugadores	jogadores	игроков	joueurs	giocatori
+Biri gelirse botun yerine girer	If someone joins, they replace a bot	有人加入时会替换机器人	誰か来たらボットと交代	Wer beitritt, ersetzt einen Bot	Si alguien entra, reemplaza a un bot	Se alguém entrar, substitui um bot	Если кто-то зайдёт, заменит бота	Si quelqu'un arrive, il remplace un bot	Se qualcuno entra, sostituisce un bot
+Kod:	Code:	代码：	コード：	Code:	Código:	Código:	Код:	Code :	Codice:
+KUPA	TROPHIES	奖杯	トロフィー	POKALE	TROFEOS	TROFÉUS	КУБКИ	TROPHÉES	TROFEI
+LİG	LEAGUE	联赛	リーグ	LIGA	LIGA	LIGA	ЛИГА	LIGUE	LEGA
+Yeni maç birazdan…	New match coming up…	新比赛即将开始…	まもなく次の試合…	Neues Match gleich…	Nueva partida en breve…	Nova partida em instantes…	Скоро новый матч…	Nouveau match bientôt…	Nuova partita a breve…
+Kurucu bekleniyor…	Waiting for host…	等待房主…	ホストを待っています…	Warte auf Host…	Esperando al anfitrión…	Aguardando o anfitrião…	Ждём хоста…	En attente de l'hôte…	In attesa dell'host…
+RÖVANŞ!	REMATCH!	再战！	リベンジ！	REVANCHE!	¡REVANCHA!	REVANCHE!	РЕВАНШ!	REVANCHE !	RIVINCITA!
+RÖVANŞ	REMATCH	再战	リベンジ	REVANCHE	REVANCHA	REVANCHE	РЕВАНШ	REVANCHE	RIVINCITA
+ODA	ROOM	房间	ルーム	RAUM	SALA	SALA	КОМНАТА	SALON	STANZA
+MENÜ	MENU	菜单	メニュー	MENÜ	MENÚ	MENU	МЕНЮ	MENU	MENU
+Yeni maç	New match	新比赛	新しい試合	Neues Match	Nueva partida	Nova partida	Новый матч	Nouveau match	Nuova partita
+Önce vur, sonra özür dile	Hit first, apologize later	先打再道歉	まず殴って、あとで謝れ	Erst zuschlagen, dann entschuldigen	Golpea primero, discúlpate después	Bata primeiro, peça desculpas depois	Сначала бей, потом извиняйся	Frappe d'abord, excuse-toi après	Prima colpisci, poi chiedi scusa
+Mod	Mode	模式	モード	Modus	Modo	Modo	Режим	Mode	Modalità
+Takım Dövüşü	Team Fight	团队战	チーム戦	Teamkampf	Pelea por equipos	Luta em equipe	Командный бой	Combat d'équipe	Lotta a squadre
+Herkes Tek	Free-for-All	混战	バトロワ	Jeder gegen jeden	Todos contra todos	Todos contra todos	Каждый сам за себя	Chacun pour soi	Tutti contro tutti
+KİŞİ	PLAYERS	人	人	SPIELER	JUGADORES	JOGADORES	ИГРОКОВ	JOUEURS	GIOCATORI
+kişi	players	人	人	Spieler	jugadores	jogadores	игроков	joueurs	giocatori
+boksör	boxers	拳手	ボクサー	Boxer	boxeadores	boxeadores	боксёров	boxeurs	pugili
+Oyna	Play	开始	プレイ	Spielen	Jugar	Jogar	Играть	Jouer	Gioca
+İzle	Watch	观战	観戦	Zuschauen	Ver	Assistir	Смотреть	Regarder	Guarda
+Sen oyna	You play	你来玩	あなたがプレイ	Du spielst	Juegas tú	Você joga	Играешь ты	Tu joues	Giochi tu
+Klavye	Keyboard	键盘	キーボード	Tastatur	Teclado	Teclado	Клавиатура	Clavier	Tastiera
+# kişi	# players	# 人	# 人	# Spieler	# jugadores	# jogadores	# игрока	# joueurs	# giocatori
+Botlar	Bots	机器人	ボット	Bots	Bots	Bots	Боты	Bots	Bot
+Kolay	Easy	简单	イージー	Leicht	Fácil	Fácil	Легко	Facile	Facile
+Orta	Medium	中等	ノーマル	Mittel	Medio	Médio	Средне	Moyen	Medio
+Zor	Hard	困难	ハード	Schwer	Difícil	Difícil	Сложно	Difficile	Difficile
+Hız	Speed	速度	速度	Tempo	Velocidad	Velocidade	Скорость	Vitesse	Velocità
+Ağır	Slow	慢	遅い	Langsam	Lento	Lento	Медленно	Lent	Lento
+Normal	Normal	普通	普通	Normal	Normal	Normal	Обычно	Normal	Normale
+Hızlı	Fast	快	速い	Schnell	Rápido	Rápido	Быстро	Rapide	Veloce
+İkiniz	You two	你们两个	ふたりで	Ihr zwei	Vosotros dos	Vocês dois	Вы вдвоём	Vous deux	Voi due
+Aynı takım	Same team	同队	同じチーム	Gleiches Team	Mismo equipo	Mesma equipe	Одна команда	Même équipe	Stessa squadra
+Rakip	Rivals	对手	ライバル	Gegner	Rivales	Rivais	Соперники	Rivaux	Rivali
+Seçen	Picking	选择者	選択中	Wählt	Elige	Escolhendo	Выбирает	Choisit	Sceglie
+Oyuncu #	Player #	玩家 #	プレイヤー #	Spieler #	Jugador #	Jogador #	Игрок #	Joueur #	Giocatore #
+KİLİTLİ	LOCKED	已锁定	ロック中	GESPERRT	BLOQUEADO	BLOQUEADO	ЗАКРЫТО	VERROUILLÉ	BLOCCATO
+KAFESE GİR!	ENTER THE CAGE!	进入擂台！	ケージに入れ！	AB IN DEN KÄFIG!	¡ENTRA EN LA JAULA!	ENTRE NA JAULA!	В КЛЕТКУ!	ENTRE DANS LA CAGE !	ENTRA NELLA GABBIA!
+ONLINE	ONLINE	在线	オンライン	ONLINE	EN LÍNEA	ONLINE	ОНЛАЙН	EN LIGNE	ONLINE
+Sol başparmak: yürü    Sağ başparmak: vur	Left thumb: move    Right thumb: hit	左拇指：移动    右拇指：攻击	左親指：移動    右親指：攻撃	Linker Daumen: laufen    Rechter Daumen: schlagen	Pulgar izquierdo: moverse    Pulgar derecho: golpear	Polegar esquerdo: andar    Polegar direito: bater	Левый большой палец: ходьба    Правый: удар	Pouce gauche : bouger    Pouce droit : frapper	Pollice sinistro: muoviti    Pollice destro: colpisci
+Yön:	Move:	方向：	移動：	Richtung:	Dirección:	Direção:	Направление:	Direction :	Direzione:
+yön	move	方向	移動	Richtung	dirección	direção	направление	direction	direzione
+Yumruk	Punch	拳	パンチ	Schlag	Puñetazo	Soco	Удар рукой	Coup de poing	Pugno
+Tekme	Kick	踢	キック	Tritt	Patada	Chute	Удар ногой	Coup de pied	Calcio
+Süper	Super	大招	スーパー	Super	Súper	Super	Супер	Super	Super
+Geri çek ya da KORUN: korun	Pull back or GUARD: block	后拉或按防御：格挡	後ろに引くかガード：防御	Zurückziehen oder DECKUNG: blocken	Tira atrás o GUARDIA: bloquear	Puxe para trás ou GUARDA: defender	Назад или ЗАЩИТА: блок	Recule ou GARDE : bloquer	Indietro o GUARDIA: parare
+Geri → ileri + Yumruk: ÖZEL VURUŞ	Back → forward + Punch: SPECIAL HIT	后 → 前 + 拳：特殊攻击	後ろ → 前 + パンチ：特殊攻撃	Zurück → vor + Schlag: SPEZIALSCHLAG	Atrás → adelante + Puñetazo: GOLPE ESPECIAL	Trás → frente + Soco: GOLPE ESPECIAL	Назад → вперёд + Удар: ОСОБЫЙ УДАР	Arrière → avant + Poing : COUP SPÉCIAL	Indietro → avanti + Pugno: COLPO SPECIALE
+Geri → ileri + Tekme: dönen	Back → forward + Kick: spinning	后 → 前 + 踢：旋转踢	後ろ → 前 + キック：回転	Zurück → vor + Tritt: Drehung	Atrás → adelante + Patada: giratoria	Trás → frente + Chute: giratório	Назад → вперёд + Нога: с разворота	Arrière → avant + Pied : tournant	Indietro → avanti + Calcio: rotante
+Eğil → Yumruk: aparkat	Duck → Punch: uppercut	下蹲 → 拳：上勾拳	しゃがみ → パンチ：アッパー	Ducken → Schlag: Aufwärtshaken	Agacharse → Puñetazo: gancho	Abaixar → Soco: gancho	Пригнуться → Удар: апперкот	S'accroupir → Poing : uppercut	Abbassati → Pugno: montante
+Kaç → Yumruk: dönen yumruk	Dodge → Punch: spinning punch	闪避 → 拳：旋转拳	回避 → パンチ：回転パンチ	Ausweichen → Schlag: Drehschlag	Esquivar → Puñetazo: puño giratorio	Esquivar → Soco: soco giratório	Уклон → Удар: удар с разворота	Esquive → Poing : poing tournant	Schiva → Pugno: pugno rotante
+Kaç → Tekme: uçan tekme	Dodge → Kick: flying kick	闪避 → 踢：飞踢	回避 → キック：飛び蹴り	Ausweichen → Tritt: Flugkick	Esquivar → Patada: patada voladora	Esquivar → Chute: voadora	Уклон → Нога: удар в прыжке	Esquive → Pied : coup de pied sauté	Schiva → Calcio: calcio volante
+Her karakterin rauntta # süperi var	Each fighter has # super per round	每个角色每回合有 # 次大招	各キャラはラウンドごとにスーパー #回	Jeder Kämpfer hat # Super pro Runde	Cada luchador tiene # súper por ronda	Cada lutador tem # super por round	У каждого бойца # супер за раунд	Chaque combattant a # super par round	Ogni lottatore ha # super per round
+Süper gelince KORUN: %# az	GUARD when a super comes: #% less	大招来时防御：伤害减少 #%	スーパーが来たらガード：#% 軽減	Bei Super DECKUNG: #% weniger	GUARDIA ante un súper: #% menos	GUARDA no super: #% a menos	ЗАЩИТА от супера: на #% меньше	GARDE face au super : #% de moins	GUARDIA contro il super: #% in meno
+Nefesin biterse vuruşun zayıflar	Out of stamina = weaker hits	体力耗尽攻击会变弱	スタミナ切れで攻撃が弱まる	Ohne Ausdauer schwächere Schläge	Sin aguante golpeas más flojo	Sem fôlego, golpes mais fracos	Без выносливости удары слабее	Sans endurance, coups plus faibles	Senza resistenza colpi più deboli
+M: ses	M: sound	M：声音	M：サウンド	M: Ton	M: sonido	M: som	M: звук	M : son	M: audio
+Hesap Sv #'te altınla ya da hemen satın al	Unlock with gold at Account Lv # or buy now	账号等级 # 时用金币解锁或立即购买	アカウントLv# でゴールド解放、または今すぐ購入	Mit Gold ab Konto-Lv # oder jetzt kaufen	Con oro en nivel de cuenta # o cómpralo ya	Com ouro no nível de conta # ou compre já	За золото на уровне аккаунта # или купи сейчас	Avec de l'or au niv. de compte # ou achète maintenant	Con l'oro al livello account # o compralo ora
+Hesap Sv	Account Lv	账号等级	アカウントLv	Konto-Lv	Nivel de cuenta	Nível da conta	Уровень аккаунта	Niv. de compte	Livello account
+SÜPER	SUPER	大招	スーパー	SUPER	SÚPER	SUPER	СУПЕР	SUPER	SUPER
+ÖZEL	SPECIAL	特殊	特殊	SPEZIAL	ESPECIAL	ESPECIAL	ОСОБОЕ	SPÉCIAL	SPECIALE
+AVANTAJ	PERK	优势	特性	VORTEIL	VENTAJA	VANTAGEM	ПРЕИМУЩЕСТВО	ATOUT	VANTAGGIO
+PUAN	POINTS	积分	ポイント	PUNKTE	PUNTOS	PONTOS	ОЧКИ	POINTS	PUNTI
+Vuruş +%#	Hit +#%	攻击 +#%	攻撃 +#%	Schlag +#%	Golpe +#%	Golpe +#%	Удар +#%	Frappe +#%	Colpo +#%
+Can +%#	HP +#%	生命 +#%	体力 +#%	LP +#%	Vida +#%	Vida +#%	Здоровье +#%	PV +#%	Vita +#%
+Sıradaki:	Next:	下一个：	次：	Nächstes:	Siguiente:	Próximo:	Далее:	Suivant :	Prossimo:
+Her şey açık!	Everything unlocked!	全部已解锁！	すべて解放済み！	Alles freigeschaltet!	¡Todo desbloqueado!	Tudo desbloqueado!	Всё открыто!	Tout est débloqué !	Tutto sbloccato!
+SV	LV	级	Lv	LV	NV	NV	УР	NIV	LV
+SV #	LV #	# 级	Lv #	LV #	NV #	NV #	УР #	NIV #	LV #
+RAUNT	ROUND	回合	ラウンド	RUNDE	RONDA	ROUND	РАУНД	ROUND	ROUND
+RAUNT #	ROUND #	第 # 回合	ラウンド #	RUNDE #	RONDA #	ROUND #	РАУНД #	ROUND #	ROUND #
+SÜPER!	SUPER!	大招！	スーパー！	SUPER!	¡SÚPER!	SUPER!	СУПЕР!	SUPER !	SUPER!
+EFSANE!	LEGENDARY!	传奇！	伝説！	LEGENDÄR!	¡LEGENDARIO!	LENDÁRIO!	ЛЕГЕНДАРНО!	LÉGENDAIRE !	LEGGENDARIO!
+MÜTHİŞ!	AWESOME!	太棒了！	すごい！	KLASSE!	¡GENIAL!	INCRÍVEL!	ПОТРЯСАЮЩЕ!	GÉNIAL !	FANTASTICO!
+VURUŞ!	HIT!	命中！	ヒット！	TREFFER!	¡GOLPE!	ACERTOU!	ПОПАДАНИЕ!	TOUCHÉ !	COLPITO!
+KORUNDUN!	YOU BLOCKED!	挡住了！	ガードした！	GEBLOCKT!	¡BLOQUEASTE!	VOCÊ DEFENDEU!	ТЫ ЗАЩИТИЛСЯ!	BLOQUÉ !	HAI PARATO!
+KORUN'A BAS!	PRESS GUARD!	按防御！	ガードを押せ！	DRÜCK DECKUNG!	¡PULSA GUARDIA!	APERTE GUARDA!	ЖМИ ЗАЩИТУ!	APPUIE SUR GARDE !	PREMI GUARDIA!
+KORUN!	GUARD!	防御！	ガード！	DECKUNG!	¡GUARDIA!	GUARDA!	ЗАЩИЩАЙСЯ!	GARDE !	GUARDIA!
+HASAR!	DAMAGE!	伤害！	ダメージ！	SCHADEN!	¡DAÑO!	DANO!	УРОН!	DÉGÂTS !	DANNO!
+KİŞİ BİRDEN	AT ONCE	人同时	人同時	AUF EINMAL	A LA VEZ	DE UMA VEZ	СРАЗУ	D'UN COUP	IN UNA VOLTA
+SEN	YOU	你	あなた	DU	TÚ	VOCÊ	ТЫ	TOI	TU
+OYUNCU	PLAYER	玩家	プレイヤー	SPIELER	JUGADOR	JOGADOR	ИГРОК	JOUEUR	GIOCATORE
+(SEN)	(YOU)	（你）	（あなた）	(DU)	(TÚ)	(VOCÊ)	(ТЫ)	(TOI)	(TU)
+KIRMIZI	RED	红方	レッド	ROT	ROJO	VERMELHO	КРАСНЫЕ	ROUGE	ROSSO
+VS	VS	VS	VS	VS	VS	VS	VS	VS	VS
+MAVİ	BLUE	蓝方	ブルー	BLAU	AZUL	AZUL	СИНИЕ	BLEU	BLU
+HERKES TEK!	FREE-FOR-ALL!	混战！	バトロワ！	JEDER GEGEN JEDEN!	¡TODOS CONTRA TODOS!	TODOS CONTRA TODOS!	КАЖДЫЙ САМ ЗА СЕБЯ!	CHACUN POUR SOI !	TUTTI CONTRO TUTTI!
+Geçmek için dokun	Tap to skip	点击跳过	タップでスキップ	Tippen zum Überspringen	Toca para saltar	Toque para pular	Нажми, чтобы пропустить	Touche pour passer	Tocca per saltare
+Geçmek için bir tuşa bas	Press any key to skip	按任意键跳过	いずれかのキーでスキップ	Beliebige Taste zum Überspringen	Pulsa una tecla para saltar	Aperte uma tecla para pular	Нажми любую клавишу	Appuie sur une touche pour passer	Premi un tasto per saltare
+Korun	Guard	防御	ガード	Deckung	Guardia	Guarda	Защита	Garde	Guardia
+Eğil	Duck	下蹲	しゃがむ	Ducken	Agacharse	Abaixar	Пригнуться	S'accroupir	Abbassati
+Kaç	Dodge	闪避	回避	Ausweichen	Esquivar	Esquivar	Уклон	Esquive	Schiva
+#. OYUNCU	PLAYER #	玩家 #	プレイヤー #	SPIELER #	JUGADOR #	JOGADOR #	ИГРОК #	JOUEUR #	GIOCATORE #
+sol yumruk	left punch	左拳	左パンチ	linker Schlag	puño izquierdo	soco esquerdo	левой рукой	poing gauche	pugno sinistro
+sağ yumruk	right punch	右拳	右パンチ	rechter Schlag	puño derecho	soco direito	правой рукой	poing droit	pugno destro
+sol tekme	left kick	左踢	左キック	linker Tritt	patada izquierda	chute esquerdo	левой ногой	pied gauche	calcio sinistro
+sağ tekme	right kick	右踢	右キック	rechter Tritt	patada derecha	chute direito	правой ногой	pied droit	calcio destro
+korun	guard	防御	ガード	Deckung	guardia	guarda	защита	garde	guardia
+eğil	duck	下蹲	しゃがむ	ducken	agacharse	abaixar	пригнуться	s'accroupir	abbassati
+kaç	dodge	闪避	回避	ausweichen	esquivar	esquivar	уклон	esquive	schiva
+çelme	trip	绊腿	足払い	Beinstellen	zancadilla	rasteira	подножка	croche-pied	sgambetto
+özel	special	特殊	特殊	Spezial	especial	especial	особое	spécial	speciale
+dalış	dive	俯冲	ダイブ	Sprung	plancha	mergulho	нырок	plongeon	tuffo
+dönen y.	spin p.	旋转拳	回転P	Dreh-S.	giro p.	giro s.	разв. рукой	poing t.	pugno r.
+dönen t.	spin k.	旋转踢	回転K	Dreh-T.	giro pat.	giro c.	разв. ногой	pied t.	calcio r.
+süper: bu raunt bitti	super: used this round	大招：本回合已用	スーパー：使用済み	Super: diese Runde verbraucht	súper: usado esta ronda	super: usado neste round	супер: использован	super : déjà utilisé	super: già usato
+süper:	super:	大招：	スーパー：	Super:	súper:	super:	супер:	super :	super:
+YUMRUK	PUNCH	拳	パンチ	SCHLAG	PUÑO	SOCO	УДАР	POING	PUGNO
+DÖNEN	SPIN	旋转	回転	DREHEN	GIRO	GIRO	РАЗВОРОТ	TOURNANT	ROTANTE
+TUT	GRAB	抓	つかむ	PACKEN	AGARRAR	AGARRAR	ЗАХВАТ	SAISIR	AFFERRA
+UÇAN	FLYING	飞	飛ぶ	FLIEGEND	VOLADORA	VOADORA	В ПРЫЖКЕ	SAUTÉ	VOLANTE
+KAPALI	OFF	关闭	オフ	AUS	DESACTIVADO	DESLIGADO	ВЫКЛ	DÉSACTIVÉ	SPENTO
+KORUNUYORSUN	YOU'RE GUARDING	正在防御	ガード中	DU DECKST DICH	TE ESTÁS CUBRIENDO	VOCÊ ESTÁ NA GUARDA	ТЫ В ЗАЩИТЕ	TU ES EN GARDE	SEI IN GUARDIA
+geri çek = korun	pull back = guard	后拉 = 防御	後ろ = ガード	zurück = Deckung	atrás = guardia	trás = guarda	назад = защита	recule = garde	indietro = guardia
+SÜPER HAZIR	SUPER READY	大招就绪	スーパー準備完了	SUPER BEREIT	SÚPER LISTO	SUPER PRONTO	СУПЕР ГОТОВ	SUPER PRÊT	SUPER PRONTO
+▼ SEN	▼ YOU	▼ 你	▼ あなた	▼ DU	▼ TÚ	▼ VOCÊ	▼ ТЫ	▼ TOI	▼ TU
+KORUNUYOR	GUARDING	防御中	ガード中	DECKT SICH	SE CUBRE	NA GUARDA	В ЗАЩИТЕ	EN GARDE	IN GUARDIA
+EĞİLDİ	DUCKED	下蹲了	しゃがんだ	GEDUCKT	SE AGACHÓ	ABAIXOU	ПРИГНУЛСЯ	ACCROUPI	ABBASSATO
+EĞİL!	DUCK!	蹲下！	しゃがめ！	DUCKEN!	¡AGÁCHATE!	ABAIXE!	ПРИГНИСЬ!	BAISSE-TOI !	ABBASSATI!
+ŞAMPİYON	CHAMPION	冠军	チャンピオン	CHAMPION	CAMPEÓN	CAMPEÃO	ЧЕМПИОН	CHAMPION	CAMPIONE
+ALDI	WINS	获胜	の勝ち	GEWINNT	GANA	VENCE	ПОБЕЖДАЕТ	GAGNE	VINCE
+DÖVÜŞ	FIGHT	开打	ファイト	KAMPF	PELEA	LUTE	БОЙ	COMBAT	COMBATTI
+BERABERE	DRAW	平局	引き分け	UNENTSCHIEDEN	EMPATE	EMPATE	НИЧЬЯ	MATCH NUL	PAREGGIO
+ŞAMPİYON!	CHAMPION!	冠军！	チャンピオン！	CHAMPION!	¡CAMPEÓN!	CAMPEÃO!	ЧЕМПИОН!	CHAMPION !	CAMPIONE!
+Geliştirici modu: her şey açık!	Developer mode: everything unlocked!	开发者模式：全部解锁！	開発者モード：全解放！	Entwicklermodus: alles frei!	Modo desarrollador: ¡todo desbloqueado!	Modo desenvolvedor: tudo liberado!	Режим разработчика: всё открыто!	Mode développeur : tout débloqué !	Modalità sviluppatore: tutto sbloccato!
+Geliştirici modu kapandı	Developer mode off	开发者模式已关闭	開発者モード終了	Entwicklermodus aus	Modo desarrollador desactivado	Modo desenvolvedor desligado	Режим разработчика выключен	Mode développeur désactivé	Modalità sviluppatore disattivata
+SEVİYE	LEVEL	等级	レベル	LEVEL	NIVEL	NÍVEL	УРОВЕНЬ	NIVEAU	LIVELLO
+SEVİYE #	LEVEL #	等级 #	レベル #	LEVEL #	NIVEL #	NÍVEL #	УРОВЕНЬ #	NIVEAU #	LIVELLO #
+EN ÜST	MAX	已满级	最大	MAX	MÁX	MÁX	МАКС	MAX	MAX
+yıldız	stars	星	スター	Sterne	estrellas	estrelas	звёзд	étoiles	stelle
+GÜNÜN HEDEFLERİ	DAILY GOALS	每日目标	デイリー目標	TAGESZIELE	OBJETIVOS DEL DÍA	METAS DO DIA	ЦЕЛИ ДНЯ	OBJECTIFS DU JOUR	OBIETTIVI DEL GIORNO
+# dk sonra yenilenir	Refreshes in # min	# 分钟后刷新	# 分後に更新	Neu in # Min.	Se renueva en # min	Renova em # min	Обновится через # мин	Renouvelé dans # min	Si rinnova tra # min
+dk sonra yenilenir	min until refresh	分钟后刷新	分後に更新	Min. bis zur Erneuerung	min para renovar	min para renovar	мин до обновления	min avant renouvellement	min al rinnovo
+ALINDI	CLAIMED	已领取	受取済み	ABGEHOLT	RECOGIDO	RESGATADO	ПОЛУЧЕНО	RÉCUPÉRÉ	RISCATTATO
+AL	CLAIM	领取	受け取る	HOLEN	RECOGER	RESGATAR	ЗАБРАТЬ	RÉCUPÉRER	RISCATTA
+AL  +#	CLAIM  +#	领取  +#	受け取る  +#	HOLEN  +#	RECOGER  +#	RESGATAR  +#	ЗАБРАТЬ  +#	RÉCUPÉRER  +#	RISCATTA  +#
+altın!	gold!	金币！	ゴールド！	Gold!	¡oro!	ouro!	золота!	or !	oro!
++# altın!	+# gold!	+# 金币！	+# ゴールド！	+# Gold!	¡+# oro!	+# ouro!	+# золота!	+# or !	+# oro!
+YILDIZ ÖDÜLÜ:	STAR REWARD:	星星奖励：	スター報酬：	STERNE-BELOHNUNG:	PREMIO DE ESTRELLAS:	PRÊMIO DE ESTRELAS:	НАГРАДА ЗА ЗВЁЗДЫ:	RÉCOMPENSE D'ÉTOILES :	PREMIO STELLE:
+# yıldız kaldı · maç oynayarak yıldız kazanırsın	# stars to go · play matches to earn stars	还差 # 颗星 · 打比赛赚星星	あと # スター · 試合でスターを獲得	Noch # Sterne · Sterne gibt's durch Matches	Faltan # estrellas · juega partidas para ganarlas	Faltam # estrelas · jogue partidas para ganhar	Осталось # звёзд · играй матчи, чтобы их получать	Encore # étoiles · joue des matchs pour en gagner	Mancano # stelle · gioca partite per ottenerle
+BÜTÜN YILDIZ ÖDÜLLERİ ALINDI!	ALL STAR REWARDS CLAIMED!	所有星星奖励已领取！	スター報酬をすべて獲得！	ALLE STERNE-BELOHNUNGEN ABGEHOLT!	¡TODOS LOS PREMIOS DE ESTRELLAS RECOGIDOS!	TODOS OS PRÊMIOS DE ESTRELAS RESGATADOS!	ВСЕ НАГРАДЫ ЗА ЗВЁЗДЫ ПОЛУЧЕНЫ!	TOUTES LES RÉCOMPENSES D'ÉTOILES RÉCUPÉRÉES !	TUTTI I PREMI STELLE RISCATTATI!
+ÖDÜL YOLU	REWARD ROAD	奖励之路	報酬ロード	BELOHNUNGSPFAD	CAMINO DE PREMIOS	TRILHA DE PRÊMIOS	ПУТЬ НАГРАД	CHEMIN DES RÉCOMPENSES	PERCORSO PREMI
+TAKIM DÖVÜŞÜ	TEAM FIGHT	团队战	チーム戦	TEAMKAMPF	PELEA POR EQUIPOS	LUTA EM EQUIPE	КОМАНДНЫЙ БОЙ	COMBAT D'ÉQUIPE	LOTTA A SQUADRE
+HERKES TEK	FREE-FOR-ALL	混战	バトロワ	JEDER GEGEN JEDEN	TODOS CONTRA TODOS	TODOS CONTRA TODOS	КАЖДЫЙ САМ ЗА СЕБЯ	CHACUN POUR SOI	TUTTI CONTRO TUTTI
+# KİŞİ	# PLAYERS	# 人	# 人	# SPIELER	# JUGADORES	# JOGADORES	# ИГРОКА	# JOUEURS	# GIOCATORI
+BOTLAR	BOTS	机器人	ボット	BOTS	BOTS	BOTS	БОТЫ	BOTS	BOT
+KOLAY	EASY	简单	イージー	LEICHT	FÁCIL	FÁCIL	ЛЕГКО	FACILE	FACILE
+ORTA	MEDIUM	中等	ノーマル	MITTEL	MEDIO	MÉDIO	СРЕДНЕ	MOYEN	MEDIO
+ZOR	HARD	困难	ハード	SCHWER	DIFÍCIL	DIFÍCIL	СЛОЖНО	DIFFICILE	DIFFICILE
+DEĞİŞTİR	CHANGE	更换	変更	ÄNDERN	CAMBIAR	TROCAR	СМЕНИТЬ	CHANGER	CAMBIA
+KİLİTLİ KARAKTER	LOCKED FIGHTER	角色未解锁	ロック中のキャラ	GESPERRTER KÄMPFER	LUCHADOR BLOQUEADO	LUTADOR BLOQUEADO	БОЕЦ ЗАКРЫТ	COMBATTANT VERROUILLÉ	LOTTATORE BLOCCATO
+Bu karakter kilitli: Karakterlerim'den aç	This fighter is locked: unlock it in My Fighters	该角色未解锁：在“我的角色”中解锁	このキャラはロック中：マイキャラで解放	Kämpfer gesperrt: in Meine Kämpfer freischalten	Luchador bloqueado: desbloquéalo en Mis luchadores	Lutador bloqueado: desbloqueie em Meus lutadores	Боец закрыт: открой в «Мои бойцы»	Combattant verrouillé : débloque-le dans Mes combattants	Lottatore bloccato: sbloccalo in I miei lottatori
+ANTRENMAN	TRAINING	训练	トレーニング	TRAINING	ENTRENAMIENTO	TREINO	ТРЕНИРОВКА	ENTRAÎNEMENT	ALLENAMENTO
+Bu karakter kilitli	This fighter is locked	该角色未解锁	このキャラはロック中	Kämpfer gesperrt	Luchador bloqueado	Lutador bloqueado	Боец закрыт	Combattant verrouillé	Lottatore bloccato
+HAREKETLER	MOVES	招式	技一覧	MOVES	MOVIMIENTOS	GOLPES	ПРИЁМЫ	COUPS	MOSSE
+MAÇ AYARLARI	MATCH SETTINGS	比赛设置	試合設定	MATCH-EINSTELLUNGEN	AJUSTES DE PARTIDA	CONFIGURAR PARTIDA	НАСТРОЙКИ МАТЧА	RÉGLAGES DU MATCH	IMPOSTAZIONI PARTITA
+TAMAM	OK	确定	OK	OK	OK	OK	ОК	OK	OK
+OYNA	PLAY	开始	プレイ	SPIELEN	JUGAR	JOGAR	ИГРАТЬ	JOUER	GIOCA
+KARAKTER	FIGHTER	角色	キャラ	KÄMPFER	LUCHADOR	LUTADOR	БОЕЦ	COMBATTANT	LOTTATORE
+MAĞAZA	SHOP	商店	ショップ	SHOP	TIENDA	LOJA	МАГАЗИН	BOUTIQUE	NEGOZIO
+HEDEFLER	GOALS	目标	目標	ZIELE	OBJETIVOS	METAS	ЦЕЛИ	OBJECTIFS	OBIETTIVI
+SIRALAMA	RANKING	排行榜	ランキング	RANGLISTE	CLASIFICACIÓN	RANKING	РЕЙТИНГ	CLASSEMENT	CLASSIFICA
+HESAP SEVİYESİ	ACCOUNT LEVEL	账号等级	アカウントレベル	KONTOLEVEL	NIVEL DE CUENTA	NÍVEL DA CONTA	УРОВЕНЬ АККАУНТА	NIVEAU DU COMPTE	LIVELLO ACCOUNT
+Yükseltme	Upgrades	升级	強化	Upgrades	Mejoras	Melhorias	Улучшения	Améliorations	Potenziamenti
+Sv	Lv	级	Lv	Lv	Nv	Nv	Ур	Niv	Lv
+Sv #	Lv #	# 级	Lv #	Lv #	Nv #	Nv #	Ур #	Niv #	Lv #
+KARAKTERLER	FIGHTERS	角色	キャラ	KÄMPFER	LUCHADORES	LUTADORES	БОЙЦЫ	COMBATTANTS	LOTTATORI
+HIZLI MAÇ	QUICK MATCH	快速比赛	クイックマッチ	SCHNELLES MATCH	PARTIDA RÁPIDA	PARTIDA RÁPIDA	БЫСТРЫЙ МАТЧ	MATCH RAPIDE	PARTITA VELOCE
+Sol başparmak yürür, sağ başparmak vurur	Left thumb moves, right thumb hits	左拇指移动，右拇指攻击	左親指で移動、右親指で攻撃	Linker Daumen läuft, rechter schlägt	El pulgar izquierdo mueve, el derecho golpea	Polegar esquerdo anda, direito bate	Левый палец — ходьба, правый — удар	Pouce gauche pour bouger, droit pour frapper	Il pollice sinistro muove, il destro colpisce
+Geri çek, ileri it + YUMRUK: kombo yumruk	Pull back, push forward + PUNCH: punch combo	后拉再前推 + 拳：连环拳	後ろ→前 + パンチ：パンチコンボ	Zurück, vor + SCHLAG: Schlag-Kombo	Atrás, adelante + PUÑO: combo de puños	Trás, frente + SOCO: combo de socos	Назад, вперёд + УДАР: комбо руками	Arrière, avant + POING : combo de poings	Indietro, avanti + PUGNO: combo di pugni
++ TEKME: kombo tekme	+ KICK: kick combo	+ 踢：连环踢	+ キック：キックコンボ	+ TRITT: Tritt-Kombo	+ PATADA: combo de patadas	+ CHUTE: combo de chutes	+ НОГА: комбо ногами	+ PIED : combo de coups de pied	+ CALCIO: combo di calci
+Geri çek, ileri it + ÇELME: özel tutuş	Pull back, push forward + TRIP: special grab	后拉再前推 + 绊腿：特殊擒拿	後ろ→前 + 足払い：特殊つかみ	Zurück, vor + BEINSTELLEN: Spezialgriff	Atrás, adelante + ZANCADILLA: agarre especial	Trás, frente + RASTEIRA: agarrão especial	Назад, вперёд + ПОДНОЖКА: особый захват	Arrière, avant + CROCHE-PIED : prise spéciale	Indietro, avanti + SGAMBETTO: presa speciale
+ATIŞ ve TUZAK düğmeleri	SHOT and TRAP buttons	射击和陷阱按钮	ショットとトラップのボタン	SCHUSS- und FALLE-Tasten	Botones DISPARO y TRAMPA	Botões TIRO e ARMADILHA	Кнопки ВЫСТРЕЛ и ЛОВУШКА	Boutons TIR et PIÈGE	Pulsanti TIRO e TRAPPOLA
+Karakterin yalnız KAZANINCA güçlenir	Your fighter only gets stronger when you WIN	角色只有获胜才会变强	キャラは勝ったときだけ強くなる	Dein Kämpfer wird nur durch SIEGE stärker	Tu luchador solo mejora cuando GANAS	Seu lutador só fica mais forte quando VENCE	Боец становится сильнее только при ПОБЕДЕ	Ton combattant ne progresse qu'en GAGNANT	Il tuo lottatore migliora solo VINCENDO
+Geri, ileri + Yumruk: KOMBO YUMRUK	Back, forward + Punch: PUNCH COMBO	后、前 + 拳：连环拳	後ろ、前 + パンチ：パンチコンボ	Zurück, vor + Schlag: SCHLAG-KOMBO	Atrás, adelante + Puñetazo: COMBO DE PUÑOS	Trás, frente + Soco: COMBO DE SOCOS	Назад, вперёд + Удар: КОМБО РУКАМИ	Arrière, avant + Poing : COMBO DE POINGS	Indietro, avanti + Pugno: COMBO DI PUGNI
++ Tekme: KOMBO TEKME	+ Kick: KICK COMBO	+ 踢：连环踢	+ キック：キックコンボ	+ Tritt: TRITT-KOMBO	+ Patada: COMBO DE PATADAS	+ Chute: COMBO DE CHUTES	+ Нога: КОМБО НОГАМИ	+ Pied : COMBO DE COUPS DE PIED	+ Calcio: COMBO DI CALCI
+Geri, ileri + Çelme: ÖZEL TUTUŞ	Back, forward + Trip: SPECIAL GRAB	后、前 + 绊腿：特殊擒拿	後ろ、前 + 足払い：特殊つかみ	Zurück, vor + Beinstellen: SPEZIALGRIFF	Atrás, adelante + Zancadilla: AGARRE ESPECIAL	Trás, frente + Rasteira: AGARRÃO ESPECIAL	Назад, вперёд + Подножка: ОСОБЫЙ ЗАХВАТ	Arrière, avant + Croche-pied : PRISE SPÉCIALE	Indietro, avanti + Sgambetto: PRESA SPECIALE
+V: ATIŞ	V: SHOT	V：射击	V：ショット	V: SCHUSS	V: DISPARO	V: TIRO	V: ВЫСТРЕЛ	V : TIR	V: TIRO
+B: TUZAK	B: TRAP	B：陷阱	B：トラップ	B: FALLE	B: TRAMPA	B: ARMADILHA	B: ЛОВУШКА	B : PIÈGE	B: TRAPPOLA
+KOMBO	COMBO	连击	コンボ	KOMBO	COMBO	COMBO	КОМБО	COMBO	COMBO
+TEKME	KICK	踢	キック	TRITT	PATADA	CHUTE	НОГА	PIED	CALCIO
+KARAKTERLERİM	MY FIGHTERS	我的角色	マイキャラ	MEINE KÄMPFER	MIS LUCHADORES	MEUS LUTADORES	МОИ БОЙЦЫ	MES COMBATTANTS	I MIEI LOTTATORI
+açık	unlocked	已解锁	解放済み	frei	desbloqueados	liberados	открыто	débloqués	sbloccati
+# / # açık	# / # unlocked	已解锁 # / #	# / # 解放済み	# / # frei	# / # desbloqueados	# / # liberados	Открыто # / #	# / # débloqués	# / # sbloccati
+Özel hareket versiyonu yok · GELİŞTİR'den al	No special move versions · get them in UPGRADE	暂无特殊招式版本 · 去“升级”获取	特殊技のバージョンなし · 強化から入手	Keine Spezial-Versionen · im UPGRADE holen	Sin versiones especiales · consíguelas en MEJORAR	Sem versões especiais · pegue em MELHORAR	Нет версий особых приёмов · бери в УЛУЧШЕНИИ	Aucune version spéciale · obtiens-les dans AMÉLIORER	Nessuna versione speciale · prendile in POTENZIA
+EN ÜST AŞAMA	MAX STAGE	最高阶段	最終段階	HÖCHSTE STUFE	ETAPA MÁXIMA	ESTÁGIO MÁXIMO	МАКС. СТУПЕНЬ	ÉTAPE MAX	FASE MASSIMA
+HEMEN	NOW	立即	今すぐ	SOFORT	YA	JÁ	СЕЙЧАС	MAINTENANT	SUBITO
+AL ·	GET ·	获取 ·	入手 ·	HOLEN ·	CONSEGUIR ·	PEGAR ·	ВЗЯТЬ ·	OBTENIR ·	PRENDI ·
+açıldı!	unlocked!	已解锁！	解放！	freigeschaltet!	¡desbloqueado!	desbloqueado!	открыт!	débloqué !	sbloccato!
+Altının yetmiyor: # lazım	Not enough gold: need #	金币不足：需要 #	ゴールド不足：# 必要	Nicht genug Gold: # nötig	Te falta oro: necesitas #	Ouro insuficiente: precisa de #	Не хватает золота: нужно #	Pas assez d'or : il faut #	Oro insufficiente: servono #
+Altının yetmiyor:	Not enough gold:	金币不足：	ゴールド不足：	Nicht genug Gold:	Te falta oro:	Ouro insuficiente:	Не хватает золота:	Pas assez d'or :	Oro insufficiente:
+lazım	needed	需要	必要	nötig	necesario	necessário	нужно	requis	necessari
+Kilitli: hesap seviyen gelince altınla ya da hemen satın alarak aç	Locked: unlock with gold at your account level, or buy it now	未解锁：达到账号等级后用金币解锁，或立即购买	ロック中：アカウントレベル到達でゴールド解放、または今すぐ購入	Gesperrt: mit Gold ab deinem Kontolevel freischalten oder jetzt kaufen	Bloqueado: desbloquéalo con oro al llegar al nivel o cómpralo ya	Bloqueado: libere com ouro no nível da conta ou compre já	Закрыто: открой за золото на нужном уровне или купи сейчас	Verrouillé : débloque-le avec de l'or au bon niveau ou achète-le maintenant	Bloccato: sbloccalo con l'oro al tuo livello o compralo ora
+AÇ ·	UNLOCK ·	解锁 ·	解放 ·	FREISCHALTEN ·	DESBLOQUEAR ·	DESBLOQUEAR ·	ОТКРЫТЬ ·	DÉBLOQUER ·	SBLOCCA ·
+Hesap seviyen # olunca altınla açabilirsin	You can unlock it with gold at account level #	账号等级达到 # 时可用金币解锁	アカウントレベル # でゴールド解放できる	Ab Kontolevel # mit Gold freischaltbar	Podrás desbloquearlo con oro en el nivel #	Você pode liberar com ouro no nível #	Можно открыть за золото на уровне #	Déblocable avec de l'or au niveau #	Puoi sbloccarlo con l'oro al livello #
+Bekle…	Wait…	请稍候…	お待ちください…	Warte…	Espera…	Aguarde…	Подожди…	Patiente…	Attendi…
+HEMEN AL ·	BUY NOW ·	立即购买 ·	今すぐ購入 ·	JETZT KAUFEN ·	COMPRAR YA ·	COMPRAR JÁ ·	КУПИТЬ СЕЙЧАС ·	ACHETER ·	COMPRA ORA ·
+ANA KARAKTERİN:	YOUR MAIN FIGHTER:	你的主力角色：	メインキャラ：	DEIN HAUPTKÄMPFER:	TU LUCHADOR PRINCIPAL:	SEU LUTADOR PRINCIPAL:	ТВОЙ ОСНОВНОЙ БОЕЦ:	TON COMBATTANT PRINCIPAL :	IL TUO LOTTATORE PRINCIPALE:
+aldıkların yalnız ona işler	what you buy only applies to them	购买的物品仅对其生效	購入品はこのキャラだけに効く	Käufe gelten nur für ihn	lo que compres solo le afecta a él	o que você compra vale só para ele	покупки действуют только на него	tes achats ne s'appliquent qu'à lui	gli acquisti valgono solo per lui
+Hesap Sv #'de bedava	Free at Account Lv #	账号等级 # 时免费	アカウントLv# で無料	Gratis ab Konto-Lv #	Gratis en nivel de cuenta #	Grátis no nível de conta #	Бесплатно на уровне аккаунта #	Gratuit au niv. de compte #	Gratis al livello account #
+'de bedava	free	免费	で無料	gratis	gratis	grátis	бесплатно	gratuit	gratis
+TAKILI	EQUIPPED	已装备	装備中	AUSGERÜSTET	EQUIPADO	EQUIPADO	НАДЕТО	ÉQUIPÉ	EQUIPAGGIATO
+TAK	EQUIP	装备	装備	AUSRÜSTEN	EQUIPAR	EQUIPAR	НАДЕТЬ	ÉQUIPER	EQUIPAGGIA
+Vuruş stili çıkarıldı	Hit style removed	已卸下攻击风格	攻撃スタイルを外した	Schlagstil entfernt	Estilo de golpe quitado	Estilo de golpe removido	Стиль удара снят	Style de frappe retiré	Stile di colpo rimosso
+takıldı!	equipped!	已装备！	装備した！	ausgerüstet!	¡equipado!	equipado!	надето!	équipé !	equipaggiato!
+alındı!	purchased!	已购买！	購入した！	gekauft!	¡comprado!	comprado!	куплено!	acheté !	acquistato!
+HASAR	DAMAGE	伤害	ダメージ	SCHADEN	DAÑO	DANO	УРОН	DÉGÂTS	DANNO
+ŞU AN SENDE BU VAR	YOU HAVE THIS NOW	当前拥有	現在これを所持	DAS HAST DU JETZT	ESTO ES LO QUE TIENES	VOCÊ TEM ISTO AGORA	СЕЙЧАС У ТЕБЯ ЭТО	TU AS CECI ACTUELLEMENT	ORA HAI QUESTO
+ALDIN	OWNED	已拥有	所持	GEKAUFT	TUYO	SEU	КУПЛЕНО	ACQUIS	TUO
+Karakter Sv	Fighter Lv	角色等级	キャラLv	Kämpfer-Lv	Nivel del luchador	Nível do lutador	Уровень бойца	Niv. du combattant	Livello lottatore
+Karakter Sv #	Fighter Lv #	角色等级 #	キャラLv #	Kämpfer-Lv #	Nivel del luchador #	Nível do lutador #	Уровень бойца #	Niv. du combattant #	Livello lottatore #
+# altın · hemen: #	# gold · now: #	# 金币 · 立即：#	# ゴールド · 今すぐ：#	# Gold · sofort: #	# oro · ya: #	# ouro · já: #	# золота · сейчас: #	# or · maintenant : #	# oro · subito: #
+VURUŞ STİLLERİ	HIT STYLES	攻击风格	攻撃スタイル	SCHLAGSTILE	ESTILOS DE GOLPE	ESTILOS DE GOLPE	СТИЛИ УДАРОВ	STYLES DE FRAPPE	STILI DI COLPO
+En üst versiyon	Top version	最高版本	最上位バージョン	Höchste Version	Versión máxima	Versão máxima	Высшая версия	Version max	Versione massima
+Sonraki:	Next:	下一个：	次：	Nächste:	Siguiente:	Próxima:	Следующая:	Suivante :	Prossima:
+Hasar	Damage	伤害	ダメージ	Schaden	Daño	Dano	Урон	Dégâts	Danno
+Karakter Sv #'te bedava	Free at Fighter Lv #	角色等级 # 时免费	キャラLv# で無料	Gratis ab Kämpfer-Lv #	Gratis en nivel del luchador #	Grátis no nível do lutador #	Бесплатно на уровне бойца #	Gratuit au niv. du combattant #	Gratis al livello lottatore #
+alındı ve takıldı!	purchased and equipped!	已购买并装备！	購入して装備した！	gekauft und ausgerüstet!	¡comprado y equipado!	comprado e equipado!	куплено и надето!	acheté et équipé !	acquistato ed equipaggiato!
+altın eklendi! Teşekkürler!	gold added! Thank you!	金币已到账！谢谢！	ゴールド追加！ありがとう！	Gold hinzugefügt! Danke!	¡oro añadido! ¡Gracias!	ouro adicionado! Obrigado!	золото добавлено! Спасибо!	or ajouté ! Merci !	oro aggiunto! Grazie!
+Altınla güç, vuruş stili, aksesuar ve karakter alabilirsin	Use gold for power, hit styles, accessories and fighters	金币可购买力量、攻击风格、配饰和角色	ゴールドでパワー、攻撃スタイル、アクセサリー、キャラを購入	Mit Gold kaufst du Kraft, Schlagstile, Accessoires und Kämpfer	Con oro compras poder, estilos, accesorios y luchadores	Com ouro você compra poder, estilos, acessórios e lutadores	За золото — сила, стили ударов, аксессуары и бойцы	Avec l'or : puissance, styles, accessoires et combattants	Con l'oro compri potenza, stili, accessori e lottatori
+SATIN ALIMLARI GERİ YÜKLE	RESTORE PURCHASES	恢复购买	購入を復元	KÄUFE WIEDERHERSTELLEN	RESTAURAR COMPRAS	RESTAURAR COMPRAS	ВОССТАНОВИТЬ ПОКУПКИ	RESTAURER LES ACHATS	RIPRISTINA ACQUISTI
+Oynayarak da altın kazanırsın: her maç puanının dörtte biri	You also earn gold by playing: a quarter of each match's points	玩游戏也能赚金币：每场积分的四分之一	プレイでもゴールド獲得：各試合ポイントの4分の1	Gold gibt's auch durchs Spielen: ein Viertel der Matchpunkte	También ganas oro jugando: un cuarto de los puntos de cada partida	Você também ganha ouro jogando: um quarto dos pontos da partida	Золото дают и за игру: четверть очков матча	Tu gagnes aussi de l'or en jouant : un quart des points du match	Guadagni oro anche giocando: un quarto dei punti della partita
+yenilenir:	refreshes:	刷新：	更新：	erneuert:	se renueva:	renova:	обновление:	renouvellement :	si rinnova:
+Üçünü de bitir: bonus SÜRPRİZ YUMURTA	Finish all three: bonus SURPRISE EGG	全部完成：额外惊喜蛋	3つすべて達成：ボーナスのサプライズエッグ	Alle drei schaffen: Bonus-ÜBERRASCHUNGSEI	Completa los tres: HUEVO SORPRESA extra	Complete os três: OVO SURPRESA bônus	Выполни все три: бонусное ЯЙЦО-СЮРПРИЗ	Termine les trois : ŒUF SURPRISE bonus	Completa tutti e tre: UOVO SORPRESA bonus
+GİRİŞ SERİSİ	LOGIN STREAK	连续登录	ログイン連続	LOGIN-SERIE	RACHA DE ACCESO	SEQUÊNCIA DE LOGIN	СЕРИЯ ВХОДОВ	SÉRIE DE CONNEXIONS	SERIE DI ACCESSI
+#. GÜN	DAY #	第 # 天	# 日目	TAG #	DÍA #	DIA #	ДЕНЬ #	JOUR #	GIORNO #
+GÜNLÜK ÖDÜLÜ AL!	CLAIM DAILY REWARD!	领取每日奖励！	デイリー報酬を受け取る！	TAGESBELOHNUNG HOLEN!	¡RECOGE EL PREMIO DIARIO!	RESGATE O PRÊMIO DIÁRIO!	ЗАБЕРИ ЕЖЕДНЕВНУЮ НАГРАДУ!	RÉCUPÈRE LA RÉCOMPENSE DU JOUR !	RISCATTA IL PREMIO GIORNALIERO!
+Yarın gel, seriyi bozma! (#. gün)	Come back tomorrow, keep the streak! (day #)	明天再来，别断签！（第 # 天）	明日も来て連続記録をキープ！（# 日目）	Komm morgen wieder, halte die Serie! (Tag #)	¡Vuelve mañana, no rompas la racha! (día #)	Volte amanhã, não quebre a sequência! (dia #)	Приходи завтра, не прерывай серию! (день #)	Reviens demain, garde ta série ! (jour #)	Torna domani, non spezzare la serie! (giorno #)
+Yarın gel, seriyi bozma!	Come back tomorrow, keep the streak!	明天再来，别断签！	明日も来て連続記録をキープ！	Komm morgen wieder, halte die Serie!	¡Vuelve mañana, no rompas la racha!	Volte amanhã, não quebre a sequência!	Приходи завтра, не прерывай серию!	Reviens demain, garde ta série !	Torna domani, non spezzare la serie!
+#. gün	day #	第 # 天	# 日目	Tag #	día #	dia #	день #	jour #	giorno #
+YILDIZ YOLU	STAR ROAD	星星之路	スターロード	STERNENPFAD	CAMINO DE ESTRELLAS	TRILHA DE ESTRELAS	ЗВЁЗДНЫЙ ПУТЬ	CHEMIN DES ÉTOILES	PERCORSO STELLE
+SÜRPRİZ YUMURTALAR	SURPRISE EGGS	惊喜蛋	サプライズエッグ	ÜBERRASCHUNGSEIER	HUEVOS SORPRESA	OVOS SURPRESA	ЯЙЦА-СЮРПРИЗЫ	ŒUFS SURPRISE	UOVA SORPRESA
+boş	empty	空	空き	leer	vacío	vazio	пусто	vide	vuoto
+KIR!	CRACK!	砸开！	割る！	KNACKEN!	¡ROMPER!	QUEBRAR!	РАЗБИТЬ!	CASSER !	ROMPI!
+BEDAVA YUMURTA	FREE EGG	免费蛋	無料エッグ	GRATIS-EI	HUEVO GRATIS	OVO GRÁTIS	БЕСПЛАТНОЕ ЯЙЦО	ŒUF GRATUIT	UOVO GRATIS
+# dk sonra	in # min	# 分钟后	# 分後	in # Min.	en # min	em # min	через # мин	dans # min	tra # min
+Hazır!	Ready!	准备好了！	準備OK！	Bereit!	¡Listo!	Pronto!	Готово!	Prêt !	Pronto!
+Yumurta eklendi!	Egg added!	蛋已添加！	エッグ追加！	Ei hinzugefügt!	¡Huevo añadido!	Ovo adicionado!	Яйцо добавлено!	Œuf ajouté !	Uovo aggiunto!
+Yumurta yuvaların dolu	Your egg slots are full	蛋槽已满	エッグ枠がいっぱい	Deine Eierplätze sind voll	Tus huecos de huevos están llenos	Seus espaços de ovos estão cheios	Ячейки для яиц заполнены	Tes emplacements d'œufs sont pleins	I tuoi slot uova sono pieni
+ŞAMPİYON YUMURTASI	CHAMPION EGG	冠军蛋	チャンピオンエッグ	CHAMPION-EI	HUEVO DE CAMPEÓN	OVO DE CAMPEÃO	ЯЙЦО ЧЕМПИОНА	ŒUF DE CHAMPION	UOVO DEL CAMPIONE
+#/# galibiyet	#/# wins	#/# 胜	#/# 勝	#/# Siege	#/# victorias	#/# vitórias	#/# побед	#/# victoires	#/# vittorie
+Her # maçta bir yumurta çatlar:	An egg cracks every # matches:	每 # 场比赛孵出一个蛋：	# 試合ごとにエッグが割れる：	Alle # Matches knackt ein Ei:	Cada # partidas se abre un huevo:	A cada # partidas um ovo racha:	Каждые # матча трескается яйцо:	Un œuf éclot tous les # matchs :	Ogni # partite si schiude un uovo:
+PUAN YOLU	POINTS ROAD	积分之路	ポイントロード	PUNKTEPFAD	CAMINO DE PUNTOS	TRILHA DE PONTOS	ПУТЬ ОЧКОВ	CHEMIN DES POINTS	PERCORSO PUNTI
+GERİ	BACK	返回	戻る	ZURÜCK	ATRÁS	VOLTAR	НАЗАД	RETOUR	INDIETRO
+Maç oynadıkça yıldız kazanırsın; yıldızlar seviyeni yükseltir ve burada altın ile yumurta verir	Play matches to earn stars; stars raise your level and give gold and eggs here	打比赛赚星星；星星能提升等级并在这里换金币和蛋	試合でスターを獲得。スターでレベルが上がり、ここでゴールドとエッグがもらえる	Matches bringen Sterne; Sterne erhöhen dein Level und geben hier Gold und Eier	Juega para ganar estrellas; suben tu nivel y aquí dan oro y huevos	Jogue para ganhar estrelas; elas sobem seu nível e dão ouro e ovos aqui	Играй и получай звёзды: они поднимают уровень и дают здесь золото и яйца	Joue pour gagner des étoiles : elles montent ton niveau et donnent ici or et œufs	Gioca per guadagnare stelle: alzano il livello e qui danno oro e uova
+ENDER!	RARE!	稀有！	レア！	SELTEN!	¡RARO!	RARO!	РЕДКОЕ!	RARE !	RARO!
+GÜZEL!	NICE!	不错！	ナイス！	SCHÖN!	¡GENIAL!	LEGAL!	КЛАСС!	SYMPA !	BELLO!
+Dönerek tekme	Spinning kick	旋风腿	回し蹴り	Drehkick	Patada giratoria	Chute giratório	Удар ногой с разворота	Coup de pied tournant	Calcio rotante
+Ağır yumruk / tekme	Heavy punch / kick	重拳 / 重踢	強パンチ / 強キック	Schwerer Schlag / Tritt	Puñetazo / patada fuerte	Soco / chute forte	Тяжёлый удар рукой / ногой	Coup lourd poing / pied	Pugno / calcio pesante
+Düğmeyi basılı tut, bırak	Hold the button, then release	按住按钮再松开	ボタン長押しして離す	Taste halten, loslassen	Mantén el botón y suelta	Segure o botão e solte	Удерживай кнопку и отпусти	Maintiens le bouton puis relâche	Tieni premuto e rilascia
+Tuşu basılı tut, bırak	Hold the key, then release	按住按键再松开	キー長押しして離す	Taste halten, loslassen	Mantén la tecla y suelta	Segure a tecla e solte	Удерживай клавишу и отпусти	Maintiens la touche puis relâche	Tieni premuto il tasto e rilascia
+Çelme	Trip	绊腿	足払い	Beinstellen	Zancadilla	Rasteira	Подножка	Croche-pied	Sgambetto
+Korun · Eğil · Kaç	Guard · Duck · Dodge	防御 · 下蹲 · 闪避	ガード · しゃがみ · 回避	Deckung · Ducken · Ausweichen	Guardia · Agacharse · Esquivar	Guarda · Abaixar · Esquivar	Защита · Пригнуться · Уклон	Garde · S'accroupir · Esquive	Guardia · Abbassati · Schiva
+KORUN · EĞİL · KAÇ	GUARD · DUCK · DODGE	防御 · 下蹲 · 闪避	ガード · しゃがみ · 回避	DECKUNG · DUCKEN · AUSWEICHEN	GUARDIA · AGACHARSE · ESQUIVAR	GUARDA · ABAIXAR · ESQUIVAR	ЗАЩИТА · ПРИГНУТЬСЯ · УКЛОН	GARDE · S'ACCROUPIR · ESQUIVE	GUARDIA · ABBASSATI · SCHIVA
+Shift · Z · Boşluk	Shift · Z · Space	Shift · Z · 空格	Shift · Z · スペース	Shift · Z · Leertaste	Shift · Z · Espacio	Shift · Z · Espaço	Shift · Z · Пробел	Shift · Z · Espace	Shift · Z · Spazio
+Kombo yumruk:	Punch combo:	连环拳：	パンチコンボ：	Schlag-Kombo:	Combo de puños:	Combo de socos:	Комбо руками:	Combo de poings :	Combo di pugni:
+Geri, ileri + YUMRUK	Back, forward + PUNCH	后、前 + 拳	後ろ、前 + パンチ	Zurück, vor + SCHLAG	Atrás, adelante + PUÑO	Trás, frente + SOCO	Назад, вперёд + УДАР	Arrière, avant + POING	Indietro, avanti + PUGNO
+Geri, ileri + A	Back, forward + A	后、前 + A	後ろ、前 + A	Zurück, vor + A	Atrás, adelante + A	Trás, frente + A	Назад, вперёд + A	Arrière, avant + A	Indietro, avanti + A
+Kombo tekme:	Kick combo:	连环踢：	キックコンボ：	Tritt-Kombo:	Combo de patadas:	Combo de chutes:	Комбо ногами:	Combo de coups de pied :	Combo di calci:
+Geri, ileri + TEKME	Back, forward + KICK	后、前 + 踢	後ろ、前 + キック	Zurück, vor + TRITT	Atrás, adelante + PATADA	Trás, frente + CHUTE	Назад, вперёд + НОГА	Arrière, avant + PIED	Indietro, avanti + CALCIO
+Geri, ileri + D	Back, forward + D	后、前 + D	後ろ、前 + D	Zurück, vor + D	Atrás, adelante + D	Trás, frente + D	Назад, вперёд + D	Arrière, avant + D	Indietro, avanti + D
+Atış:	Shot:	射击：	ショット：	Schuss:	Disparo:	Tiro:	Выстрел:	Tir :	Tiro:
+ATIŞ (ya da EĞİL + ÇELME)	SHOT (or DUCK + TRIP)	射击（或 下蹲 + 绊腿）	ショット（または しゃがみ + 足払い）	SCHUSS (oder DUCKEN + BEINSTELLEN)	DISPARO (o AGACHARSE + ZANCADILLA)	TIRO (ou ABAIXAR + RASTEIRA)	ВЫСТРЕЛ (или ПРИГНУТЬСЯ + ПОДНОЖКА)	TIR (ou S'ACCROUPIR + CROCHE-PIED)	TIRO (o ABBASSATI + SGAMBETTO)
+Tuzak:	Trap:	陷阱：	トラップ：	Falle:	Trampa:	Armadilha:	Ловушка:	Piège :	Trappola:
+Özel tutuş:	Special grab:	特殊擒拿：	特殊つかみ：	Spezialgriff:	Agarre especial:	Agarrão especial:	Особый захват:	Prise spéciale :	Presa speciale:
+Geri, ileri + ÇELME	Back, forward + TRIP	后、前 + 绊腿	後ろ、前 + 足払い	Zurück, vor + BEINSTELLEN	Atrás, adelante + ZANCADILLA	Trás, frente + RASTEIRA	Назад, вперёд + ПОДНОЖКА	Arrière, avant + CROCHE-PIED	Indietro, avanti + SGAMBETTO
+Geri, ileri + E	Back, forward + E	后、前 + E	後ろ、前 + E	Zurück, vor + E	Atrás, adelante + E	Trás, frente + E	Назад, вперёд + E	Arrière, avant + E	Indietro, avanti + E
+Süper:	Super:	大招：	スーパー：	Super:	Súper:	Super:	Супер:	Super :	Super:
+Bar dolunca SÜPER	SUPER when the bar is full	能量满时按 大招	ゲージが満タンでスーパー	SUPER bei voller Leiste	SÚPER con la barra llena	SUPER com a barra cheia	СУПЕР при полной шкале	SUPER quand la barre est pleine	SUPER a barra piena
+Bar dolunca R	R when the bar is full	能量满时按 R	ゲージが満タンで R	R bei voller Leiste	R con la barra llena	R com a barra cheia	R при полной шкале	R quand la barre est pleine	R a barra piena
+Karakter:	Fighter:	角色：	キャラ：	Kämpfer:	Luchador:	Lutador:	Боец:	Combattant :	Lottatore:
+Mağaza > GELİŞTİR'den her hareketi yükselt	Upgrade every move in Shop > UPGRADE	在 商店 > 升级 中强化每个招式	ショップ > 強化 で全ての技を強化	Verbessere jeden Move im Shop > UPGRADE	Mejora cada movimiento en Tienda > MEJORAR	Melhore cada golpe em Loja > MELHORAR	Улучшай каждый приём в Магазин > УЛУЧШИТЬ	Améliore chaque coup dans Boutique > AMÉLIORER	Potenzia ogni mossa in Negozio > POTENZIA
+ANTRENMANDA DENE	TRY IN TRAINING	在训练中试试	トレーニングで試す	IM TRAINING TESTEN	PROBAR EN ENTRENAMIENTO	TESTAR NO TREINO	ПОПРОБОВАТЬ НА ТРЕНИРОВКЕ	ESSAYER À L'ENTRAÎNEMENT	PROVA IN ALLENAMENTO
+ANTRENMAN BİTTİ!	TRAINING COMPLETE!	训练完成！	トレーニング完了！	TRAINING GESCHAFFT!	¡ENTRENAMIENTO COMPLETADO!	TREINO CONCLUÍDO!	ТРЕНИРОВКА ЗАВЕРШЕНА!	ENTRAÎNEMENT TERMINÉ !	ALLENAMENTO COMPLETATO!
+Artık kafese hazırsın. Serbestçe dene ya da çık.	You're ready for the cage. Practice freely or exit.	你已准备好上擂台。自由练习或退出。	ケージの準備はOK。自由に練習するか終了しよう。	Du bist bereit für den Käfig. Übe frei oder beende.	Ya estás listo para la jaula. Practica libremente o sal.	Você está pronto para a jaula. Treine à vontade ou saia.	Ты готов к клетке. Тренируйся или выходи.	Tu es prêt pour la cage. Entraîne-toi librement ou quitte.	Sei pronto per la gabbia. Allenati liberamente o esci.
+AFERİN!	WELL DONE!	干得好！	お見事！	GUT GEMACHT!	¡BIEN HECHO!	MUITO BEM!	МОЛОДЕЦ!	BRAVO !	BEN FATTO!
+ATLA	SKIP	跳过	スキップ	ÜBERSPRINGEN	SALTAR	PULAR	ПРОПУСТИТЬ	PASSER	SALTA
+ÇIK	EXIT	退出	終了	BEENDEN	SALIR	SAIR	ВЫЙТИ	QUITTER	ESCI
+ADIN	YOUR NAME	你的名字	名前	DEIN NAME	TU NOMBRE	SEU NOME	ТВОЁ ИМЯ	TON NOM	IL TUO NOME
+BAŞKA AD	NEW NAME	换个名字	別の名前	ANDERER NAME	OTRO NOMBRE	OUTRO NOME	ДРУГОЕ ИМЯ	AUTRE NOM	ALTRO NOME
+HEMEN OYNA	PLAY NOW	立即开始	今すぐプレイ	JETZT SPIELEN	JUGAR YA	JOGAR AGORA	ИГРАТЬ СЕЙЧАС	JOUER MAINTENANT	GIOCA ORA
+Açık oda bulur. Kimse yoksa seviyene uygun botlarla başlar.	Finds an open room. If nobody's there, starts with bots at your level.	寻找开放房间。没人时会与你水平相当的机器人开始。	空きルームを探す。誰もいなければレベルに合ったボットで開始。	Sucht einen offenen Raum. Ist keiner da, startet es mit Bots auf deinem Level.	Busca una sala abierta. Si no hay nadie, empieza con bots de tu nivel.	Encontra uma sala aberta. Se não houver ninguém, começa com bots do seu nível.	Ищет открытую комнату. Если никого нет, начнёт с ботами твоего уровня.	Trouve un salon ouvert. Si personne n'est là, commence avec des bots de ton niveau.	Trova una stanza aperta. Se non c'è nessuno, inizia con bot del tuo livello.
+ODA KUR	CREATE ROOM	创建房间	ルーム作成	RAUM ERSTELLEN	CREAR SALA	CRIAR SALA	СОЗДАТЬ КОМНАТУ	CRÉER UN SALON	CREA STANZA
+Arkadaşların kodla girer	Friends join with a code	好友通过代码加入	友達はコードで参加	Freunde treten per Code bei	Tus amigos entran con un código	Amigos entram com um código	Друзья входят по коду	Tes amis rejoignent avec un code	Gli amici entrano con un codice
+KOD	CODE	代码	コード	CODE	CÓDIGO	CÓDIGO	КОД	CODE	CODICE
+GİR	JOIN	加入	参加	BEITRETEN	ENTRAR	ENTRAR	ВОЙТИ	REJOINDRE	ENTRA
+YANINDAKİ ODA:	NEARBY ROOM:	附近房间：	近くのルーム：	RAUM IN DER NÄHE:	SALA CERCANA:	SALA PRÓXIMA:	КОМНАТА РЯДОМ:	SALON À PROXIMITÉ :	STANZA VICINA:
+BAŞLIYOR…	STARTING…	即将开始…	開始中…	STARTET…	EMPEZANDO…	COMEÇANDO…	НАЧИНАЕМ…	ÇA COMMENCE…	SI INIZIA…
+Kimse yoksa botlarla başlayacaksın	If nobody joins, you'll start with bots	没人的话将与机器人开始	誰もいなければボットと開始	Wenn keiner kommt, startest du mit Bots	Si no entra nadie, empezarás con bots	Se ninguém entrar, você começa com bots	Если никого нет, начнёшь с ботами	Si personne ne vient, tu commenceras avec des bots	Se non entra nessuno, inizierai con i bot
+VAZGEÇ	CANCEL	取消	キャンセル	ABBRECHEN	CANCELAR	CANCELAR	ОТМЕНА	ANNULER	ANNULLA
+TAMAM!	OK!	好的！	OK！	OK!	¡OK!	OK!	ОК!	OK !	OK!
+KOPYALA	COPY	复制	コピー	KOPIEREN	COPIAR	COPIAR	КОПИРОВАТЬ	COPIER	COPIA
+Arkadaşına bu kodu yolla	Send this code to a friend	把代码发给好友	このコードを友達に送ろう	Schick diesen Code an einen Freund	Envía este código a un amigo	Envie este código a um amigo	Отправь этот код другу	Envoie ce code à un ami	Invia questo codice a un amico
+ODADASIN	YOU'RE IN THE ROOM	你在房间里	ルーム入室中	DU BIST IM RAUM	ESTÁS EN LA SALA	VOCÊ ESTÁ NA SALA	ТЫ В КОМНАТЕ	TU ES DANS LE SALON	SEI NELLA STANZA
+Aynı Wi-Fi'den girilir	Join from the same Wi-Fi	同一Wi-Fi下加入	同じWi-Fiから参加	Über dasselbe WLAN beitreten	Se entra desde la misma Wi-Fi	Entre pela mesma Wi-Fi	Вход из той же Wi-Fi	Rejoins depuis le même Wi-Fi	Si entra dalla stessa Wi-Fi
+Kurucu başlatınca maç açılır	The match starts when the host starts it	房主开始后比赛开启	ホストが開始すると試合が始まる	Das Match startet, wenn der Host startet	La partida empieza cuando el anfitrión la inicie	A partida começa quando o anfitrião iniciar	Матч начнётся, когда хост его запустит	Le match démarre quand l'hôte le lance	La partita inizia quando l'host la avvia
+BOT	BOT	机器人	ボット	BOT	BOT	BOT	БОТ	BOT	BOT
+HERKESE AÇIK	PUBLIC	公开	公開	ÖFFENTLICH	PÚBLICA	PÚBLICA	ОТКРЫТАЯ	PUBLIC	PUBBLICA
+YALNIZ KODLA	CODE ONLY	仅限代码	コードのみ	NUR MIT CODE	SOLO CON CÓDIGO	SÓ COM CÓDIGO	ТОЛЬКО ПО КОДУ	CODE UNIQUEMENT	SOLO CON CODICE
+Botlar kupa puanına göre	Bots match your trophy points	机器人按奖杯积分匹配	ボットはトロフィー数に合わせる	Bots passend zu deinen Pokalpunkten	Bots según tus puntos de trofeo	Bots de acordo com seus troféus	Боты по количеству кубков	Bots selon tes trophées	Bot in base ai tuoi trofei
+BAŞLAT!	START!	开始！	スタート！	START!	¡EMPEZAR!	INICIAR!	СТАРТ!	LANCER !	AVVIA!
+ODADAN ÇIK	LEAVE ROOM	离开房间	ルームを出る	RAUM VERLASSEN	SALIR DE LA SALA	SAIR DA SALA	ПОКИНУТЬ КОМНАТУ	QUITTER LE SALON	ESCI DALLA STANZA
+Bu kafes ikimize dar, ortak.	This cage ain't big enough for the two of us, partner.	这擂台容不下我们俩，伙计。	このケージは俺たち二人には狭すぎるぜ、相棒。	Der Käfig ist zu klein für uns beide, Partner.	Esta jaula es pequeña para los dos, compañero.	Esta jaula é pequena demais pra nós dois, parceiro.	В этой клетке нам двоим тесно, партнёр.	Cette cage est trop petite pour nous deux, l'ami.	Questa gabbia è troppo stretta per noi due, socio.
+Acı benim göbek adım!	Spicy is my middle name!	辣就是我的中间名！	激辛はオレのミドルネーム！	Scharf ist mein zweiter Vorname!	¡Picante es mi segundo nombre!	Picante é meu nome do meio!	Острота — моё второе имя!	Épicé, c'est mon deuxième prénom !	Piccante è il mio secondo nome!
+Potaya değil, kafana!	Not the hoop, your head!	不是篮筐，是你的头！	リングじゃなくてお前の頭だ！	Nicht in den Korb, auf deinen Kopf!	¡No a la canasta, a tu cabeza!	Não na cesta, na sua cabeça!	Не в кольцо, а в голову!	Pas dans le panier, sur ta tête !	Non nel canestro, sulla tua testa!
+Emret komutanım!	Yes sir, commander!	遵命，长官！	了解であります！	Zu Befehl, Kommandant!	¡A sus órdenes, comandante!	Às ordens, comandante!	Есть, командир!	À vos ordres, commandant !	Agli ordini, comandante!
+Altın benden, dayak senden.	I bring the gold, you bring the beating.	金子归我，挨揍归你。	金はオレ、殴られるのはお前。	Ich hab das Gold, du kriegst die Prügel.	Yo pongo el oro, tú los golpes.	O ouro é meu, a surra é sua.	Золото моё, тумаки твои.	L'or pour moi, la raclée pour toi.	L'oro a me, le botte a te.
+Mmmuah! Tam kıvamında dayak.	Mwah! A beating cooked to perfection.	么么哒！火候刚好的一顿揍。	ンマッ！絶妙な焼き加減のパンチ。	Mmmuah! Eine Tracht Prügel, perfekt gegart.	¡Mua! Una paliza en su punto.	Mmmuah! Surra no ponto certo.	Ммм-муа! Взбучка в самый раз.	Mmmuah ! Une raclée cuite à point.	Mmmuah! Botte cotte a puntino.
+İniş tamam. Dayak başlasın.	Landing complete. Let the beating begin.	着陆完毕。开打吧。	着陸完了。殴り合い開始。	Landung geglückt. Die Prügelei beginnt.	Aterrizaje completado. Que empiece la paliza.	Pouso concluído. Que comece a surra.	Посадка завершена. Начинаем драку.	Atterrissage réussi. Que la raclée commence.	Atterraggio completato. Che le botte abbiano inizio.
+VALHALLAAAA!	VALHALLAAAA!	瓦尔哈拉！	ヴァルハラーー！	WALHALLAAAA!	¡VALHALLAAAA!	VALHALLAAAA!	ВАЛЬХАЛЛААА!	VALHALLAAAA !	VALHALLAAAA!
+Beni görmedin. Ama ben gördüm.	You didn't see me. But I saw you.	你没看见我。但我看见你了。	お前は俺を見ていない。だが俺は見た。	Du hast mich nicht gesehen. Aber ich dich.	No me viste. Pero yo a ti sí.	Você não me viu. Mas eu vi você.	Ты меня не видел. А я тебя — да.	Tu ne m'as pas vu. Mais moi, si.	Non mi hai visto. Ma io sì.
+Ganimet nerde ganimet?	Where's the loot, where?	宝藏在哪儿？	お宝はどこだ、お宝は？	Wo ist die Beute, wo?	¿Dónde está el botín?	Cadê o tesouro, cadê?	Где добыча, где?	Où est le butin, où ?	Dov'è il bottino, dove?
+Bas bas baaas!	Drop the bass!	低音炸起来！	ベース上げろー！	Bass rein!	¡Sube el bajo!	Solta o grave!	Больше баса!	Monte les basses !	Alza i bassi!
+Sıradaki hasta!	Next patient!	下一位病人！	次の患者さん！	Der Nächste, bitte!	¡Siguiente paciente!	Próximo paciente!	Следующий пациент!	Patient suivant !	Il prossimo paziente!
+Yer yerinden oynayacak.	The ground is gonna shake.	大地都要震动了。	大地が揺れるぞ。	Gleich bebt die Erde.	La tierra va a temblar.	O chão vai tremer.	Земля задрожит.	Le sol va trembler.	La terra tremerà.
+Terliğimi çıkarttırma bana!	Don't make me take off my slipper!	别逼我脱拖鞋！	スリッパを脱がせないで！	Zwing mich nicht, den Pantoffel auszuziehen!	¡No me hagas quitarme la chancla!	Não me faça tirar o chinelo!	Не заставляй меня снимать тапок!	Ne m'oblige pas à enlever ma pantoufle !	Non farmi togliere la ciabatta!
+Acılı mı olsun, acısız mı?	Spicy or mild?	要辣还是不辣？	辛口？甘口？	Scharf oder mild?	¿Picante o suave?	Apimentado ou sem pimenta?	Острый или без перца?	Épicé ou doux ?	Piccante o normale?
+Diz çökün köftehorlar!	Kneel, peasants!	跪下，小的们！	ひざまずけ、者ども！	Kniet nieder, ihr Würstchen!	¡De rodillas, plebeyos!	Ajoelhem-se, plebeus!	На колени, холопы!	À genoux, manants !	In ginocchio, plebei!
+Sesi sonuna kadar açın!	Turn it all the way up!	音量开到最大！	音量MAXで！	Dreht voll auf!	¡Subid el volumen a tope!	Aumenta o som no máximo!	Громкость на максимум!	Montez le son à fond !	Volume al massimo!
+Topu bana at, gerisi kolay.	Pass me the ball, the rest is easy.	把球给我，剩下的很简单。	ボールをよこせ、あとは簡単だ。	Gib mir den Ball, der Rest ist einfach.	Pásame el balón, lo demás es fácil.	Passa a bola, o resto é fácil.	Дай мне мяч, остальное просто.	Passe-moi le ballon, le reste est facile.	Passami la palla, il resto è facile.
+Sarımsak kokusu... ve şimşek!	The smell of garlic... and lightning!	大蒜味……还有闪电！	ニンニクの香り……そして雷！	Knoblauchduft... und Blitz!	Olor a ajo... ¡y relámpago!	Cheiro de alho... e raio!	Запах чеснока... и молния!	Odeur d'ail... et foudre !	Odore d'aglio... e fulmini!
+Servis bende, sayı da!	My serve, my point!	发球是我的，分也是！	サーブも得点もオレのもの！	Mein Aufschlag, mein Punkt!	¡Mi saque, mi punto!	Meu saque, meu ponto!	Моя подача, моё очко!	Mon service, mon point !	Battuta mia, punto mio!
+Hık! Hangi biriniz... hık... dövüşecek?	Hic! Which one of you... hic... wants to fight?	嗝！你们哪个……嗝……要打？	ヒック！どいつが……ヒック……相手だ？	Hicks! Wer von euch... hicks... will kämpfen?	¡Hip! ¿Quién de vosotros... hip... quiere pelear?	Hic! Qual de vocês... hic... vai lutar?	Ик! Кто из вас... ик... будет драться?	Hic ! Lequel de vous... hic... veut se battre ?	Hic! Chi di voi... hic... vuole combattere?
+Bana yaklaşma... sonra söylemedi deme!	Don't come close... don't say I didn't warn you!	别靠近我……别说我没提醒你！	近づくなよ……言わなかったとは言わせない！	Komm mir nicht zu nah... sag nicht, ich hätte dich nicht gewarnt!	No te acerques... ¡luego no digas que no avisé!	Não chega perto... depois não diz que não avisei!	Не подходи... потом не говори, что не предупреждал!	Ne t'approche pas... ne dis pas que je ne t'ai pas prévenu !	Non avvicinarti... poi non dire che non ti avevo avvisato!
+Beğenmeyi ve abone olmayı unutma!	Don't forget to like and subscribe!	别忘了点赞和关注！	高評価とチャンネル登録よろしく！	Vergiss nicht zu liken und zu abonnieren!	¡No olvides dar like y suscribirte!	Não esquece de curtir e se inscrever!	Не забудь лайк и подписку!	N'oublie pas de liker et de t'abonner !	Non dimenticare like e iscrizione!
+seni seçtim	I choose you	我选你	君に決めた	ich wähle dich	te elijo a ti	eu escolho você	я выбираю тебя	je te choisis	scelgo te
+Ateş Yumruğu	Fire Fist	火焰拳	炎の拳	Feuerfaust	Puño de Fuego	Punho de Fogo	Огненный кулак	Poing de Feu	Pugno di Fuoco
+Buz Yumruğu	Ice Fist	冰霜拳	氷の拳	Eisfaust	Puño de Hielo	Punho de Gelo	Ледяной кулак	Poing de Glace	Pugno di Ghiaccio
+Elektrik Yumruğu	Thunder Fist	雷电拳	雷の拳	Donnerfaust	Puño Eléctrico	Punho Elétrico	Электрический кулак	Poing Électrique	Pugno Elettrico
+Kasırga Tekmesi	Hurricane Kick	旋风踢	竜巻キック	Wirbelsturm-Tritt	Patada Huracán	Chute Furacão	Удар-ураган	Coup de Pied Ouragan	Calcio Uragano
+Zehirli Vuruş	Venom Strike	剧毒打击	毒の一撃	Giftschlag	Golpe Venenoso	Golpe Venenoso	Ядовитый удар	Frappe Venimeuse	Colpo Velenoso
+Yapışkan Eldiven	Sticky Gloves	粘粘拳套	ネバネバグローブ	Klebehandschuhe	Guantes Pegajosos	Luvas Grudentas	Липкие перчатки	Gants Collants	Guantoni Appiccicosi
+Havaya Fırlatma	Launcher	上挑击飞	打ち上げ	Hochwurf	Lanzador	Lançador	Подброс	Lanceur	Lancio in Aria
+Can Emici	Life Drain	生命汲取	ライフドレイン	Lebensraub	Robavidas	Dreno de Vida	Похищение жизни	Vol de Vie	Risucchio Vitale
+Sersemleten Vuruş	Stunning Blow	眩晕打击	スタン打撃	Betäubungsschlag	Golpe Aturdidor	Golpe Atordoante	Оглушающий удар	Coup Étourdissant	Colpo Stordente
+Patlayan Yumruk	Exploding Fist	爆裂拳	爆裂拳	Explosivfaust	Puño Explosivo	Punho Explosivo	Взрывной кулак	Poing Explosif	Pugno Esplosivo
+Kritik Vuruş	Critical Hit	暴击	クリティカル	Kritischer Treffer	Golpe Crítico	Golpe Crítico	Критический удар	Coup Critique	Colpo Critico
+Altıpatlar Yumruğu	Six-Shooter Fist	左轮拳	六連発パンチ	Revolverfaust	Puño Revólver	Punho Revólver	Кулак-револьвер	Poing Revolver	Pugno Revolver
+Kement Düğümü	Lasso Knot	套索结	投げ縄結び	Lassoknoten	Nudo de Lazo	Nó de Laço	Петля лассо	Nœud de Lasso	Nodo del Lazo
+Rodeo Fırlatışı	Rodeo Toss	牛仔甩投	ロデオ投げ	Rodeo-Wurf	Lanzamiento Rodeo	Arremesso Rodeio	Бросок родео	Lancer de Rodéo	Lancio Rodeo
+Jalapeno Yumruğu	Jalapeño Punch	墨西哥辣椒拳	ハラペーニョパンチ	Jalapeño-Schlag	Puño Jalapeño	Soco Jalapeño	Удар халапеньо	Poing Jalapeño	Pugno Jalapeño
+Ekşi Salamura	Sour Brine	酸卤水	すっぱいピクルス液	Saure Lake	Salmuera Agria	Salmoura Azeda	Кислый рассол	Saumure Acide	Salamoia Acida
+Pinyata Patlaması	Piñata Burst	皮纳塔爆炸	ピニャータ破裂	Piñata-Explosion	Explosión Piñata	Explosão de Piñata	Взрыв пиньяты	Explosion de Piñata	Esplosione Pentolaccia
+Ribaund Aparkatı	Rebound Uppercut	篮板上勾拳	リバウンドアッパー	Rebound-Aufwärtshaken	Gancho de Rebote	Gancho de Rebote	Апперкот с подбора	Uppercut Rebond	Montante a Rimbalzo
+Üçlük Atış	Three-Pointer	三分球	スリーポイント	Dreier	Triple	Cesta de Três	Трёхочковый	Tir à Trois Points	Tiro da Tre
+Smaç Tekmesi	Dunk Kick	扣篮踢	ダンクキック	Dunk-Tritt	Patada Mate	Chute Enterrada	Удар-данк	Coup de Pied Smash	Calcio Schiacciata
+El Bombası	Grenade	手榴弹	手榴弾	Handgranate	Granada	Granada	Граната	Grenade	Granata
+Şok Copu	Shock Baton	电击棍	スタンバトン	Schockstab	Porra Eléctrica	Cassetete de Choque	Шокер	Matraque Électrique	Manganello Elettrico
+Limon Sıkma	Lemon Squeeze	挤柠檬	レモン絞り	Zitronenpresse	Exprimir Limón	Espremer Limão	Выжатый лимон	Presse-Citron	Spremuta di Limone
+Çöl Rüzgarı	Desert Wind	沙漠之风	砂漠の風	Wüstenwind	Viento del Desierto	Vento do Deserto	Ветер пустыни	Vent du Désert	Vento del Deserto
+Güneş Çarpması	Sunstroke	中暑	日射病	Sonnenstich	Insolación	Insolação	Солнечный удар	Coup de Soleil	Colpo di Sole
+Bataklık Kumu	Swamp Sand	沼泽沙	沼の砂	Sumpfsand	Arena Pantanosa	Areia do Pântano	Болотный песок	Sable des Marais	Sabbia di Palude
+Kızgın Tava	Hot Pan	烫锅	熱々フライパン	Heiße Pfanne	Sartén Ardiente	Frigideira Quente	Раскалённая сковорода	Poêle Brûlante	Padella Rovente
+Eriyen Peynir	Melting Cheese	融化奶酪	とろけるチーズ	Schmelzkäse	Queso Fundido	Queijo Derretendo	Тающий сыр	Fromage Fondant	Formaggio Filante
+Mısır Patlağı	Popcorn	爆米花	ポップコーン	Popcorn	Palomitas	Pipoca	Попкорн	Pop-corn	Popcorn
+Sıfır Yerçekimi	Zero Gravity	零重力	無重力	Schwerelosigkeit	Gravedad Cero	Gravidade Zero	Невесомость	Gravité Zéro	Gravità Zero
+Lazer Yumruk	Laser Fist	激光拳	レーザーパンチ	Laserfaust	Puño Láser	Punho Laser	Лазерный кулак	Poing Laser	Pugno Laser
+Uzay Ayazı	Space Frost	太空寒霜	宇宙の冷気	Weltraumfrost	Escarcha Espacial	Geada Espacial	Космический мороз	Givre Spatial	Gelo Spaziale
+Kalkan Kafası	Shield Bash	盾击	シールドバッシュ	Schildstoß	Golpe de Escudo	Golpe de Escudo	Удар щитом	Coup de Bouclier	Colpo di Scudo
+Kuzey Ayazı	Northern Frost	北境寒霜	北の冷気	Nordfrost	Escarcha del Norte	Geada do Norte	Северный мороз	Givre du Nord	Gelo del Nord
+Ejder Baltası	Dragon Axe	龙斧	ドラゴンアックス	Drachenaxt	Hacha Dragón	Machado do Dragão	Драконий топор	Hache du Dragon	Ascia del Drago
+Zehirli Shuriken	Poison Shuriken	毒手里剑	毒手裏剣	Gift-Shuriken	Shuriken Venenoso	Shuriken Venenoso	Ядовитый сюрикен	Shuriken Empoisonné	Shuriken Avvelenato
+Gölge Darbesi	Shadow Strike	暗影打击	影の一撃	Schattenschlag	Golpe Sombra	Golpe Sombrio	Удар тени	Frappe de l'Ombre	Colpo d'Ombra
+Basınç Noktası	Pressure Point	穴位打击	急所突き	Druckpunkt	Punto de Presión	Ponto de Pressão	Болевая точка	Point de Pression	Punto di Pressione
+Hazine Yağması	Treasure Raid	掠夺宝藏	お宝略奪	Schatzraub	Saqueo del Tesoro	Saque do Tesouro	Набег за сокровищами	Pillage du Trésor	Razzia del Tesoro
+Fırtınalı Deniz	Stormy Sea	暴风海	嵐の海	Stürmische See	Mar Tormentoso	Mar Tempestuoso	Штормовое море	Mer Déchaînée	Mare in Tempesta
+Top Güllesi	Cannonball	炮弹	砲弾	Kanonenkugel	Bala de Cañón	Bala de Canhão	Пушечное ядро	Boulet de Canon	Palla di Cannone
+Bas Düşüşü	Bass Drop	低音炸弹	ベースドロップ	Bass Drop	Caída del Bajo	Drop do Grave	Басовый дроп	Drop de Basses	Bass Drop
+Disko Şoku	Disco Shock	迪斯科震击	ディスコショック	Disco-Schock	Choque Disco	Choque Disco	Диско-шок	Choc Disco	Shock Disco
+Scratch Geri Sar	Scratch Rewind	搓碟倒带	スクラッチ巻き戻し	Scratch-Rückspulen	Scratch Rebobinado	Scratch Rebobinar	Скретч-перемотка	Scratch Rembobiné	Scratch Riavvolgi
+Kan Nakli	Transfusion	输血	輸血	Transfusion	Transfusión	Transfusão	Переливание	Transfusion	Trasfusione
+Yanlış Reçete	Wrong Prescription	开错药	処方ミス	Falsches Rezept	Receta Equivocada	Receita Errada	Не тот рецепт	Mauvaise Ordonnance	Ricetta Sbagliata
+Narkoz	Anesthesia	麻醉	麻酔	Narkose	Anestesia	Anestesia	Наркоз	Anesthésie	Anestesia
+Göbek İtişi	Belly Shove	肚皮推	おなか押し	Bauchstoß	Empujón de Panza	Empurrão de Barriga	Толчок пузом	Coup de Bidon	Spinta di Pancia
+Ring Sarsıntısı	Ring Quake	擂台震动	リング震動	Ringbeben	Temblor del Ring	Tremor no Ringue	Землетрясение на ринге	Séisme du Ring	Terremoto sul Ring
+Çekirdek Yağmuru	Seed Storm	种子雨	種の雨	Kernregen	Lluvia de Pepitas	Chuva de Sementes	Дождь из семечек	Pluie de Pépins	Pioggia di Semi
+Uçan Terlik	Flying Slipper	飞拖鞋	飛ぶスリッパ	Fliegender Pantoffel	Chancla Voladora	Chinelo Voador	Летающий тапок	Pantoufle Volante	Ciabatta Volante
+Oklava Darbesi	Rolling Pin Smack	擀面杖打击	めん棒アタック	Nudelholz-Hieb	Golpe de Rodillo	Golpe de Rolo	Удар скалкой	Coup de Rouleau	Colpo di Mattarello
+Kulaktan Tutma	Ear Pull	揪耳朵	耳引っ張り	Ohrenziehen	Tirón de Oreja	Puxão de Orelha	За ухо	Tirage d'Oreille	Tirata d'Orecchie
+Kömür Ateşi	Charcoal Fire	炭火	炭火	Kohlefeuer	Fuego de Carbón	Fogo de Carvão	Угольный жар	Feu de Charbon	Fuoco di Carbone
+Döner Bıçağı	Kebab Knife	烤肉刀	ケバブナイフ	Dönermesser	Cuchillo de Kebab	Faca de Kebab	Нож для шаурмы	Couteau à Kebab	Coltello da Kebab
+Acı Sos	Hot Sauce	辣酱	ホットソース	Scharfe Soße	Salsa Picante	Molho Picante	Острый соус	Sauce Piquante	Salsa Piccante
+Vergi Tahsili	Tax Collection	征税	徴税	Steuereintreibung	Cobro de Impuestos	Cobrança de Impostos	Сбор налогов	Collecte d'Impôts	Riscossione Tasse
+Kraliyet Asası	Royal Scepter	王室权杖	王笏	Königszepter	Cetro Real	Cetro Real	Королевский скипетр	Sceptre Royal	Scettro Reale
+Taht Fırlatışı	Throne Toss	王座投掷	玉座投げ	Thronwurf	Lanzamiento de Trono	Arremesso de Trono	Бросок трона	Lancer de Trône	Lancio del Trono
+Elektro Gitar	Electric Guitar	电吉他	エレキギター	E-Gitarre	Guitarra Eléctrica	Guitarra Elétrica	Электрогитара	Guitare Électrique	Chitarra Elettrica
+Amfi Patlaması	Amp Blast	音箱爆破	アンプ爆発	Verstärker-Explosion	Explosión de Ampli	Explosão de Amplificador	Взрыв усилителя	Explosion d'Ampli	Esplosione Ampli
+Kafa Sallama	Headbang	甩头	ヘドバン	Headbangen	Headbang	Headbang	Хедбэнг	Headbang	Headbang
+Falso Şut	Curve Shot	香蕉球	カーブシュート	Effet-Schuss	Tiro con Efecto	Chute com Efeito	Крученый удар	Tir Brossé	Tiro a Effetto
+Kafa Topu	Header	头球	ヘディング	Kopfball	Cabezazo	Cabeçada	Удар головой	Tête	Colpo di Testa
+Penaltı	Penalty	点球	PK	Elfmeter	Penalti	Pênalti	Пенальти	Penalty	Rigore
+Buz Büyüsü	Ice Spell	冰冻魔法	氷の呪文	Eiszauber	Hechizo de Hielo	Feitiço de Gelo	Ледяное заклинание	Sort de Glace	Incantesimo di Ghiaccio
+Sarımsak Kokusu	Garlic Breath	大蒜味	ニンニク臭	Knoblauchatem	Aliento a Ajo	Bafo de Alho	Чесночный дух	Haleine d'Ail	Alito all'Aglio
+Ruh Emici	Soul Drain	灵魂汲取	ソウルドレイン	Seelenraub	Robaalmas	Dreno de Alma	Пожиратель душ	Vol d'Âme	Risucchio d'Anima
+As Vuruşu	Ace Smash	发球得分	エーススマッシュ	Ass-Schlag	Golpe Ace	Golpe Ace	Эйс-удар	Coup Gagnant	Colpo Ace
+File Önü	Net Rush	网前截击	ネット際	Netzangriff	Subida a la Red	Junto à Rede	У сетки	Montée au Filet	Sotto Rete
+Lob Atışı	Lob Shot	挑高球	ロブ	Lob	Globo	Lob	Свеча	Lob	Pallonetto
+Sallanan Yumruk	Wobbly Fist	摇摆拳	ふらふらパンチ	Wackelfaust	Puño Tambaleante	Soco Cambaleante	Шаткий кулак	Poing Titubant	Pugno Barcollante
+Hıçkırık Patlaması	Hiccup Blast	打嗝冲击	しゃっくり爆発	Schluckauf-Explosion	Explosión de Hipo	Explosão de Soluço	Взрыв икоты	Explosion de Hoquet	Esplosione di Singhiozzo
+Sendeleyen Tekme	Stumbling Kick	踉跄踢	よろめきキック	Taumeltritt	Patada Tambaleante	Chute Cambaleante	Шаткий пинок	Coup de Pied Titubant	Calcio Barcollante
+Göbek Yumruğu	Belly Punch	肚皮拳	おなかパンチ	Bauchschlag	Puño de Panza	Soco de Barriga	Удар пузом	Coup de Bidon	Pugno di Pancia
+Gaz Bulutu	Gas Cloud	毒气云	ガス雲	Gaswolke	Nube de Gas	Nuvem de Gás	Газовое облако	Nuage de Gaz	Nuvola di Gas
+Nohut Yağmuru	Chickpea Rain	鹰嘴豆雨	ひよこ豆の雨	Kichererbsenregen	Lluvia de Garbanzos	Chuva de Grão-de-Bico	Нутовый дождь	Pluie de Pois Chiches	Pioggia di Ceci
+Viral Yumruk	Viral Punch	爆红拳	バズるパンチ	Viraler Schlag	Puño Viral	Soco Viral	Вирусный удар	Poing Viral	Pugno Virale
+Fıstık Kreması	Pistachio Cream	开心果酱	ピスタチオクリーム	Pistaziencreme	Crema de Pistacho	Creme de Pistache	Фисташковый крем	Crème de Pistache	Crema di Pistacchio
+Beğeni Patlaması	Like Explosion	点赞爆炸	いいね爆発	Like-Explosion	Explosión de Likes	Explosão de Curtidas	Взрыв лайков	Explosion de Likes	Esplosione di Like
+Ağır vuruş yakar: +%# hasar	Heavy hits burn: +#% damage	重击灼烧：伤害 +#%	強攻撃で燃やす：ダメージ +#%	Schwere Schläge brennen: +#% Schaden	Golpe fuerte quema: +#% daño	Golpe forte queima: +#% de dano	Тяжёлый удар жжёт: +#% урона	Les coups lourds brûlent : +#% de dégâts	Il colpo pesante brucia: +#% danni
+Rakip # sn yavaşlar	Rival slows for #s	对手减速 # 秒	相手が #秒 遅くなる	Gegner #s verlangsamt	El rival va lento #s	Rival fica lento por #s	Соперник замедлен на # с	L'adversaire ralentit #s	Il rivale rallenta per #s
+Ağır vuruş # sn çarpar	Heavy hits shock for #s	重击电击 # 秒	強攻撃で #秒 感電	Schwere Schläge schocken #s	Golpe fuerte electrocuta #s	Golpe forte dá choque por #s	Тяжёлый удар бьёт током # с	Les coups lourds électrocutent #s	Il colpo pesante folgora per #s
+Tekmeler %# uzağa savurur	Kicks knock #% farther	踢击击飞距离 +#%	キックで #% 遠くへ飛ばす	Tritte schleudern #% weiter	Las patadas lanzan #% más lejos	Chutes jogam #% mais longe	Удары ногами отбрасывают на #% дальше	Les coups de pied projettent #% plus loin	I calci scagliano il #% più lontano
+Rakip # sn zehirlenir	Rival is poisoned for #s	对手中毒 # 秒	相手が #秒 毒状態	Gegner #s vergiftet	El rival se envenena #s	Rival fica envenenado por #s	Соперник отравлен на # с	L'adversaire est empoisonné #s	Il rivale è avvelenato per #s
+Rakip uçmaz, seri devam: +%# hasar	Rival stays close, combo continues: +#% damage	对手不会飞走，连击继续：伤害 +#%	相手が飛ばず連続攻撃：ダメージ +#%	Gegner fliegt nicht weg, Kombo läuft: +#% Schaden	El rival no sale volando, sigue el combo: +#% daño	Rival não voa, combo continua: +#% de dano	Соперник не отлетает, серия продолжается: +#% урона	L'adversaire reste collé, le combo continue : +#% de dégâts	Il rivale non vola via, la combo continua: +#% danni
+Ağır vuruş havaya fırlatır (güç #)	Heavy hits launch into the air (power #)	重击击飞（力量 #）	強攻撃で打ち上げ（パワー #）	Schwere Schläge schleudern hoch (Kraft #)	Golpe fuerte lanza al aire (fuerza #)	Golpe forte lança no ar (força #)	Тяжёлый удар подбрасывает (сила #)	Les coups lourds projettent en l'air (force #)	Il colpo pesante lancia in aria (forza #)
+Hasarın %#'si canına eklenir	#% of damage heals you	#% 伤害转化为生命	ダメージの #% を回復	#% des Schadens heilen dich	El #% del daño te cura	#% do dano vira vida	#% урона лечит тебя	#% des dégâts te soignent	Il #% dei danni ti cura
+Ağır vuruşta %# şansla baş döner	Heavy hits have a #% chance to daze	重击有 #% 几率致晕	強攻撃で #% の確率でめまい	Schwere Schläge: #% Chance auf Schwindel	Golpe fuerte: #% de probabilidad de marear	Golpe forte: #% de chance de atordoar	Тяжёлый удар: #% шанс оглушить	Coups lourds : #% de chances d'étourdir	Colpo pesante: #% di probabilità di stordire
+Ağır vuruş yanındakilere %# patlar	Heavy hits explode on nearby rivals at #%	重击对附近敌人爆炸 #%	強攻撃が周囲に #% 爆発	Schwere Schläge explodieren mit #% auf Gegner daneben	Golpe fuerte explota al #% en los de al lado	Golpe forte explode #% nos vizinhos	Тяжёлый удар взрывается на соседей (#%)	Les coups lourds explosent sur les voisins à #%	Il colpo pesante esplode sui vicini al #%
+%# şansla KRİTİK: # kat	#% chance of CRITICAL: #x	#% 几率暴击：# 倍	#% の確率でクリティカル：# 倍	#% Chance auf KRITISCH: #x	#% de CRÍTICO: #x	#% de chance de CRÍTICO: #x	#% шанс КРИТА: x#	#% de chances de CRITIQUE : x#	#% di CRITICO: x#
+Menü seçimleri	Menu choices	菜单选择	メニュー選択	Menüauswahl	Opciones de menú	Opções do menu	Пункты меню	Choix du menu	Scelte del menu
+kaçtı, yerine	left, replaced by	逃跑了，替补是	が抜けた、代わりに	ist weg, ersetzt durch	se fue, lo reemplaza	saiu, entrou	ушёл, вместо него	est parti, remplacé par	è uscito, lo sostituisce
+geldi	joined	加入	が参加	ist da	entró	entrou	пришёл	arrive	è entrato
+izliyor, sonraki maçta girer	is watching, joins next match	正在观战，下场加入	観戦中、次の試合で参加	schaut zu, spielt im nächsten Match	está mirando, entra en la siguiente partida	está assistindo, entra na próxima partida	смотрит, войдёт в следующем матче	regarde, jouera au prochain match	sta guardando, entra nella prossima partita
+oyuna girdi!	joined the game!	加入了游戏！	が参戦！	ist dabei!	¡se unió a la partida!	entrou no jogo!	вошёл в игру!	a rejoint la partie !	è entrato in partita!
+KIRMIZI TAKIM	RED TEAM	红队	レッドチーム	TEAM ROT	EQUIPO ROJO	EQUIPE VERMELHA	КРАСНАЯ КОМАНДА	ÉQUIPE ROUGE	SQUADRA ROSSA
+MAVİ TAKIM	BLUE TEAM	蓝队	ブルーチーム	TEAM BLAU	EQUIPO AZUL	EQUIPE AZUL	СИНЯЯ КОМАНДА	ÉQUIPE BLEUE	SQUADRA BLU
+SÜPERE BAS: ORTAK!	PRESS SUPER: TEAM UP!	按大招：合体！	スーパーを押せ：合体！	DRÜCK SUPER: TEAM!	¡PULSA SÚPER: EN EQUIPO!	APERTE SUPER: EM EQUIPE!	ЖМИ СУПЕР: ВМЕСТЕ!	APPUIE SUR SUPER : ENSEMBLE !	PREMI SUPER: INSIEME!
+yıldızları sayıyor	is counting stars	在数星星	星を数えている	zählt Sterne	está contando estrellas	está contando estrelas	считает звёзды	compte les étoiles	conta le stelle
+rüyalar aleminde	is in dreamland	进入梦乡	夢の国にいる	ist im Traumland	está en el país de los sueños	está no mundo dos sonhos	в стране грёз	est au pays des rêves	è nel mondo dei sogni
+şekerleme yapıyor	is taking a nap	在打盹	お昼寝中	macht ein Nickerchen	se está echando una siesta	está tirando um cochilo	дремлет	fait la sieste	fa un pisolino
+annesini gördü	saw their mom	看到妈妈了	ママが見えた	hat seine Mama gesehen	vio a su madre	viu a mãe	увидел маму	a vu sa maman	ha visto la mamma
+pilini bitirdi	ran out of battery	没电了	電池切れ	Akku leer	se quedó sin batería	ficou sem bateria	разрядился	n'a plus de batterie	ha la batteria scarica
+uçuşa geçti	took flight	起飞了	飛んでいった	hebt ab	salió volando	decolou	улетел	s'est envolé	ha preso il volo
+seyircilerin kucağında	landed in the crowd	掉进观众堆里	観客の上に落ちた	liegt im Publikum	cayó en el público	caiu na plateia	в руках у зрителей	atterrit dans le public	è finito tra il pubblico
+çıkışı buldu	found the exit	找到出口了	出口を見つけた	hat den Ausgang gefunden	encontró la salida	achou a saída	нашёл выход	a trouvé la sortie	ha trovato l'uscita
+DÖVÜŞ!	FIGHT!	开打！	ファイト！	KAMPF!	¡PELEA!	LUTE!	БОЙ!	COMBAT !	COMBATTI!
+BERABERE!	DRAW!	平局！	引き分け！	UNENTSCHIEDEN!	¡EMPATE!	EMPATE!	НИЧЬЯ!	MATCH NUL !	PAREGGIO!
+Kimse kazanmadı	Nobody won	无人获胜	勝者なし	Niemand hat gewonnen	Nadie ganó	Ninguém venceu	Никто не победил	Personne n'a gagné	Nessuno ha vinto
+RAUNDU ALDI!	WINS THE ROUND!	赢得本回合！	ラウンド獲得！	GEWINNT DIE RUNDE!	¡GANA LA RONDA!	VENCE O ROUND!	ВЫИГРАЛ РАУНД!	GAGNE LE ROUND !	VINCE IL ROUND!
+ZAFER DANSI!	VICTORY DANCE!	胜利之舞！	勝利のダンス！	SIEGESTANZ!	¡BAILE DE LA VICTORIA!	DANÇA DA VITÓRIA!	ТАНЕЦ ПОБЕДЫ!	DANSE DE LA VICTOIRE !	DANZA DELLA VITTORIA!
+Bot	Bot	机器人	ボット	Bot	Bot	Bot	Бот	Bot	Bot
+zaman aşımı	timed out	超时	タイムアウト	Zeitüberschreitung	tiempo agotado	tempo esgotado	время истекло	délai dépassé	tempo scaduto
+Oda dolu	Room is full	房间已满	ルームが満員	Raum ist voll	La sala está llena	A sala está cheia	Комната заполнена	Le salon est plein	La stanza è piena
+Adın	Your name	你的名字	名前	Dein Name	Tu nombre	Seu nome	Твоё имя	Ton nom	Il tuo nome
+Başka ad	New name	换个名字	別の名前	Anderer Name	Otro nombre	Outro nome	Другое имя	Autre nom	Altro nome
+Açık oda bulur. Kimse yoksa botlarla başlar.	Finds an open room. If nobody's there, starts with bots.	寻找开放房间。没人时与机器人开始。	空きルームを探す。誰もいなければボットで開始。	Sucht einen offenen Raum. Ist keiner da, mit Bots.	Busca una sala abierta. Si no hay nadie, empieza con bots.	Encontra uma sala aberta. Se não houver ninguém, começa com bots.	Ищет открытую комнату. Если никого нет — с ботами.	Trouve un salon ouvert. Si personne n'est là, avec des bots.	Trova una stanza aperta. Se non c'è nessuno, con i bot.
+Kodun	Your code	你的代码	コード	Dein Code	Tu código	Seu código	Твой код	Ton code	Il tuo codice
+Yanındaki oda:	Nearby room:	附近房间：	近くのルーム：	Raum in der Nähe:	Sala cercana:	Sala próxima:	Комната рядом:	Salon à proximité :	Stanza vicina:
+Geri	Back	返回	戻る	Zurück	Atrás	Voltar	Назад	Retour	Indietro
+Başlıyor…	Starting…	即将开始…	開始中…	Startet…	Empezando…	Começando…	Начинаем…	Ça commence…	Si inizia…
+Vazgeç	Cancel	取消	キャンセル	Abbrechen	Cancelar	Cancelar	Отмена	Annuler	Annulla
+Tamam!	OK!	好的！	OK！	OK!	¡OK!	OK!	ОК!	OK !	OK!
+Kopyala	Copy	复制	コピー	Kopieren	Copiar	Copiar	Копировать	Copier	Copia
+Botlar:	Bots:	机器人：	ボット：	Bots:	Bots:	Bots:	Боты:	Bots :	Bot:
+Herkese açık	Public	公开	公開	Öffentlich	Pública	Pública	Открытая	Public	Pubblica
+Yalnız kodla	Code only	仅限代码	コードのみ	Nur mit Code	Solo con código	Só com código	Только по коду	Code uniquement	Solo con codice
+Odadan çık	Leave room	离开房间	ルームを出る	Raum verlassen	Salir de la sala	Sair da sala	Покинуть комнату	Quitter le salon	Esci dalla stanza
+# Altın	# Gold	# 金币	# ゴールド	# Gold	# oro	# ouro	# золота	# or	# oro
+Ana karakterin için harca	Spend on your main fighter	用于主力角色	メインキャラに使おう	Für deinen Hauptkämpfer ausgeben	Gástalo en tu luchador principal	Gaste no seu lutador principal	Потрать на основного бойца	À dépenser pour ton combattant principal	Spendilo per il tuo lottatore principale
+Sürpriz Yumurta	Surprise Egg	惊喜蛋	サプライズエッグ	Überraschungsei	Huevo Sorpresa	Ovo Surpresa	Яйцо-сюрприз	Œuf Surprise	Uovo Sorpresa
+Kırınca içinden ödül çıkar	Crack it to get a reward	砸开获得奖励	割るとご褒美が出る	Knack es für eine Belohnung	Rómpelo y saldrá un premio	Quebre para ganar um prêmio	Разбей и получи награду	Casse-le pour une récompense	Rompilo per un premio
+Şampiyon Yumurtası	Champion Egg	冠军蛋	チャンピオンエッグ	Champion-Ei	Huevo de Campeón	Ovo de Campeão	Яйцо чемпиона	Œuf de Champion	Uovo del Campione
+EFSANE	LEGEND	传奇	レジェンド	LEGENDE	LEYENDA	LENDA	ЛЕГЕНДА	LÉGENDE	LEGGENDA
+ELMAS	DIAMOND	钻石	ダイヤ	DIAMANT	DIAMANTE	DIAMANTE	АЛМАЗ	DIAMANT	DIAMANTE
+GÜMÜŞ	SILVER	白银	シルバー	SILBER	PLATA	PRATA	СЕРЕБРО	ARGENT	ARGENTO
+BRONZ	BRONZE	青铜	ブロンズ	BRONZE	BRONCE	BRONZE	БРОНЗА	BRONZE	BRONZO
+ÇAYLAK	ROOKIE	新手	ルーキー	NEULING	NOVATO	NOVATO	НОВИЧОК	DÉBUTANT	NOVELLINO
+GÜÇ	POWER	力量	パワー	KRAFT	PODER	PODER	СИЛА	PUISSANCE	POTENZA
+GELİŞTİR	UPGRADE	升级	強化	UPGRADE	MEJORAR	MELHORAR	УЛУЧШИТЬ	AMÉLIORER	POTENZIA
+AKSESUAR	ACCESSORIES	配饰	アクセサリー	ACCESSOIRES	ACCESORIOS	ACESSÓRIOS	АКСЕССУАРЫ	ACCESSOIRES	ACCESSORI
+ALTIN AL	BUY GOLD	购买金币	ゴールド購入	GOLD KAUFEN	COMPRAR ORO	COMPRAR OURO	КУПИТЬ ЗОЛОТО	ACHETER DE L'OR	COMPRA ORO
+Vuruş Gücü I	Hit Power I	攻击力 I	攻撃力 I	Schlagkraft I	Fuerza de Golpe I	Força do Golpe I	Сила удара I	Puissance de Frappe I	Potenza Colpo I
+Vuruş Gücü II	Hit Power II	攻击力 II	攻撃力 II	Schlagkraft II	Fuerza de Golpe II	Força do Golpe II	Сила удара II	Puissance de Frappe II	Potenza Colpo II
+Vuruş Gücü III	Hit Power III	攻击力 III	攻撃力 III	Schlagkraft III	Fuerza de Golpe III	Força do Golpe III	Сила удара III	Puissance de Frappe III	Potenza Colpo III
+Vuruşların +%# sert	Your hits are +#% harder	攻击更强 +#%	攻撃が +#% 強力に	Deine Schläge +#% härter	Tus golpes son +#% más fuertes	Seus golpes ficam +#% mais fortes	Твои удары сильнее на +#%	Tes coups sont +#% plus forts	I tuoi colpi sono +#% più forti
+Ekstra Can I	Extra HP I	额外生命 I	体力アップ I	Extra-LP I	Vida Extra I	Vida Extra I	Доп. здоровье I	PV Bonus I	Vita Extra I
+Ekstra Can II	Extra HP II	额外生命 II	体力アップ II	Extra-LP II	Vida Extra II	Vida Extra II	Доп. здоровье II	PV Bonus II	Vita Extra II
+Ekstra Can III	Extra HP III	额外生命 III	体力アップ III	Extra-LP III	Vida Extra III	Vida Extra III	Доп. здоровье III	PV Bonus III	Vita Extra III
+Canın +%# fazla	+#% more HP	生命 +#%	体力 +#%	+#% mehr LP	+#% más vida	+#% mais vida	+#% к здоровью	+#% de PV	+#% di vita
+Defans I	Defense I	防御 I	ディフェンス I	Abwehr I	Defensa I	Defesa I	Защита I	Défense I	Difesa I
+Defans II	Defense II	防御 II	ディフェンス II	Abwehr II	Defensa II	Defesa II	Защита II	Défense II	Difesa II
+%# az hasar alırsın	You take #% less damage	受到伤害减少 #%	被ダメージ #% 減少	Du nimmst #% weniger Schaden	Recibes un #% menos de daño	Você leva #% menos dano	Получаешь на #% меньше урона	Tu subis #% de dégâts en moins	Subisci il #% di danni in meno
+Süper Dolumu I	Super Charge I	大招充能 I	スーパーチャージ I	Super-Aufladung I	Carga de Súper I	Carga de Super I	Заряд супера I	Charge du Super I	Carica Super I
+Süper Dolumu II	Super Charge II	大招充能 II	スーパーチャージ II	Super-Aufladung II	Carga de Súper II	Carga de Super II	Заряд супера II	Charge du Super II	Carica Super II
+Süper barın %# hızlı dolar	Your super bar fills #% faster	大招能量条充能快 #%	スーパーゲージが #% 速くたまる	Deine Superleiste lädt #% schneller	Tu barra de súper carga un #% más rápido	Sua barra de super enche #% mais rápido	Шкала супера заполняется на #% быстрее	Ta barre de super se remplit #% plus vite	La barra del super si riempie il #% più veloce
+Altın Eldiven	Golden Gloves	黄金拳套	金のグローブ	Goldhandschuhe	Guantes Dorados	Luvas Douradas	Золотые перчатки	Gants Dorés	Guantoni d'Oro
+Parlayan altın eldivenler	Shiny golden gloves	闪亮的金色拳套	輝く金のグローブ	Glänzende Goldhandschuhe	Brillantes guantes dorados	Luvas douradas brilhantes	Сияющие золотые перчатки	Gants dorés étincelants	Guantoni d'oro scintillanti
+Alev Eldiven	Flame Gloves	火焰拳套	炎のグローブ	Flammenhandschuhe	Guantes de Fuego	Luvas de Fogo	Огненные перчатки	Gants de Feu	Guantoni di Fuoco
+Yumruklarından alev saçılır	Your fists throw flames	拳头喷出火焰	拳から炎が散る	Deine Fäuste sprühen Flammen	Tus puños lanzan llamas	Seus punhos soltam chamas	Из кулаков летят искры огня	Tes poings crachent des flammes	I tuoi pugni sprigionano fiamme
+Buz Eldiven	Ice Gloves	冰霜拳套	氷のグローブ	Eishandschuhe	Guantes de Hielo	Luvas de Gelo	Ледяные перчатки	Gants de Glace	Guantoni di Ghiaccio
+Yumruklarından kar taneleri saçılır	Your fists throw snowflakes	拳头飘出雪花	拳から雪が舞う	Deine Fäuste sprühen Schneeflocken	Tus puños lanzan copos de nieve	Seus punhos soltam flocos de neve	Из кулаков летят снежинки	Tes poings lancent des flocons	I tuoi pugni lanciano fiocchi di neve
+Şampiyon Pelerini	Champion Cape	冠军披风	チャンピオンマント	Champion-Umhang	Capa de Campeón	Capa de Campeão	Плащ чемпиона	Cape de Champion	Mantello del Campione
+Koşarken dalgalanan pelerin	A cape that flaps as you run	奔跑时飘扬的披风	走るとなびくマント	Ein Umhang, der beim Laufen weht	Una capa que ondea al correr	Uma capa que esvoaça ao correr	Плащ, развевающийся на бегу	Une cape qui flotte quand tu cours	Un mantello che sventola mentre corri
+Şampiyon Kemeri	Champion Belt	冠军腰带	チャンピオンベルト	Champion-Gürtel	Cinturón de Campeón	Cinturão de Campeão	Пояс чемпиона	Ceinture de Champion	Cintura del Campione
+Belinde altın kemer	A golden belt around your waist	腰间的金腰带	腰に金のベルト	Ein goldener Gürtel um die Hüfte	Un cinturón dorado en la cintura	Um cinturão dourado na cintura	Золотой пояс на талии	Une ceinture dorée à la taille	Una cintura d'oro in vita
+Yıldız Aurası	Star Aura	星光光环	スターオーラ	Sternenaura	Aura Estelar	Aura de Estrelas	Звёздная аура	Aura Étoilée	Aura Stellare
+Etrafında parlayan yıldızlar	Stars shining around you	身边闪耀的星星	周りで輝く星	Leuchtende Sterne um dich herum	Estrellas brillando a tu alrededor	Estrelas brilhando ao seu redor	Звёзды сияют вокруг тебя	Des étoiles brillent autour de toi	Stelle che brillano intorno a te
+Altın Taç	Golden Crown	黄金王冠	金の王冠	Goldkrone	Corona Dorada	Coroa Dourada	Золотая корона	Couronne Dorée	Corona d'Oro
+Kafanda yüzen altın taç	A golden crown floating above your head	头顶漂浮的金王冠	頭上に浮かぶ金の王冠	Eine goldene Krone schwebt über deinem Kopf	Una corona dorada flotando sobre tu cabeza	Uma coroa dourada flutuando na cabeça	Золотая корона парит над головой	Une couronne dorée flotte au-dessus de ta tête	Una corona d'oro fluttua sopra la testa
+Zafer Dansı	Victory Dance	胜利之舞	勝利のダンス	Siegestanz	Baile de la Victoria	Dança da Vitória	Танец победы	Danse de la Victoire	Danza della Vittoria
+Raundu alınca havai fişekli dans	A dance with fireworks when you win a round	赢下回合时伴随烟花的舞蹈	ラウンド勝利で花火とダンス	Tanz mit Feuerwerk nach einem Rundensieg	Baile con fuegos artificiales al ganar la ronda	Dança com fogos ao vencer o round	Танец с фейерверком при победе в раунде	Danse avec feux d'artifice en gagnant un round	Danza con fuochi d'artificio quando vinci un round
+Güneş Gözlüğü	Sunglasses	墨镜	サングラス	Sonnenbrille	Gafas de Sol	Óculos de Sol	Солнечные очки	Lunettes de Soleil	Occhiali da Sole
+Havalı kara gözlük	Cool dark shades	酷炫黑色墨镜	クールな黒サングラス	Coole dunkle Brille	Gafas oscuras molonas	Óculos escuros estilosos	Крутые тёмные очки	Lunettes noires stylées	Occhiali scuri fighi
+Pala Bıyık	Big Mustache	大胡子	立派なヒゲ	Schnurrbart	Bigotazo	Bigodão	Пышные усы	Grosse Moustache	Baffoni
+Kocaman kıvrık bıyık	A huge curly mustache	超大卷胡子	大きくカールしたヒゲ	Ein riesiger Zwirbelbart	Un enorme bigote rizado	Um bigodão enrolado	Огромные закрученные усы	Une énorme moustache bouclée	Enormi baffi arricciati
+Papyon	Bow Tie	领结	蝶ネクタイ	Fliege	Pajarita	Gravata-Borboleta	Бабочка	Nœud Papillon	Papillon
+Kırmızı şık papyon	A stylish red bow tie	时髦的红领结	おしゃれな赤い蝶ネクタイ	Eine schicke rote Fliege	Una elegante pajarita roja	Uma gravata-borboleta vermelha chique	Стильная красная бабочка	Un élégant nœud papillon rouge	Un elegante papillon rosso
+Kulaklık	Headphones	耳机	ヘッドホン	Kopfhörer	Auriculares	Fones de Ouvido	Наушники	Casque	Cuffie
+Kocaman DJ kulaklığı	Huge DJ headphones	超大DJ耳机	でっかいDJヘッドホン	Riesige DJ-Kopfhörer	Enormes auriculares de DJ	Fones de DJ enormes	Огромные наушники диджея	Énorme casque de DJ	Enormi cuffie da DJ
+Altın Kolye	Gold Chain	金项链	金のネックレス	Goldkette	Cadena de Oro	Corrente de Ouro	Золотая цепь	Chaîne en Or	Catena d'Oro
+Boynunda parlayan zincir	A shiny chain around your neck	脖子上闪亮的链子	首に輝くチェーン	Eine glänzende Kette um den Hals	Una cadena brillante al cuello	Uma corrente brilhante no pescoço	Блестящая цепь на шее	Une chaîne brillante au cou	Una catena scintillante al collo
+Melek Halesi	Angel Halo	天使光环	天使の輪	Heiligenschein	Aureola de Ángel	Auréola de Anjo	Нимб ангела	Auréole d'Ange	Aureola d'Angelo
+Başının üstünde parlayan hale	A glowing halo above your head	头顶发光的光环	頭上に輝く輪	Ein leuchtender Heiligenschein über dem Kopf	Una aureola brillante sobre la cabeza	Uma auréola brilhante na cabeça	Сияющий нимб над головой	Une auréole lumineuse au-dessus de la tête	Un'aureola luminosa sopra la testa
+Şeytan Boynuzu	Devil Horns	恶魔角	悪魔の角	Teufelshörner	Cuernos de Diablo	Chifres de Diabo	Рожки дьявола	Cornes de Diable	Corna da Diavolo
+Kafanda kırmızı boynuzlar	Red horns on your head	头上的红色恶魔角	頭に赤い角	Rote Hörner auf dem Kopf	Cuernos rojos en la cabeza	Chifres vermelhos na cabeça	Красные рожки на голове	Des cornes rouges sur la tête	Corna rosse in testa
+Kanatlar	Wings	翅膀	羽	Flügel	Alas	Asas	Крылья	Ailes	Ali
+Sırtında çırpınan kanatlar	Wings flapping on your back	背后扇动的翅膀	背中で羽ばたく羽	Flatternde Flügel auf dem Rücken	Alas que aletean en tu espalda	Asas batendo nas costas	Крылья машут за спиной	Des ailes qui battent dans ton dos	Ali che sbattono sulla schiena
+Parti Şapkası	Party Hat	派对帽	パーティー帽	Partyhut	Gorro de Fiesta	Chapéu de Festa	Праздничный колпак	Chapeau de Fête	Cappello da Festa
+Sivri renkli parti şapkası	A pointy colorful party hat	尖尖的彩色派对帽	とんがりカラフルパーティー帽	Ein spitzer bunter Partyhut	Un gorro de fiesta puntiagudo y colorido	Um chapéu de festa colorido e pontudo	Острый яркий колпак	Un chapeau de fête pointu et coloré	Un cappello da festa colorato e a punta
+Çiçek Tacı	Flower Crown	花冠	花かんむり	Blumenkranz	Corona de Flores	Coroa de Flores	Венок из цветов	Couronne de Fleurs	Corona di Fiori
+Başında rengarenk çiçekler	Colorful flowers on your head	头上的缤纷花朵	頭に色とりどりの花	Bunte Blumen auf dem Kopf	Flores de colores en la cabeza	Flores coloridas na cabeça	Яркие цветы на голове	Des fleurs colorées sur la tête	Fiori colorati in testa
+süperi	super	大招	スーパー	Super	súper	super	супер	super	super
+Bir Kese Altın	Pouch of Gold	一袋金币	ゴールドの袋	Ein Beutel Gold	Bolsa de Oro	Saco de Ouro	Мешочек золота	Bourse d'Or	Borsa d'Oro
+Bir Sandık Altın	Chest of Gold	一箱金币	ゴールドの宝箱	Eine Truhe Gold	Cofre de Oro	Baú de Ouro	Сундук золота	Coffre d'Or	Forziere d'Oro
+Altın Hazinesi	Gold Treasure	黄金宝藏	ゴールドの財宝	Goldschatz	Tesoro de Oro	Tesouro de Ouro	Золотое сокровище	Trésor d'Or	Tesoro d'Oro
+Yok	None	无	なし	Keine	Ninguno	Nenhum	Нет	Aucun	Nessuno
+RODEO	RODEO	牛仔竞技	ロデオ	RODEO	RODEO	RODEIO	РОДЕО	RODÉO	RODEO
+YİİHAAA!	YEEHAW!	咿哈！	イーハー！	JIIIHAA!	¡YIIIJAAA!	IIIRRÁ!	ЙИИИХА!	YIIIHAA !	YIIIHAAA!
+PİNYATA	PIÑATA	皮纳塔	ピニャータ	PIÑATA	PIÑATA	PIÑATA	ПИНЬЯТА	PIÑATA	PENTOLACCIA
+ŞEKERLEER!	CANDYYY!	糖果！	キャンディー！	SÜSSIGKEITEN!	¡CARAMELOOS!	DOCEEES!	КОНФЕЕТЫ!	BONBOOONS !	CARAMELLEEE!
+TOP GİBİ SEKTİR	BOUNCE LIKE A BALL	像球一样弹	ボールのように弾ませる	WIE EINEN BALL PRELLEN	REBOTAR COMO UN BALÓN	QUICAR COMO BOLA	ОТБИТЬ КАК МЯЧ	FAIRE REBONDIR	FAR RIMBALZARE
+TANK	TANK	坦克	タンク	PANZER	TANQUE	TANQUE	ТАНК	TANK	CARRO ARMATO
+EZİLDİN!	FLATTENED!	被压扁了！	ぺちゃんこ！	PLATT!	¡APLASTADO!	ESMAGADO!	РАЗДАВЛЕН!	ÉCRASÉ !	SCHIACCIATO!
+DEVEYE BİN	CAMEL RIDE	骑骆驼	ラクダに乗れ	KAMELRITT	A LOMOS DE CAMELLO	ANDAR DE CAMELO	ВЕРХОМ НА ВЕРБЛЮДЕ	À DOS DE CHAMEAU	IN GROPPA AL CAMMELLO
+DEH DEH!	GIDDY UP!	驾驾！	ハイヨー！	HÜ HOTT!	¡ARRE ARRE!	ÊIA ÊIA!	НО-НО!	HUE HUE !	ARRI ARRI!
+TAVADA PİDE	PAN FLATBREAD	平底锅拍	フライパン焼き	PFANNENFLADEN	A LA SARTÉN	NA FRIGIDEIRA	НА СКОВОРОДКУ	À LA POÊLE	IN PADELLA
+TONNNG!	BOOONG!	咚！	ゴーン！	BOOONG!	¡BOOONG!	BOOONG!	БОООНГ!	BOOONG !	BOOONG!
+UZAYA ÇIKAR	SEND TO SPACE	送上太空	宇宙へ送れ	INS ALL SCHICKEN	AL ESPACIO	MANDAR PRO ESPAÇO	В КОСМОС	DIRECTION L'ESPACE	NELLO SPAZIO
+BOYNUZA TAK	HORN TOSS	牛角顶	角で突き上げ	AUF DIE HÖRNER	A LOS CUERNOS	NOS CHIFRES	НА РОГА	SUR LES CORNES	SULLE CORNA
+VALHALLAA!	VALHALLAA!	瓦尔哈拉！	ヴァルハラー！	WALHALLAA!	¡VALHALLAA!	VALHALLAA!	ВАЛЬХАЛЛА!	VALHALLAA !	VALHALLAA!
+YEDİ GÖLGE	SEVEN SHADOWS	七重影	七つの影	SIEBEN SCHATTEN	SIETE SOMBRAS	SETE SOMBRAS	СЕМЬ ТЕНЕЙ	SEPT OMBRES	SETTE OMBRE
+YEDİİİ!	SEVEEEN!	七！	ななーつ！	SIEBEEEN!	¡SIEEETE!	SEEETE!	СЕМЬ!	SEEEPT !	SETTEEE!
+KANCAYLA ÇEK	HOOK PULL	钩子拉	フックで引き寄せ	HAKENZUG	TIRÓN DE GANCHO	PUXÃO DE GANCHO	РЫВОК КРЮКОМ	CROCHET	TIRO DI UNCINO
+GEL BAKALIM!	GET OVER HERE!	过来吧！	こっちに来い！	KOMM HER!	¡VEN AQUÍ!	VEM CÁ!	ИДИ СЮДА!	VIENS LÀ !	VIENI QUI!
+BREAKDANS	BREAKDANCE	霹雳舞	ブレイクダンス	BREAKDANCE	BREAKDANCE	BREAKDANCE	БРЕЙКДАНС	BREAKDANCE	BREAKDANCE
+DÖNDÜR!	SPIN IT!	转起来！	回せ！	DREH!	¡GÍRALO!	GIRA!	КРУТИ!	TOURNE !	GIRA!
+ELEKTROŞOK	ELECTROSHOCK	电击	電気ショック	ELEKTROSCHOCK	ELECTROSHOCK	ELETROCHOQUE	ЭЛЕКТРОШОК	ÉLECTROCHOC	ELETTROSHOCK
+ÇEKİLİİİN!	CLEAR!	闪开！	離れて！	WEG DA!	¡DESPEJEN!	AFASTEM!	РАЗРЯД!	DÉGAGEZ !	LIBERA!
+DUVARA YAPIŞTIR	WALL SMASH	撞墙	壁に叩きつけ	AN DIE WAND	CONTRA LA PARED	NA PAREDE	ОБ СТЕНУ	CONTRE LE MUR	CONTRO IL MURO
+DOSUKOİ!	DOSUKOI!	嘿哟！	どすこい！	DOSUKOI!	¡DOSUKOI!	DOSUKOI!	ДОСУКОЙ!	DOSUKOI !	DOSUKOI!
+KULAKTAN ÇEK	EAR TUG	揪耳朵	耳を引っ張る	OHRENZIEHER	TIRÓN DE OREJA	PUXÃO DE ORELHA	ЗА УХО	TIRAGE D'OREILLE	TIRATA D'ORECCHIE
+AY KULAĞIM!	OW, MY EAR!	哎哟我的耳朵！	耳がー！	AUA, MEIN OHR!	¡AY, MI OREJA!	AI, MINHA ORELHA!	АЙ, МОЁ УХО!	AÏE, MON OREILLE !	AHI, IL MIO ORECCHIO!
+ŞİŞE GEÇİR	SKEWER	串起来	串刺し	AUFSPIESSEN	ENSARTAR	ESPETAR	НА ШАМПУР	EMBROCHER	INFILZARE
+ACILI MI?	SPICY?	要辣吗？	辛口？	SCHARF?	¿PICANTE?	APIMENTADO?	ОСТРЫЙ?	ÉPICÉ ?	PICCANTE?
+TAHT İNDİR	THRONE DROP	王座砸	玉座落とし	THRONSTURZ	CAÍDA DE TRONO	QUEDA DO TRONO	УДАР ТРОНОМ	CHUTE DU TRÔNE	CADUTA DEL TRONO
+DİZ ÇÖK!	KNEEL!	跪下！	ひざまずけ！	KNIE NIEDER!	¡DE RODILLAS!	AJOELHE!	НА КОЛЕНИ!	À GENOUX !	IN GINOCCHIO!
+GİTARLA VUR	GUITAR SMASH	吉他砸	ギタースマッシュ	GITARRENSCHLAG	GUITARRAZO	GUITARRADA	УДАР ГИТАРОЙ	COUP DE GUITARE	CHITARRATA
+ROCK'N ROLL!	ROCK'N'ROLL!	摇滚吧！	ロックンロール！	ROCK'N'ROLL!	¡ROCK'N'ROLL!	ROCK'N'ROLL!	РОК-Н-РОЛЛ!	ROCK'N'ROLL !	ROCK'N'ROLL!
+KAYARAK DALIŞ	SLIDE TACKLE	滑铲	スライディング	GRÄTSCHE	ENTRADA EN PLANCHA	CARRINHO	ПОДКАТ	TACLE GLISSÉ	SCIVOLATA
+GOOOL!	GOOOAL!	进球！	ゴーール！	TOOOR!	¡GOOOL!	GOOOL!	ГОООЛ!	BUUUT !	GOOOL!
+ŞİMŞEK ÇAĞIR	CALL LIGHTNING	召唤闪电	雷を呼べ	BLITZ RUFEN	INVOCAR RAYO	INVOCAR RAIO	ПРИЗВАТЬ МОЛНИЮ	APPEL DE LA FOUDRE	EVOCA FULMINE
+ABRA KADABRA!	ABRACADABRA!	阿布拉卡达布拉！	アブラカダブラ！	ABRAKADABRA!	¡ABRACADABRA!	ABRACADABRA!	АБРАКАДАБРА!	ABRACADABRA !	ABRACADABRA!
+ÜÇLÜ SERVİS	TRIPLE SERVE	三连发球	トリプルサーブ	DREIFACHAUFSCHLAG	TRIPLE SAQUE	SAQUE TRIPLO	ТРОЙНАЯ ПОДАЧА	TRIPLE SERVICE	TRIPLA BATTUTA
+AS!	ACE!	发球得分！	エース！	ASS!	¡ACE!	ACE!	ЭЙС!	ACE !	ACE!
+SERSEM KUCAKLAMA	DIZZY HUG	晕头拥抱	フラフラハグ	TAUMEL-UMARMUNG	ABRAZO MAREADO	ABRAÇO TONTO	ШАТКИЕ ОБЪЯТИЯ	CÂLIN ÉTOURDI	ABBRACCIO STORDITO
+SENİ ÇOK SEVİYOM BE!	I LOVE YOU SO MUCH, MAN!	我好爱你啊！	お前が大好きだー！	ICH HAB DICH SO LIEB!	¡TE QUIERO UN MONTÓN!	TE AMO DEMAIS, CARA!	Я ТЕБЯ ТАК ЛЮБЛЮ!	JE T'AIME TROP !	TI VOGLIO UN SACCO BENE!
+KAFADAN GAZ	HEAD GAS	抱头放屁	頭にガス	KOPFGAS	GAS EN LA CARA	GÁS NA CARA	ГАЗОВАЯ АТАКА	GAZ À LA TÊTE	GAS IN FACCIA
+PIIIRT!	PFFFRT!	噗！	プゥーッ！	PFFFRT!	¡PRRRT!	PRRRT!	ПРРРТ!	PROUUUT !	PRRRT!
+SELFİE FLAŞI	SELFIE FLASH	自拍闪光	自撮りフラッシュ	SELFIE-BLITZ	FLASH DE SELFIE	FLASH DE SELFIE	ВСПЫШКА СЕЛФИ	FLASH SELFIE	FLASH SELFIE
+GÜLÜMSE!	SMILE!	笑一个！	はいチーズ！	LÄCHELN!	¡SONRÍE!	SORRIA!	УЛЫБОЧКУ!	SOURIS !	SORRIDI!
+YERE YATIRDI!	TAKEDOWN!	摔倒了！	テイクダウン！	NIEDERGESTRECKT!	¡DERRIBO!	DERRUBOU!	ПОВАЛИЛ!	MIS AU SOL !	ATTERRATO!
+Fiyatlar yükleniyor…	Loading prices…	正在加载价格…	価格を読み込み中…	Preise werden geladen…	Cargando precios…	Carregando preços…	Загрузка цен…	Chargement des prix…	Caricamento prezzi…
+Gerçek para ile alma sadece telefonda	Real-money purchases only on phone	仅可在手机上用真钱购买	課金はスマホのみ	Echtgeld-Käufe nur auf dem Handy	Compras con dinero real solo en el móvil	Compras com dinheiro real só no celular	Покупки за деньги только на телефоне	Achats réels uniquement sur mobile	Acquisti reali solo sul telefono
+Satın alımlar geri yükleniyor…	Restoring purchases…	正在恢复购买…	購入を復元中…	Käufe werden wiederhergestellt…	Restaurando compras…	Restaurando compras…	Восстановление покупок…	Restauration des achats…	Ripristino acquisti…
+Geri yükleme sadece telefonda	Restore only on phone	仅可在手机上恢复	復元はスマホのみ	Wiederherstellen nur auf dem Handy	Restaurar solo en el móvil	Restaurar só no celular	Восстановление только на телефоне	Restauration uniquement sur mobile	Ripristino solo sul telefono
+App Store bekleniyor…	Waiting for App Store…	正在等待 App Store…	App Store を待っています…	Warte auf den App Store…	Esperando a la App Store…	Aguardando a App Store…	Ждём App Store…	En attente de l'App Store…	In attesa dell'App Store…
+Paketler henüz App Store'da hazır değil	Packs aren't ready in the App Store yet	商品尚未在 App Store 上架	パックはまだ App Store で準備中	Pakete sind im App Store noch nicht bereit	Los paquetes aún no están en la App Store	Os pacotes ainda não estão prontos na App Store	Наборы ещё не готовы в App Store	Les packs ne sont pas encore prêts sur l'App Store	I pacchetti non sono ancora pronti sull'App Store
+İptal edildi	Cancelled	已取消	キャンセルされました	Abgebrochen	Cancelado	Cancelado	Отменено	Annulé	Annullato
+Ürün bulunamadı	Product not found	未找到商品	商品が見つかりません	Produkt nicht gefunden	Producto no encontrado	Produto não encontrado	Товар не найден	Produit introuvable	Prodotto non trovato
+Bu cihazda satın alma kapalı	Purchases are disabled on this device	此设备已禁用购买	この端末では購入が無効です	Käufe auf diesem Gerät deaktiviert	Compras desactivadas en este dispositivo	Compras desativadas neste aparelho	Покупки на этом устройстве отключены	Achats désactivés sur cet appareil	Acquisti disattivati su questo dispositivo
+Kafes Dövüşü	Cage Fighting	笼斗	ケージファイト	Käfigkampf	Lucha en Jaula	Luta em Jaula	Бои в клетке	Combat en Cage	Lotta in Gabbia
+ABD	USA	美国	アメリカ	USA	EE. UU.	EUA	США	États-Unis	USA
+KAFES SERİSİ	CAGE COMBO	笼斗连击	ケージコンボ	KÄFIG-KOMBO	COMBO DE JAULA	COMBO DA JAULA	КОМБО КЛЕТКИ	COMBO DE CAGE	COMBO DA GABBIA
+LOW KICK YAĞMURU	LOW KICK STORM	低扫风暴	ローキックの嵐	LOW-KICK-HAGEL	LLUVIA DE LOW KICKS	CHUVA DE LOW KICKS	ГРАД ЛОУ-КИКОВ	PLUIE DE LOW KICKS	RAFFICA DI LOW KICK
+NAL FIRLAT	HORSESHOE THROW	扔马蹄铁	蹄鉄投げ	HUFEISENWURF	LANZAR HERRADURA	ARREMESSO DE FERRADURA	БРОСОК ПОДКОВЫ	LANCER DE FER À CHEVAL	LANCIO DEL FERRO DI CAVALLO
+Lucha Libre	Lucha Libre	墨西哥摔角	ルチャ・リブレ	Lucha Libre	Lucha Libre	Lucha Libre	Луча либре	Lucha Libre	Lucha Libre
+Meksika	Mexico	墨西哥	メキシコ	Mexiko	México	México	Мексика	Mexique	Messico
+LUCHA YUMRUKLARI	LUCHA PUNCHES	摔角重拳	ルチャパンチ	LUCHA-SCHLÄGE	PUÑOS LUCHA	SOCOS LUCHA	УДАРЫ ЛУЧА	POINGS LUCHA	PUGNI LUCHA
+TOPE SUICIDA	TOPE SUICIDA	自杀式冲撞	トぺ・スイシーダ	TOPE SUICIDA	TOPE SUICIDA	TOPE SUICIDA	ТОПЕ СУИСИДА	TOPE SUICIDA	TOPE SUICIDA
+ACI BİBER	HOT PEPPER	辣椒	激辛ペッパー	CHILI	CHILE	PIMENTA	ОСТРЫЙ ПЕРЕЦ	PIMENT	PEPERONCINO
+Sokak Dövüşü	Street Fighting	街头格斗	ストリートファイト	Straßenkampf	Pelea Callejera	Briga de Rua	Уличная драка	Combat de Rue	Rissa di Strada
+SOKAK SERİSİ	STREET COMBO	街头连击	ストリートコンボ	STRASSEN-KOMBO	COMBO CALLEJERO	COMBO DE RUA	УЛИЧНОЕ КОМБО	COMBO DE RUE	COMBO DI STRADA
+SMAÇ TEKMESİ	DUNK KICK	扣篮踢	ダンクキック	DUNK-TRITT	PATADA MATE	CHUTE ENTERRADA	УДАР-ДАНК	COUP DE PIED SMASH	CALCIO SCHIACCIATA
+Judo	Judo	柔道	柔道	Judo	Judo	Judô	Дзюдо	Judo	Judo
+Japonya	Japan	日本	日本	Japan	Japón	Japão	Япония	Japon	Giappone
+JUDO KAVRAMA	JUDO GRIP	柔道抓握	柔道の組み手	JUDO-GRIFF	AGARRE DE JUDO	PEGADA DE JUDÔ	ЗАХВАТ ДЗЮДО	PRISE DE JUDO	PRESA DI JUDO
+AYAK SÜPÜRME	FOOT SWEEP	扫腿	足払い	FUSSFEGER	BARRIDO	RASTEIRA	ПОДСЕЧКА	BALAYAGE	SPAZZATA
+Tahtib	Tahtib	埃及棍术	タハティーブ	Tahtib	Tahtib	Tahtib	Тахтиб	Tahtib	Tahtib
+Mısır	Egypt	埃及	エジプト	Ägypten	Egipto	Egito	Египет	Égypte	Egitto
+SOPA SERİSİ	STICK COMBO	棍法连击	棒術コンボ	STOCK-KOMBO	COMBO DE PALO	COMBO DE BASTÃO	КОМБО С ПАЛКОЙ	COMBO DE BÂTON	COMBO DI BASTONE
+KUM TEKMESİ	SAND KICK	扬沙踢	砂キック	SANDTRITT	PATADA DE ARENA	CHUTE DE AREIA	ПЕСЧАНЫЙ ПИНОК	COUP DE PIED DE SABLE	CALCIO DI SABBIA
+Savate	Savate	法式踢拳	サバット	Savate	Savate	Savate	Сават	Savate	Savate
+Fransa	France	法国	フランス	Frankreich	Francia	França	Франция	France	Francia
+FRANSIZ SERİSİ	FRENCH COMBO	法式连击	フレンチコンボ	FRANZÖSISCHE KOMBO	COMBO FRANCÉS	COMBO FRANCÊS	ФРАНЦУЗСКОЕ КОМБО	COMBO FRANÇAIS	COMBO FRANCESE
+CHASSE TEKMESİ	CHASSÉ KICK	侧踹	シャッセキック	CHASSÉ-TRITT	PATADA CHASSÉ	CHUTE CHASSÉ	УДАР ШАССЕ	CHASSÉ	CALCIO CHASSÉ
+BAGET	BAGUETTE	法棍	バゲット	BAGUETTE	BAGUETTE	BAGUETE	БАГЕТ	BAGUETTE	BAGUETTE
+Taekwondo	Taekwondo	跆拳道	テコンドー	Taekwondo	Taekwondo	Taekwondo	Тхэквондо	Taekwondo	Taekwondo
+Kore	Korea	韩国	韓国	Korea	Corea	Coreia	Корея	Corée	Corea
+HIZLI EL	QUICK HANDS	快手	速い手	SCHNELLE HÄNDE	MANOS RÁPIDAS	MÃOS RÁPIDAS	БЫСТРЫЕ РУКИ	MAINS RAPIDES	MANI VELOCI
+UÇAN TEKME YAĞMURU	FLYING KICK STORM	飞踢风暴	飛び蹴りの嵐	FLUGKICK-HAGEL	LLUVIA DE PATADAS VOLADORAS	CHUVA DE VOADORAS	ГРАД УДАРОВ В ПРЫЖКЕ	PLUIE DE COUPS SAUTÉS	RAFFICA DI CALCI VOLANTI
+UZAY TAŞI	SPACE ROCK	太空石	宇宙の石	WELTRAUMSTEIN	ROCA ESPACIAL	PEDRA ESPACIAL	КОСМИЧЕСКИЙ КАМЕНЬ	ROCHE SPATIALE	ROCCIA SPAZIALE
+Glima	Glima	冰岛式摔跤	グリマ	Glima	Glima	Glima	Глима	Glima	Glima
+İskandinavya	Scandinavia	斯堪的纳维亚	スカンジナビア	Skandinavien	Escandinavia	Escandinávia	Скандинавия	Scandinavie	Scandinavia
+VİKİNG YUMRUĞU	VIKING FIST	维京拳	バイキングパンチ	WIKINGERFAUST	PUÑO VIKINGO	SOCO VIKING	КУЛАК ВИКИНГА	POING VIKING	PUGNO VICHINGO
+KALKAN TEKMESİ	SHIELD KICK	盾踢	盾キック	SCHILDTRITT	PATADA DE ESCUDO	CHUTE DE ESCUDO	УДАР ЩИТОМ	COUP DE PIED BOUCLIER	CALCIO SCUDO
+BALTA	AXE	斧头	斧	AXT	HACHA	MACHADO	ТОПОР	HACHE	ASCIA
+Ninjutsu	Ninjutsu	忍术	忍術	Ninjutsu	Ninjutsu	Ninjutsu	Ниндзюцу	Ninjutsu	Ninjutsu
+GÖLGE EL	SHADOW HAND	影手	影の手	SCHATTENHAND	MANO SOMBRA	MÃO SOMBRIA	ТЕНЕВАЯ РУКА	MAIN DE L'OMBRE	MANO D'OMBRA
+GÖLGE TEKME	SHADOW KICK	影踢	影の蹴り	SCHATTENTRITT	PATADA SOMBRA	CHUTE SOMBRIO	ТЕНЕВОЙ ПИНОК	COUP DE PIED DE L'OMBRE	CALCIO D'OMBRA
+SHURİKEN	SHURIKEN	手里剑	手裏剣	SHURIKEN	SHURIKEN	SHURIKEN	СЮРИКЕН	SHURIKEN	SHURIKEN
+Silat	Silat	班卡苏拉	シラット	Silat	Silat	Silat	Силат	Silat	Silat
+Endonezya	Indonesia	印度尼西亚	インドネシア	Indonesien	Indonesia	Indonésia	Индонезия	Indonésie	Indonesia
+SİLAT DİRSEĞİ	SILAT ELBOW	班卡肘击	シラットの肘	SILAT-ELLBOGEN	CODO SILAT	COTOVELO SILAT	ЛОКОТЬ СИЛАТ	COUDE SILAT	GOMITO SILAT
+KORSAN SÜPÜRMESİ	PIRATE SWEEP	海盗扫腿	海賊の足払い	PIRATENFEGER	BARRIDO PIRATA	RASTEIRA PIRATA	ПИРАТСКАЯ ПОДСЕЧКА	BALAYAGE PIRATE	SPAZZATA PIRATA
+Kickboks	Kickboxing	踢拳	キックボクシング	Kickboxen	Kickboxing	Kickboxing	Кикбоксинг	Kickboxing	Kickboxing
+Hollanda	Netherlands	荷兰	オランダ	Niederlande	Países Bajos	Holanda	Нидерланды	Pays-Bas	Paesi Bassi
+BAS RİTMİ	BASS BEAT	低音节拍	ベースビート	BASS-BEAT	RITMO DE BAJO	BATIDA GRAVE	БАС-РИТМ	RYTHME DE BASSE	RITMO DI BASSO
+KİCKBOKS SERİSİ	KICKBOX COMBO	踢拳连击	キックボクシングコンボ	KICKBOX-KOMBO	COMBO DE KICKBOXING	COMBO DE KICKBOXING	КОМБО КИКБОКСИНГА	COMBO KICKBOXING	COMBO DI KICKBOXING
+PLAK	VINYL RECORD	黑胶唱片	レコード	SCHALLPLATTE	DISCO DE VINILO	DISCO DE VINIL	ПЛАСТИНКА	VINYLE	VINILE
+Kung Fu	Kung Fu	功夫	カンフー	Kung Fu	Kung Fu	Kung Fu	Кунг-фу	Kung-fu	Kung Fu
+Çin	China	中国	中国	China	China	China	Китай	Chine	Cina
+ZİNCİR YUMRUK	CHAIN PUNCHES	连环拳	連打パンチ	KETTENSCHLÄGE	PUÑOS EN CADENA	SOCOS EM CADEIA	ЦЕПЬ УДАРОВ	POINGS EN CHAÎNE	PUGNI A CATENA
+TURNA TEKMESİ	CRANE KICK	鹤踢	鶴のキック	KRANICHTRITT	PATADA DE LA GRULLA	CHUTE DA GARÇA	УДАР ЖУРАВЛЯ	COUP DE PIED DE LA GRUE	CALCIO DELLA GRU
+HAP	PILL	药丸	錠剤	PILLE	PÍLDORA	PÍLULA	ТАБЛЕТКА	PILULE	PILLOLA
+Sumo	Sumo	相扑	相撲	Sumo	Sumo	Sumô	Сумо	Sumo	Sumo
+TSUPPARI	TSUPPARI	突张	突っ張り	TSUPPARI	TSUPPARI	TSUPPARI	ЦУППАРИ	TSUPPARI	TSUPPARI
+SHIKO DEPREMİ	SHIKO QUAKE	四股地震	四股地震	SHIKO-BEBEN	TERREMOTO SHIKO	TERREMOTO SHIKO	ЗЕМЛЕТРЯСЕНИЕ СИКО	SÉISME SHIKO	TERREMOTO SHIKO
+KARPUZ ÇEKİRDEĞİ	MELON SEED	西瓜籽	スイカの種	MELONENKERN	PEPITA DE SANDÍA	SEMENTE DE MELANCIA	АРБУЗНАЯ СЕМЕЧКА	PÉPIN DE PASTÈQUE	SEME D'ANGURIA
+Karate	Karate	空手道	空手	Karate	Kárate	Caratê	Карате	Karaté	Karate
+Okinawa	Okinawa	冲绳	沖縄	Okinawa	Okinawa	Okinawa	Окинава	Okinawa	Okinawa
+KARATE ZİNCİRİ	KARATE CHAIN	空手连击	空手の連撃	KARATE-KETTE	CADENA DE KÁRATE	SEQUÊNCIA DE CARATÊ	КАРАТЭ-СЕРИЯ	ENCHAÎNEMENT KARATÉ	CATENA DI KARATE
+MAE GERİ	MAE GERI	前踢	前蹴り	MAE GERI	MAE GERI	MAE GERI	МАЭ-ГЕРИ	MAE GERI	MAE GERI
+TERLİK	SLIPPER	拖鞋	スリッパ	PANTOFFEL	CHANCLA	CHINELO	ТАПОК	PANTOUFLE	CIABATTA
+Yağlı Güreş	Oil Wrestling	土耳其油摔	オイルレスリング	Ölringen	Lucha con Aceite	Luta no Óleo	Масляная борьба	Lutte à l'Huile	Lotta nell'Olio
+Türkiye	Türkiye	土耳其	トルコ	Türkei	Turquía	Turquia	Турция	Turquie	Turchia
+PEHLİVAN PENÇESİ	WRESTLER'S GRIP	摔跤手之握	レスラーの握り	RINGERGRIFF	GARRA DE LUCHADOR	PEGADA DE LUTADOR	ХВАТКА БОРЦА	PRISE DE LUTTEUR	PRESA DEL LOTTATORE
+ÇAPRAZ ÇELME	CROSS TRIP	交叉绊腿	クロス足払い	KREUZ-BEINSTELLER	ZANCADILLA CRUZADA	RASTEIRA CRUZADA	ПЕРЕКРЁСТНАЯ ПОДНОЖКА	CROCHE-PIED CROISÉ	SGAMBETTO INCROCIATO
+DÖNER DİLİMİ	KEBAB SLICE	烤肉片	ケバブスライス	DÖNERSCHEIBE	LONCHA DE KEBAB	FATIA DE KEBAB	ЛОМТИК ШАУРМЫ	TRANCHE DE KEBAB	FETTA DI KEBAB
+Muay Thai	Muay Thai	泰拳	ムエタイ	Muay Thai	Muay Thai	Muay Thai	Муай-тай	Muay-thaï	Muay Thai
+Tayland	Thailand	泰国	タイ	Thailand	Tailandia	Tailândia	Таиланд	Thaïlande	Thailandia
+DİRSEK YAĞMURU	ELBOW STORM	肘击风暴	肘の嵐	ELLBOGENHAGEL	LLUVIA DE CODAZOS	CHUVA DE COTOVELADAS	ГРАД ЛОКТЕЙ	PLUIE DE COUDES	RAFFICA DI GOMITATE
+DİZ SERİSİ	KNEE COMBO	膝击连击	膝蹴りコンボ	KNIE-KOMBO	COMBO DE RODILLAZOS	COMBO DE JOELHADAS	СЕРИЯ КОЛЕНОМ	COMBO DE GENOUX	COMBO DI GINOCCHIATE
+ANANAS YAPRAĞI	PINEAPPLE LEAF	菠萝叶	パイナップルの葉	ANANASBLATT	HOJA DE PIÑA	FOLHA DE ABACAXI	ЛИСТ АНАНАСА	FEUILLE D'ANANAS	FOGLIA D'ANANAS
+Boks	Boxing	拳击	ボクシング	Boxen	Boxeo	Boxe	Бокс	Boxe	Boxe
+İngiltere	England	英格兰	イギリス	England	Inglaterra	Inglaterra	Англия	Angleterre	Inghilterra
+BOKS KOMBOSU	BOXING COMBO	拳击连击	ボクシングコンボ	BOX-KOMBO	COMBO DE BOXEO	COMBO DE BOXE	БОКСЁРСКОЕ КОМБО	COMBO DE BOXE	COMBO DI BOXE
+ROCK TEKMESİ	ROCK KICK	摇滚踢	ロックキック	ROCK-TRITT	PATADA ROCK	CHUTE ROCK	РОК-УДАР	COUP DE PIED ROCK	CALCIO ROCK
+PENA	GUITAR PICK	拨片	ピック	PLEKTRUM	PÚA	PALHETA	МЕДИАТОР	MÉDIATOR	PLETTRO
+Capoeira	Capoeira	卡波耶拉	カポエイラ	Capoeira	Capoeira	Capoeira	Капоэйра	Capoeira	Capoeira
+Brezilya	Brazil	巴西	ブラジル	Brasilien	Brasil	Brasil	Бразилия	Brésil	Brasile
+GİNGA SERİSİ	GINGA COMBO	金加连击	ジンガコンボ	GINGA-KOMBO	COMBO GINGA	COMBO GINGA	КОМБО ДЖИНГА	COMBO GINGA	COMBO GINGA
+MEİA LUA	MEIA LUA	半月踢	メイア・ルーア	MEIA LUA	MEIA LUA	MEIA LUA	МЕЯ ЛУА	MEIA LUA	MEIA LUA
+FUTBOL TOPU	SOCCER BALL	足球	サッカーボール	FUSSBALL	BALÓN DE FÚTBOL	BOLA DE FUTEBOL	ФУТБОЛЬНЫЙ МЯЧ	BALLON DE FOOT	PALLONE DA CALCIO
+Tai Chi	Tai Chi	太极	太極拳	Tai-Chi	Tai Chi	Tai Chi	Тайцзи	Tai-chi	Tai Chi
+AKAN NEHİR	FLOWING RIVER	流水	流れる川	FLIESSENDER FLUSS	RÍO QUE FLUYE	RIO CORRENTE	ТЕКУЩАЯ РЕКА	RIVIÈRE QUI COULE	FIUME CHE SCORRE
+TURNA DANSI	CRANE DANCE	鹤舞	鶴の舞	KRANICHTANZ	DANZA DE LA GRULLA	DANÇA DA GARÇA	ТАНЕЦ ЖУРАВЛЯ	DANSE DE LA GRUE	DANZA DELLA GRU
+BÜYÜ KÜRESİ	MAGIC ORB	魔法球	魔法の球	ZAUBERKUGEL	ORBE MÁGICO	ORBE MÁGICO	МАГИЧЕСКАЯ СФЕРА	ORBE MAGIQUE	SFERA MAGICA
+Sambo	Sambo	桑博	サンボ	Sambo	Sambo	Sambo	Самбо	Sambo	Sambo
+Rusya	Russia	俄罗斯	ロシア	Russland	Rusia	Rússia	Россия	Russie	Russia
+SAMBO SERİSİ	SAMBO COMBO	桑博连击	サンボコンボ	SAMBO-KOMBO	COMBO DE SAMBO	COMBO DE SAMBO	КОМБО САМБО	COMBO SAMBO	COMBO DI SAMBO
+SAMBO SÜPÜRME	SAMBO SWEEP	桑博扫腿	サンボの足払い	SAMBO-FEGER	BARRIDO SAMBO	RASTEIRA SAMBO	ПОДСЕЧКА САМБО	BALAYAGE SAMBO	SPAZZATA SAMBO
+Sersem Yumruk	Dizzy Fist	醉拳	フラフラ拳	Taumelfaust	Puño Mareado	Punho Tonto	Шаткий кулак	Poing Étourdi	Pugno Stordito
+SALLANAN YUMRUK	WOBBLY FIST	摇摆拳	ふらふらパンチ	WACKELFAUST	PUÑO TAMBALEANTE	SOCO CAMBALEANTE	ШАТКИЙ КУЛАК	POING TITUBANT	PUGNO BARCOLLANTE
+SENDELEYEN TEKME	STUMBLING KICK	踉跄踢	よろめきキック	TAUMELTRITT	PATADA TAMBALEANTE	CHUTE CAMBALEANTE	ШАТКИЙ ПИНОК	COUP DE PIED TITUBANT	CALCIO BARCOLLANTE
+Göbek Güreşi	Belly Wrestling	肚皮摔跤	おなか相撲	Bauchringen	Lucha de Panzas	Luta de Barriga	Борьба животами	Lutte du Bidon	Lotta di Pancia
+GÖBEK YUMRUĞU	BELLY PUNCH	肚皮拳	おなかパンチ	BAUCHSCHLAG	PUÑO DE PANZA	SOCO DE BARRIGA	УДАР ПУЗОМ	COUP DE BIDON	PUGNO DI PANCIA
+POPO TEKMESİ	BUTT KICK	屁股踢	お尻キック	POPO-TRITT	PATADA DE TRASERO	CHUTE DE BUMBUM	УДАР ПЯТОЙ ТОЧКОЙ	COUP DE FESSES	CALCIO DI SEDERE
+NOHUT	CHICKPEA	鹰嘴豆	ひよこ豆	KICHERERBSE	GARBANZO	GRÃO-DE-BICO	НУТ	POIS CHICHE	CECE
+TikTok Dansı	TikTok Dance	抖音舞	TikTokダンス	TikTok-Tanz	Baile de TikTok	Dança do TikTok	Танец из TikTok	Danse TikTok	Balletto TikTok
+İnternet	Internet	互联网	インターネット	Internet	Internet	Internet	Интернет	Internet	Internet
+TREND KOMBOSU	TRENDING COMBO	热门连击	トレンドコンボ	TREND-KOMBO	COMBO TENDENCIA	COMBO EM ALTA	ТРЕНДОВОЕ КОМБО	COMBO TENDANCE	COMBO DI TENDENZA
+VİRAL TEKME	VIRAL KICK	爆红踢	バズるキック	VIRALER TRITT	PATADA VIRAL	CHUTE VIRAL	ВИРУСНЫЙ ПИНОК	COUP DE PIED VIRAL	CALCIO VIRALE
+KADAYIF	KADAYIF	卡达耶夫	カダイフ	KADAYIF	KADAYIF	KADAYIF	КАДАИФ	KADAYIF	KADAYIF
+YUMRUKÇU: yumruklar çok hızlı ve %# sert, tekmesi zayıf	PUNCHER: very fast punches, #% harder, weak kicks	拳手：出拳极快且强 #%，踢腿较弱	パンチャー：パンチが速く #% 強い、キックは弱い	PUNCHER: sehr schnelle Schläge, #% härter, schwache Tritte	PEGADOR: puños muy rápidos y #% más fuertes, patadas flojas	PUNCHER: socos muito rápidos e #% mais fortes, chutes fracos	УДАРНИК: очень быстрые удары руками, на #% сильнее, слабые ноги	PUNCHEUR : poings très rapides, #% plus forts, pieds faibles	PUGILE: pugni velocissimi e #% più forti, calci deboli
+TEKMECİ: tekmeleri uzun menzilli ve %# sert, yumruğu hafif	KICKER: long-range kicks, #% harder, light punches	腿法手：踢腿范围远且强 #%，出拳较轻	キッカー：キックのリーチが長く #% 強い、パンチは軽い	KICKER: weite Tritte, #% härter, leichte Schläge	PATEADOR: patadas largas y #% más fuertes, puños ligeros	CHUTADOR: chutes longos e #% mais fortes, socos leves	ПИНАТЕЛЬ: дальние удары ногами, на #% сильнее, лёгкие руки	TIREUR : coups de pied longs, #% plus forts, poings légers	CALCIATORE: calci lunghi e #% più forti, pugni leggeri
+GÜREŞÇİ: çelmesi çok güçlü, yakın dövüşte tehlikeli, biraz ağır	WRESTLER: very strong trips, deadly up close, a bit slow	摔跤手：绊腿极强，近身危险，略慢	レスラー：足払いが強力、接近戦で危険、やや遅い	RINGER: sehr starkes Beinstellen, gefährlich im Nahkampf, etwas langsam	LUCHADOR: zancadillas muy fuertes, peligroso de cerca, algo lento	LUTADOR: rasteiras muito fortes, perigoso de perto, meio lento	БОРЕЦ: мощные подножки, опасен вблизи, немного медленный	LUTTEUR : croche-pieds puissants, dangereux au corps à corps, un peu lent	LOTTATORE: sgambetti fortissimi, pericoloso da vicino, un po' lento
+USTA: her şeyi seri yapar, dengeli ve çevik	MASTER: does everything fast, balanced and agile	大师：样样都快，均衡敏捷	マスター：何でも素早い、バランス型で身軽	MEISTER: macht alles schnell, ausgewogen und wendig	MAESTRO: todo rápido, equilibrado y ágil	MESTRE: faz tudo rápido, equilibrado e ágil	МАСТЕР: всё делает быстро, сбалансирован и ловок	MAÎTRE : fait tout vite, équilibré et agile	MAESTRO: fa tutto in fretta, equilibrato e agile
+SOKAK DÖVÜŞÇÜSÜ: kaba ama sert vurur	STREET FIGHTER: rough but hits hard	街头斗士：粗犷但打得狠	ストリートファイター：荒いが強く殴る	STRASSENKÄMPFER: grob, aber hart	CALLEJERO: tosco pero pega duro	BRIGÃO DE RUA: bruto, mas bate forte	УЛИЧНЫЙ БОЕЦ: грубо, но сильно	BAGARREUR : brut mais frappe fort	PICCHIATORE: rozzo ma colpisce forte
+SUMOCU: itmesi ve çelmesi korkunç, yavaş ama devirir	SUMO: scary pushes and trips, slow but topples anyone	相扑手：推和绊极其可怕，慢但能推倒	力士：押しと足払いが強烈、遅いが倒す	SUMO: furchtbare Stöße und Beinsteller, langsam, wirft aber um	SUMO: empujones y zancadillas tremendos, lento pero derriba	SUMÔ: empurrões e rasteiras terríveis, lento mas derruba	СУМОИСТ: страшные толчки и подножки, медленный, но валит	SUMO : poussées et croche-pieds terribles, lent mais renverse	SUMO: spinte e sgambetti terribili, lento ma abbatte
+MUAY THAI: diz ve dirsekle sert tekme, tekmeleri en ağır	MUAY THAI: knees, elbows and hard kicks, the heaviest kicks	泰拳：膝肘猛击，踢腿最重	ムエタイ：膝と肘、強烈なキック、最重量級キック	MUAY THAI: Knie, Ellbogen und harte Tritte, die schwersten Tritte	MUAY THAI: rodillas, codos y patadas duras, las más pesadas	MUAY THAI: joelhos, cotovelos e chutes duros, os mais pesados	МУАЙ-ТАЙ: колени, локти и жёсткие удары, самые тяжёлые ноги	MUAY-THAÏ : genoux, coudes et pieds puissants, les plus lourds	MUAY THAI: ginocchia, gomiti e calci duri, i più pesanti
+CAPOEIRA: sallanarak dans eder, normal tekmesi dönerek atılır	CAPOEIRA: sways and dances, normal kicks spin	卡波耶拉：摇摆起舞，普通踢腿也会旋转	カポエイラ：揺れて踊る、通常キックが回転	CAPOEIRA: schwingt und tanzt, normale Tritte drehen sich	CAPOEIRA: se balancea y baila, sus patadas giran	CAPOEIRA: ginga e dança, chutes normais giram	КАПОЭЙРА: раскачивается и танцует, обычные удары ногой с разворота	CAPOEIRA : se balance et danse, ses coups de pied tournent	CAPOEIRA: ondeggia e balla, i calci normali ruotano
+TAEKWONDO: en hızlı ve en uzun tekmeler	TAEKWONDO: the fastest and longest kicks	跆拳道：最快最远的踢腿	テコンドー：最速で最長のキック	TAEKWONDO: die schnellsten und längsten Tritte	TAEKWONDO: las patadas más rápidas y largas	TAEKWONDO: os chutes mais rápidos e longos	ТХЭКВОНДО: самые быстрые и дальние удары ногами	TAEKWONDO : les coups de pied les plus rapides et longs	TAEKWONDO: i calci più veloci e lunghi
+SERSEM YUMRUK: sallanarak dövüşür, ne zaman vuracağı belli olmaz	DIZZY FIST: fights while swaying, you never know when it'll hit	醉拳：摇摆作战，出手难以预测	フラフラ拳：揺れながら戦い、いつ打つか読めない	TAUMELFAUST: kämpft schwankend, unberechenbar	PUÑO MAREADO: pelea tambaleándose, nunca sabes cuándo golpea	PUNHO TONTO: luta cambaleando, ninguém sabe quando vai bater	ШАТКИЙ КУЛАК: дерётся шатаясь, не угадаешь, когда ударит	POING ÉTOURDI : se bat en titubant, imprévisible	PUGNO STORDITO: combatte barcollando, imprevedibile
+TİKTOK DANSI: trend hareketlerle zıplar, tekmesi viral	TIKTOK DANCE: jumps with trending moves, viral kicks	抖音舞：跳着热门舞步，踢腿爆红	TikTokダンス：流行りの動きで跳ね、キックがバズる	TIKTOK-TANZ: springt mit Trend-Moves, virale Tritte	BAILE TIKTOK: salta con pasos de moda, patadas virales	DANÇA TIKTOK: pula com passos da moda, chutes virais	ТАНЕЦ TIKTOK: прыгает с трендовыми движениями, вирусные пинки	DANSE TIKTOK : saute avec des moves tendance, coups de pied viraux	BALLETTO TIKTOK: salta con mosse di tendenza, calci virali
+GÖBEK GÜREŞİ: tombul ve ağır, göbekle iter	BELLY WRESTLING: chubby and heavy, pushes with the belly	肚皮摔跤：胖胖重重，用肚子推	おなか相撲：ぽっちゃり重く、おなかで押す	BAUCHRINGEN: pummelig und schwer, schiebt mit dem Bauch	LUCHA DE PANZAS: gordito y pesado, empuja con la panza	LUTA DE BARRIGA: gordinho e pesado, empurra com a barriga	БОРЬБА ЖИВОТАМИ: пухлый и тяжёлый, толкает пузом	LUTTE DU BIDON : dodu et lourd, pousse avec le ventre	LOTTA DI PANCIA: paffuto e pesante, spinge con la pancia
+YİİİHAAA!	YEEEHAW!	咿哈！	イーーハー！	JIIIHAA!	¡YIIIJAAA!	IIIRRÁ!	ЙИИИХА!	YIIIHAA !	YIIIHAAA!
+AY!	OUCH!	哎哟！	いたっ！	AUA!	¡AY!	AI!	АЙ!	AÏE !	AHI!
+ACIIII!	HOOOT!	辣！	からーい！	SCHAAARF!	¡PICAAA!	ARDEEE!	ОСТРОООО!	ÇA PIQUE !	BRUCIAAA!
+KALDIRIYOR!	LIFTING!	举起来！	持ち上げる！	HEBT AN!	¡LEVANTA!	LEVANTANDO!	ПОДНИМАЕТ!	IL SOULÈVE !	SOLLEVA!
+HAVA DESTEĞİ!	AIR SUPPORT!	空中支援！	航空支援！	LUFTUNTERSTÜTZUNG!	¡APOYO AÉREO!	APOIO AÉREO!	АВИАПОДДЕРЖКА!	SOUTIEN AÉRIEN !	SUPPORTO AEREO!
+BİR DE BÜYÜĞÜ!	AND A BIGGER ONE!	再来个大的！	もっとデカいの！	UND EIN GRÖSSERER!	¡Y UNO MÁS GRANDE!	E UM MAIOR!	И ЕЩЁ ПОБОЛЬШЕ!	ET UN PLUS GROS !	E UNO PIÙ GROSSO!
+KASIRGAAA!	TORNADOOO!	龙卷风！	竜巻ー！	TORNADOOO!	¡TORNADOOO!	TORNADOOO!	СМЕРЧ!	TORNADOOO !	TORNADOOO!
+TOST YAPIYORUM!	MAKING TOAST!	做吐司啦！	トースト作るよ！	ICH MACH TOAST!	¡HACIENDO TOSTADAS!	FAZENDO TORRADA!	ДЕЛАЮ ТОСТ!	JE FAIS UN TOAST !	FACCIO UN TOAST!
+ŞLAP!	SPLAT!	啪！	ベチャ！	PLATSCH!	¡PLAF!	SPLASH!	ШЛЁП!	SPLAT !	SPLAT!
+ŞLOP!	SPLOSH!	扑通！	ボチャ！	PLATSCH!	¡CHOF!	TCHIBUM!	ПЛЮХ!	PLOUF !	SPLOSH!
+ÇITIR!	CRISPY!	脆！	カリッ！	KNUSPRIG!	¡CRUJIENTE!	CROCANTE!	ХРУСТ!	CROUSTILLANT !	CROCCANTE!
+KIZARDI!	TOASTED!	烤好了！	焼けた！	GERÖSTET!	¡TOSTADO!	TOSTADO!	ПОДЖАРИЛСЯ!	GRILLÉ !	TOSTATO!
+DİNNG!	DING!	叮！	チン！	DING!	¡DING!	DING!	ДЗИНЬ!	DING !	DING!
+ARKADAŞLAR GELDİ!	MY FRIENDS ARE HERE!	朋友们来了！	仲間が来た！	MEINE FREUNDE SIND DA!	¡LLEGARON MIS AMIGOS!	MEUS AMIGOS CHEGARAM!	ДРУЗЬЯ ПРИШЛИ!	MES AMIS SONT LÀ !	SONO ARRIVATI I MIEI AMICI!
+BEĞENMEDİK!	NOT IMPRESSED!	不喜欢！	気に入らない！	GEFÄLLT UNS NICHT!	¡NO NOS GUSTA!	NÃO CURTIMOS!	НЕ ВПЕЧАТЛИЛО!	PAS CONVAINCU !	NON CI PIACE!
+GEMİYİ İNDİRİN!	DROP THE SHIP!	放下战船！	船を落とせ！	SCHIFF RUNTER!	¡BAJAD EL BARCO!	DESÇAM O NAVIO!	СПУСКАЙТЕ КОРАБЛЬ!	LARGUEZ LE NAVIRE !	CALATE LA NAVE!
+GÜÜÜM!	BOOOOM!	轰！	ドーン！	BUUUMM!	¡BUUUM!	BUUUM!	БУУУМ!	BOUUUM !	BUUUM!
+KARAYA OTURDUK!	WE RAN AGROUND!	搁浅了！	座礁した！	AUF GRUND GELAUFEN!	¡ENCALLAMOS!	ENCALHAMOS!	СЕЛИ НА МЕЛЬ!	ÉCHOUÉS !	SIAMO INCAGLIATI!
+...ÖLDÜN BİLE.	...YOU'RE ALREADY DOWN.	……你已经倒下了。	……お前はもう倒れている。	...DU BIST SCHON ERLEDIGT.	...YA ESTÁS ACABADO.	...VOCÊ JÁ ERA.	...ТЫ УЖЕ ПОВЕРЖЕН.	...TU ES DÉJÀ À TERRE.	...SEI GIÀ A TERRA.
+İÇİNE GİR!	GET IN!	进去！	中に入れ！	REIN DA!	¡ADENTRO!	ENTRA!	ПОЛЕЗАЙ!	RENTRE !	ENTRA!
+ATEEEŞ!	FIIIRE!	开火！	撃てー！	FEUEEER!	¡FUEGOOO!	FOOOGO!	ОГОНЬ!	FEUUU !	FUOCOOO!
+STRIKE!	STRIKE!	全中！	ストライク！	STRIKE!	¡STRIKE!	STRIKE!	СТРАЙК!	STRIKE !	STRIKE!
+HERKES PİSTE!	EVERYBODY ON THE FLOOR!	大家都来跳！	みんなフロアへ！	ALLE AUF DIE TANZFLÄCHE!	¡TODOS A LA PISTA!	TODO MUNDO NA PISTA!	ВСЕ НА ТАНЦПОЛ!	TOUT LE MONDE SUR LA PISTE !	TUTTI IN PISTA!
+HOP!	HOP!	嘿！	ホッ！	HOPP!	¡HOP!	OPA!	ОП!	HOP !	OP!
+HOPPA!	OOPSIE!	哎呀！	おっと！	HOPPLA!	¡EPA!	OPA!	ОППА!	HOPLÀ !	OPLÀ!
+ŞIKIDIM!	SHAKE IT!	扭起来！	シェイク！	SHAKE IT!	¡MENÉALO!	REBOLA!	ЖГИ!	SECOUE !	SCUOTI!
+AZICIK ACIYACAK!	THIS'LL STING A BIT!	会有点疼哦！	ちょっとチクッとするよ！	DAS PIEKST GLEICH!	¡ESTO VA A DOLER UN POCO!	VAI DOER UM POUQUINHO!	БУДЕТ НЕМНОГО БОЛЬНО!	ÇA VA PIQUER UN PEU !	PIZZICHERÀ UN PO'!
+AAAAH!	AAAAH!	啊！	あああ！	AAAAH!	¡AAAAH!	AAAAH!	АААА!	AAAAH !	AAAAH!
+BOİNG!	BOING!	嘣！	ボヨン！	BOING!	¡BOING!	BOING!	БОЙНГ!	BOING !	BOING!
+GEÇMİŞ OLSUN!	GET WELL SOON!	早日康复！	お大事に！	GUTE BESSERUNG!	¡QUE TE MEJORES!	MELHORAS!	ВЫЗДОРАВЛИВАЙ!	PROMPT RÉTABLISSEMENT !	GUARISCI PRESTO!
+BİR DAHA!	AGAIN!	再来！	もう一回！	NOCHMAL!	¡OTRA VEZ!	DE NOVO!	ЕЩЁ РАЗ!	ENCORE !	ANCORA!
+GELİN BURAYA!	COME HERE!	过来！	こっち来い！	KOMMT HER!	¡VENID AQUÍ!	VENHAM CÁ!	ИДИТЕ СЮДА!	VENEZ ICI !	VENITE QUI!
+ŞAAP!	SLAP!	啪！	パシッ！	KLATSCH!	¡ZAS!	PAF!	ШЛЕП!	CLAC !	SCIAF!
+ŞAAAAP!	SLAAAP!	啪啪！	パシーン！	KLAAATSCH!	¡ZAAAS!	PAAAF!	ШЛЁЁП!	CLAAAC !	SCIAAAF!
+ŞRAAAAK!	SHRAAAK!	唰！	ズバーッ！	ZAAACK!	¡ZAAAC!	SHRAAAK!	ШРААК!	SHRAAAK !	SCRAAAC!
+ŞİŞE GEÇİN!	ON THE SKEWER!	串起来！	串に刺せ！	AUFSPIESSEN!	¡A LA BROCHETA!	NO ESPETO!	НА ШАМПУР!	EN BROCHETTE !	SULLO SPIEDO!
+ŞIK!	CHIC!	时尚！	シャキッ！	SCHICK!	¡CHIC!	CHIQUE!	ШИК!	CHIC !	CHIC!
+İNCE OLSUN!	NICE AND THIN!	要薄的！	薄切りで！	SCHÖN DÜNN!	¡BIEN FINITO!	BEM FININHO!	ПОТОНЬШЕ!	BIEN FIN !	BELLO SOTTILE!
+SERVİS!	SERVE!	发球！	サーブ！	AUFSCHLAG!	¡SAQUE!	SAQUE!	ПОДАЧА!	SERVICE !	BATTUTA!
+VERGİ ZAMANI!	TAX TIME!	交税时间！	税金の時間だ！	STEUERZEIT!	¡HORA DE IMPUESTOS!	HORA DO IMPOSTO!	ВРЕМЯ НАЛОГОВ!	L'HEURE DES IMPÔTS !	È ORA DELLE TASSE!
+ÖDE!	PAY UP!	交钱！	払え！	ZAHL!	¡PAGA!	PAGA!	ПЛАТИ!	PAIE !	PAGA!
+FAİZİYLE!	WITH INTEREST!	连本带利！	利子付きで！	MIT ZINSEN!	¡CON INTERESES!	COM JUROS!	С ПРОЦЕНТАМИ!	AVEC LES INTÉRÊTS !	CON GLI INTERESSI!
+CEZALI!	FINED!	罚款！	罰金！	STRAFE!	¡MULTADO!	MULTADO!	ШТРАФ!	AMENDE !	MULTATO!
+ÖDENDİ	PAID	已付	支払済み	BEZAHLT	PAGADO	PAGO	ОПЛАЧЕНО	PAYÉ	PAGATO
+SESİ AÇIN!	TURN IT UP!	声音开大！	音量上げろ！	LAUTER!	¡SUBID EL VOLUMEN!	AUMENTA O SOM!	ГРОМЧЕ!	MONTEZ LE SON !	ALZATE IL VOLUME!
+DIRIİİNG!	DRIIING!	叮铃铃！	リリーン！	KLINGELING!	¡RIIING!	TRIIIM!	ДЗЫЫНЬ!	DRIIING !	DRIIIN!
+VIIIUUV!	VWOOOOM!	呜！	ギュイーン！	WIIIUUU!	¡VIIIUUU!	VIIIUUU!	ВЖЖЖУУ!	VIIIOUU !	VIIIUUU!
+ROCK!	ROCK!	摇滚！	ロック！	ROCK!	¡ROCK!	ROCK!	РОК!	ROCK !	ROCK!
+FİNAL!	FINALE!	终曲！	フィナーレ！	FINALE!	¡FINAL!	FINAL!	ФИНАЛ!	FINAL !	FINALE!
+TOP BENDE!	MY BALL!	球在我这！	ボールはオレのだ！	MEIN BALL!	¡LA TENGO YO!	A BOLA É MINHA!	МЯЧ У МЕНЯ!	J'AI LE BALLON !	PALLA MIA!
+PAS!	PASS!	传球！	パス！	PASS!	¡PASE!	PASSE!	ПАС!	PASSE !	PASSAGGIO!
+ÇALIM!	DRIBBLE!	过人！	ドリブル！	DRIBBLING!	¡REGATE!	DRIBLE!	ФИНТ!	DRIBBLE !	DRIBBLING!
+TOPUK!	BACKHEEL!	脚后跟！	ヒールキック！	HACKE!	¡TACÓN!	CALCANHAR!	ПЯТКОЙ!	TALONNADE !	TACCO!
+KAFA!	HEADER!	头球！	ヘディング！	KOPFBALL!	¡CABEZAZO!	CABEÇADA!	ГОЛОВОЙ!	TÊTE !	TESTA!
+RÖVEŞATAAA!	BICYCLE KIIICK!	倒挂金钩！	オーバーヘッドー！	FALLRÜCKZIEHEEER!	¡CHILENAAA!	BICICLETAAA!	ПЕРЕВОРОООТ!	RETOURNÉÉÉ !	ROVESCIATAAA!
+GOOOOOL!	GOOOOAL!	进球啦！	ゴーーール！	TOOOOOR!	¡GOOOOOL!	GOOOOOL!	ГООООЛ!	BUUUUT !	GOOOOOL!
+ABRA... KADABRA!	ABRA... CADABRA!	阿布拉……卡达布拉！	アブラ……カダブラ！	ABRA... KADABRA!	¡ABRA... CADABRA!	ABRA... CADABRA!	АБРА... КАДАБРА!	ABRA... CADABRA !	ABRA... CADABRA!
+SARIMSAK KOKUSU!	GARLIC BREATH!	大蒜味！	ニンニク臭！	KNOBLAUCHATEM!	¡ALIENTO A AJO!	BAFO DE ALHO!	ЧЕСНОЧНЫЙ ДУХ!	HALEINE D'AIL !	ALITO ALL'AGLIO!
+ZAP!	ZAP!	滋！	バチッ！	ZAP!	¡ZAP!	ZAP!	ЗАП!	ZAP !	ZAP!
+BÜYÜK FİNAL!	GRAND FINALE!	盛大终章！	グランドフィナーレ！	GROSSES FINALE!	¡GRAN FINAL!	GRANDE FINAL!	ГРАНДИОЗНЫЙ ФИНАЛ!	GRAND FINAL !	GRAN FINALE!
+SERVİS BENDE!	MY SERVE!	我发球！	サーブはオレだ！	MEIN AUFSCHLAG!	¡SACO YO!	O SAQUE É MEU!	МОЯ ПОДАЧА!	À MOI LE SERVICE !	BATTO IO!
+FİLEYE DEĞMEDİ!	CLEAN OVER THE NET!	没碰网！	ネットに触れず！	NICHT AM NETZ!	¡NI TOCÓ LA RED!	NEM TOCOU NA REDE!	СЕТКУ НЕ ЗАДЕЛ!	PAS TOUCHÉ LE FILET !	NON HA TOCCATO LA RETE!
+MAÇ SAYISI!	MATCH POINT!	赛点！	マッチポイント！	MATCHBALL!	¡PUNTO DE PARTIDO!	MATCH POINT!	МАТЧБОЛ!	BALLE DE MATCH !	MATCH POINT!
+AAAAS!	AAAACE!	发球得分！	エーーース！	AAAASS!	¡AAAACE!	AAAACE!	ЭЭЭЭЙС!	AAAACE !	AAAACE!
+KORUN	GUARD	防御	ガード	DECKUNG	GUARDIA	GUARDA	ЗАЩИТА	GARDE	GUARDIA
+EĞİL	DUCK	下蹲	しゃがむ	DUCKEN	AGACHARSE	ABAIXAR	ПРИГНУТЬСЯ	S'ACCROUPIR	ABBASSATI
+KAÇ	DODGE	闪避	回避	AUSWEICHEN	ESQUIVAR	ESQUIVAR	УКЛОН	ESQUIVE	SCHIVA
+YÜRÜ	MOVE	移动	移動	LAUFEN	MOVERSE	ANDAR	ХОДИТЬ	MARCHER	CAMMINA
+Sol başparmakla ekranın solunda kaydır	Swipe on the left side with your left thumb	用左拇指在屏幕左侧滑动	左親指で画面左側をスライド	Wische mit dem linken Daumen links	Desliza con el pulgar izquierdo en la izquierda	Deslize com o polegar esquerdo à esquerda	Веди левым пальцем по левой части экрана	Glisse avec le pouce gauche sur la gauche	Scorri col pollice sinistro sulla sinistra
+Ok tuşları	Arrow keys	方向键	矢印キー	Pfeiltasten	Flechas	Setas	Стрелки	Flèches	Frecce
+YUMRUK düğmesine dokun	Tap the PUNCH button	点击 拳 按钮	パンチボタンをタップ	Tippe auf SCHLAG	Toca el botón PUÑO	Toque no botão SOCO	Нажми кнопку УДАР	Touche le bouton POING	Tocca il pulsante PUGNO
+A veya S	A or S	A 或 S	A か S	A oder S	A o S	A ou S	A или S	A ou S	A o S
+DÖNEREK TEKME	SPINNING KICK	旋风腿	回し蹴り	DREHKICK	PATADA GIRATORIA	CHUTE GIRATÓRIO	УДАР С РАЗВОРОТА	COUP DE PIED TOURNANT	CALCIO ROTANTE
+TEKME düğmesine dokun	Tap the KICK button	点击 踢 按钮	キックボタンをタップ	Tippe auf TRITT	Toca el botón PATADA	Toque no botão CHUTE	Нажми кнопку НОГА	Touche le bouton PIED	Tocca il pulsante CALCIO
+D veya F	D or F	D 或 F	D か F	D oder F	D o F	D ou F	D или F	D ou F	D o F
+AĞIR YUMRUK	HEAVY PUNCH	重拳	強パンチ	SCHWERER SCHLAG	PUÑETAZO FUERTE	SOCO FORTE	ТЯЖЁЛЫЙ УДАР	COUP DE POING LOURD	PUGNO PESANTE
+YUMRUK'u basılı tut, sonra bırak	Hold PUNCH, then release	按住 拳 再松开	パンチを長押しして離す	Halte SCHLAG, dann loslassen	Mantén PUÑO y suelta	Segure SOCO e solte	Удерживай УДАР и отпусти	Maintiens POING puis relâche	Tieni premuto PUGNO e rilascia
+A'yı basılı tut, bırak	Hold A, then release	按住 A 再松开	A を長押しして離す	Halte A, dann loslassen	Mantén A y suelta	Segure A e solte	Удерживай A и отпусти	Maintiens A puis relâche	Tieni premuto A e rilascia
+ÇELME düğmesine dokun: rakibi yere serer	Tap TRIP: knocks the rival down	点击 绊腿：把对手撂倒	足払いボタン：相手を倒す	Tippe auf BEINSTELLEN: wirft den Gegner um	Toca ZANCADILLA: derriba al rival	Toque RASTEIRA: derruba o rival	Нажми ПОДНОЖКА: сбивает соперника	Touche CROCHE-PIED : met l'adversaire au sol	Tocca SGAMBETTO: atterra il rivale
+KORUN'u basılı tut	Hold GUARD	按住 防御	ガードを長押し	Halte DECKUNG	Mantén GUARDIA	Segure GUARDA	Удерживай ЗАЩИТУ	Maintiens GARDE	Tieni premuto GUARDIA
+Shift'i basılı tut	Hold Shift	按住 Shift	Shift を長押し	Halte Shift	Mantén Shift	Segure Shift	Удерживай Shift	Maintiens Shift	Tieni premuto Shift
+EĞİL'e bas: alttan gelenden korunur	Press DUCK: avoids low attacks	按 下蹲：躲开下方攻击	しゃがむ：下段攻撃を防ぐ	Drück DUCKEN: schützt vor tiefen Angriffen	Pulsa AGACHARSE: evita ataques bajos	Aperte ABAIXAR: evita ataques baixos	Жми ПРИГНУТЬСЯ: защита от нижних атак	Appuie sur S'ACCROUPIR : évite les attaques basses	Premi ABBASSATI: evita gli attacchi bassi
+Bir yöne kaydırırken KAÇ'a bas	Press DODGE while swiping in a direction	向某方向滑动时按 闪避	スライド中に回避を押す	Drück AUSWEICHEN beim Wischen in eine Richtung	Pulsa ESQUIVAR mientras deslizas	Aperte ESQUIVAR enquanto desliza	Жми УКЛОН, ведя в сторону	Appuie sur ESQUIVE en glissant	Premi SCHIVA mentre scorri
+Ok + Boşluk	Arrow + Space	方向键 + 空格	矢印 + スペース	Pfeil + Leertaste	Flecha + Espacio	Seta + Espaço	Стрелка + Пробел	Flèche + Espace	Freccia + Spazio
+KOMBO YUMRUK:	PUNCH COMBO:	连环拳：	パンチコンボ：	SCHLAG-KOMBO:	COMBO DE PUÑOS:	COMBO DE SOCOS:	КОМБО РУКАМИ:	COMBO DE POINGS :	COMBO DI PUGNI:
+Geri çek, ileri it + YUMRUK	Pull back, push forward + PUNCH	后拉再前推 + 拳	後ろ→前 + パンチ	Zurück, vor + SCHLAG	Atrás, adelante + PUÑO	Trás, frente + SOCO	Назад, вперёд + УДАР	Arrière, avant + POING	Indietro, avanti + PUGNO
+KOMBO TEKME:	KICK COMBO:	连环踢：	キックコンボ：	TRITT-KOMBO:	COMBO DE PATADAS:	COMBO DE CHUTES:	КОМБО НОГАМИ:	COMBO DE COUPS DE PIED :	COMBO DI CALCI:
+Geri çek, ileri it + TEKME	Pull back, push forward + KICK	后拉再前推 + 踢	後ろ→前 + キック	Zurück, vor + TRITT	Atrás, adelante + PATADA	Trás, frente + CHUTE	Назад, вперёд + НОГА	Arrière, avant + PIED	Indietro, avanti + CALCIO
+ATIŞ:	SHOT:	射击：	ショット：	SCHUSS:	DISPARO:	TIRO:	ВЫСТРЕЛ:	TIR :	TIRO:
+ATIŞ düğmesine bas	Press SHOT	按 射击	ショットを押す	Drück SCHUSS	Pulsa DISPARO	Aperte TIRO	Жми ВЫСТРЕЛ	Appuie sur TIR	Premi TIRO
+TUZAK:	TRAP:	陷阱：	トラップ：	FALLE:	TRAMPA:	ARMADILHA:	ЛОВУШКА:	PIÈGE :	TRAPPOLA:
+TUZAK düğmesine bas: ayağının dibine kurar	Press TRAP: sets it at your feet	按 陷阱：放在脚下	トラップを押す：足元に設置	Drück FALLE: stellt sie vor deine Füße	Pulsa TRAMPA: la pone a tus pies	Aperte ARMADILHA: arma aos seus pés	Жми ЛОВУШКА: ставит у ног	Appuie sur PIÈGE : le pose à tes pieds	Premi TRAPPOLA: la piazza ai tuoi piedi
+ÖZEL TUTUŞ:	SPECIAL GRAB:	特殊擒拿：	特殊つかみ：	SPEZIALGRIFF:	AGARRE ESPECIAL:	AGARRÃO ESPECIAL:	ОСОБЫЙ ЗАХВАТ:	PRISE SPÉCIALE :	PRESA SPECIALE:
+Geri çek, ileri it + ÇELME (yakınken)	Pull back, push forward + TRIP (when close)	后拉再前推 + 绊腿（靠近时）	後ろ→前 + 足払い（近くで）	Zurück, vor + BEINSTELLEN (nah dran)	Atrás, adelante + ZANCADILLA (de cerca)	Trás, frente + RASTEIRA (de perto)	Назад, вперёд + ПОДНОЖКА (вблизи)	Arrière, avant + CROCHE-PIED (de près)	Indietro, avanti + SGAMBETTO (da vicino)
+Geri, ileri + E (ya da X)	Back, forward + E (or X)	后、前 + E（或 X）	後ろ、前 + E（または X）	Zurück, vor + E (oder X)	Atrás, adelante + E (o X)	Trás, frente + E (ou X)	Назад, вперёд + E (или X)	Arrière, avant + E (ou X)	Indietro, avanti + E (o X)
+SÜPER:	SUPER:	大招：	スーパー：	SUPER:	SÚPER:	SUPER:	СУПЕР:	SUPER :	SUPER:
+Süper doldu: SÜPER düğmesine bas	Super is full: press SUPER	大招已满：按 大招	スーパー満タン：スーパーを押す	Super voll: drück SUPER	Súper lleno: pulsa SÚPER	Super cheio: aperte SUPER	Супер готов: жми СУПЕР	Super plein : appuie sur SUPER	Super pieno: premi SUPER
+TEPERİM!	I'LL STOMP YOU!	踩扁你！	踏みつけるぞ！	ICH ZERTRAMPEL DICH!	¡TE APLASTO!	VOU TE PISAR!	РАЗДАВЛЮ!	JE T'ÉCRASE !	TI SCHIACCIO!
+YANDIN!	YOU'RE TOAST!	你完了！	終わりだ！	DU BIST ERLEDIGT!	¡ESTÁS FRITO!	DANÇOU!	ТЕБЕ КРЫШКА!	T'ES CUIT !	SEI FRITTO!
+SAVRUL!	FLY AWAY!	飞走吧！	吹っ飛べ！	FLIEG WEG!	¡A VOLAR!	VOA!	ЛЕТИ!	ENVOLE-TOI !	VOLA VIA!
+TOST!	TOAST!	吐司！	トースト！	TOAST!	¡TOSTADA!	TORRADA!	ТОСТ!	TOAST !	TOAST!
+ÇEKİLDİN!	ABDUCTED!	被吸走了！	さらわれた！	ENTFÜHRT!	¡ABDUCIDO!	ABDUZIDO!	ПОХИЩЕН!	ENLEVÉ !	RAPITO!
+GEMİ GEÇİYOR!	SHIP COMING THROUGH!	战船驶过！	船が通るぞ！	SCHIFF IM ANMARSCH!	¡QUE PASA EL BARCO!	NAVIO PASSANDO!	КОРАБЛЬ ИДЁТ!	PLACE AU NAVIRE !	PASSA LA NAVE!
+ŞAK ŞAK!	CHOP CHOP!	咔咔！	ザクザク！	ZACK ZACK!	¡ZAS ZAS!	ZÁS ZÁS!	ВЖИК-ВЖИК!	TCHAC TCHAC !	ZAC ZAC!
+GÜLLE!	CANNONBALL!	炮弹！	砲弾！	KANONENKUGEL!	¡BALA DE CAÑÓN!	BALA DE CANHÃO!	ЯДРО!	BOULET !	PALLA DI CANNONE!
+DİSKO!	DISCO!	迪斯科！	ディスコ！	DISCO!	¡DISCO!	DISCOTECA!	ДИСКО!	DISCO !	DISCO!
+İĞNE!	SHOT TIME!	打针！	注射！	SPRITZE!	¡INYECCIÓN!	INJEÇÃO!	УКОЛ!	PIQÛRE !	INIEZIONE!
+ŞİŞE!	SKEWERED!	串起来！	串刺し！	AUFGESPIESST!	¡ENSARTADO!	ESPETADO!	НА ШАМПУР!	EMBROCHÉ !	INFILZATO!
+ÇAAAT!	CRAAACK!	咔嚓！	バキーン！	KRAAACH!	¡CRAAAC!	CRAAAC!	ТРЕЕСЬ!	CRAAAC !	CRAAAC!
+GÜÇLÜ	POWERFUL	强力	強力	STARK	PODEROSO	PODEROSO	МОЩНЫЙ	PUISSANT	POTENTE
+ALEVLİ	FLAMING	烈焰	炎の	FLAMMEN	LLAMEANTE	FLAMEJANTE	ОГНЕННЫЙ	ENFLAMMÉ	INFUOCATO
+ŞİMŞEKLİ	LIGHTNING	闪电	雷の	BLITZ	RELAMPAGUEANTE	RELAMPEJANTE	МОЛНИЕНОСНЫЙ	FOUDROYANT	FULMINANTE
+DEV	GIANT	巨型	巨大	RIESEN	GIGANTE	GIGANTE	ГИГАНТСКИЙ	GÉANT	GIGANTE
+EFSANE	LEGENDARY	传奇	伝説の	LEGENDÄR	LEGENDARIO	LENDÁRIO	ЛЕГЕНДАРНЫЙ	LÉGENDAIRE	LEGGENDARIO
+Altın yetmiyor	Not enough gold	金币不足	ゴールド不足	Nicht genug Gold	No tienes suficiente oro	Ouro insuficiente	Не хватает золота	Pas assez d'or	Oro insufficiente
+Dönerek Tekme	Spinning Kick	旋风腿	回し蹴り	Drehkick	Patada Giratoria	Chute Giratório	Удар с разворота	Coup de Pied Tournant	Calcio Rotante
+Ağır Yumruk	Heavy Punch	重拳	強パンチ	Schwerer Schlag	Puñetazo Fuerte	Soco Forte	Тяжёлый удар	Coup Lourd	Pugno Pesante
+Gard	Guard	防御	ガード	Deckung	Guardia	Guarda	Защита	Garde	Guardia
+Kaçış	Dodge	闪避	回避	Ausweichen	Esquiva	Esquiva	Уклон	Esquive	Schivata
+Can	HP	生命	体力	LP	Vida	Vida	Здоровье	PV	Vita
+BUZLU	ICY	冰霜	氷の	EIS	HELADO	GELADO	ЛЕДЯНОЙ	GLACIAL	GHIACCIATO
+KASIRGA	HURRICANE	飓风	竜巻の	WIRBELSTURM	HURACÁN	FURACÃO	УРАГАННЫЙ	OURAGAN	URAGANO
+ZEHİRLİ	TOXIC	剧毒	毒の	GIFT	TÓXICO	TÓXICO	ЯДОВИТЫЙ	TOXIQUE	TOSSICO
+YAPIŞKAN	STICKY	粘性	ネバネバ	KLEBRIG	PEGAJOSO	GRUDENTO	ЛИПКИЙ	COLLANT	APPICCICOSO
+FIRLATAN	LAUNCHING	击飞	打ち上げ	SCHLEUDER	LANZADOR	LANÇADOR	ПОДБРАСЫВАЮЩИЙ	PROPULSEUR	CATAPULTA
+VAMPİR	VAMPIRE	吸血	吸血の	VAMPIR	VAMPIRO	VAMPIRO	ВАМПИРСКИЙ	VAMPIRE	VAMPIRO
+SERSEMLETEN	STUNNING	眩晕	スタンの	BETÄUBUNGS	ATURDIDOR	ATORDOANTE	ОГЛУШАЮЩИЙ	ÉTOURDISSANT	STORDENTE
+PATLAYICI	EXPLOSIVE	爆裂	爆裂の	EXPLOSIV	EXPLOSIVO	EXPLOSIVO	ВЗРЫВНОЙ	EXPLOSIF	ESPLOSIVO
+KESKİN	SHARP	锋利	鋭い	SCHARF	AFILADO	AFIADO	ОСТРЫЙ	TRANCHANT	AFFILATO
+ateş topu	fireball	火球	火の玉	Feuerball	bola de fuego	bola de fogo	огненный шар	boule de feu	palla di fuoco
+buz topu	ice ball	冰球	氷の玉	Eisball	bola de hielo	bola de gelo	ледяной шар	boule de glace	palla di ghiaccio
+şimşek	lightning	闪电	雷	Blitz	relámpago	raio	молния	éclair	fulmine
+kasırga	hurricane	飓风	竜巻	Wirbelsturm	huracán	furacão	ураган	ouragan	uragano
+zehir bulutu	poison cloud	毒云	毒雲	Giftwolke	nube tóxica	nuvem tóxica	ядовитое облако	nuage toxique	nuvola tossica
+yapışkan top	sticky ball	粘球	ネバ玉	Klebeball	bola pegajosa	bola grudenta	липкий шар	boule collante	palla appiccicosa
+fırlatan dalga	launch wave	击飞波	打ち上げ波	Schleuderwelle	onda lanzadora	onda lançadora	волна подброса	vague propulsive	onda catapulta
+can emen küre	life-draining orb	吸血球	吸命の球	Lebensraub-Kugel	orbe robavidas	orbe que drena vida	сфера-вампир	orbe vampirique	sfera succhiavita
+sersemleten dalga	stun wave	眩晕波	スタン波	Betäubungswelle	onda aturdidora	onda atordoante	оглушающая волна	vague étourdissante	onda stordente
+keskin darbe	sharp strike	锋利一击	鋭い一撃	scharfer Hieb	golpe afilado	golpe afiado	острый удар	coup tranchant	colpo affilato
+yer sarsıntısı	ground quake	地震	地震	Erdbeben	temblor	tremor	землетрясение	séisme	scossa
+altın patlama	gold blast	黄金爆炸	金の爆発	Goldexplosion	explosión dorada	explosão dourada	золотой взрыв	explosion dorée	esplosione d'oro
+# vuruş + bitiriş	# hits + finisher	# 连击 + 终结技	# 連撃 + フィニッシュ	# Treffer + Finisher	# golpes + remate	# golpes + finalização	# удара + добивание	# coups + final	# colpi + finale
+# vuruş	# hits	# 连击	# 連撃	# Treffer	# golpes	# golpes	# ударов	# coups	# colpi
+%# sert	#% harder	强 #%	#% 強い	#% härter	#% más fuerte	#% mais forte	на #% сильнее	#% plus fort	#% più forte
+dönen tekme bitirişi	spinning kick finisher	旋风腿终结	回し蹴りフィニッシュ	Drehkick-Finisher	remate de patada giratoria	finalização de chute giratório	добивание с разворота	final en coup de pied tournant	finale con calcio rotante
+röveşata bitirişi	bicycle kick finisher	倒挂金钩终结	オーバーヘッドフィニッシュ	Fallrückzieher-Finisher	remate de chilena	finalização de bicicleta	добивание переворотом	final en retourné	finale in rovesciata
+dev yumruklar	giant fists	巨型拳头	巨大な拳	Riesenfäuste	puños gigantes	punhos gigantes	гигантские кулаки	poings géants	pugni giganti
+çift bitiriş	double finisher	双重终结	ダブルフィニッシュ	Doppel-Finisher	doble remate	finalização dupla	двойное добивание	double final	doppio finale
+# atış	# shot	# 发	# 発	# Schuss	# disparo	# tiro	# выстрел	# tir	# tiro
+# atış birden	# shots at once	一次 # 发	# 発同時	# Schüsse auf einmal	# disparos a la vez	# tiros de uma vez	# выстрела сразу	# tirs à la fois	# tiri insieme
+Dev atış	Giant shot	巨型投射	巨大ショット	Riesenschuss	Disparo gigante	Tiro gigante	Гигантский выстрел	Tir géant	Tiro gigante
+Raunt başına # tuzak	# traps per round	每回合 # 个陷阱	ラウンドごとに # トラップ	# Fallen pro Runde	# trampas por ronda	# armadilhas por round	# ловушки за раунд	# pièges par round	# trappole per round
+Daha geniş tuzak	Wider trap	更大的陷阱	より広いトラップ	Breitere Falle	Trampa más grande	Armadilha maior	Ловушка шире	Piège plus large	Trappola più ampia
+Altın tuzak # kez çalışır	Golden trap triggers # times	黄金陷阱触发 # 次	金のトラップが #回 発動	Goldene Falle löst # Mal aus	La trampa dorada se activa # veces	Armadilha dourada ativa # vezes	Золотая ловушка срабатывает # раза	Le piège doré se déclenche # fois	La trappola d'oro scatta # volte
+# kat sert	#x harder	强 # 倍	# 倍強い	#x härter	#x más fuerte	#x mais forte	в # раза сильнее	#x plus fort	#x più forte
+Tek rakibe	One rival	单个对手	相手1人	Ein Gegner	Un rival	Um rival	Один соперник	Un adversaire	Un rivale
+# kişiye zincir	Chains to # rivals	连锁 # 人	# 人に連鎖	Kette auf # Gegner	Cadena a # rivales	Corrente em # rivais	Цепь на # соперников	Chaîne sur # adversaires	Catena su # rivali
+Çok uzağa atar	Throws very far	扔得非常远	とても遠くへ投げる	Wirft sehr weit	Lanza muy lejos	Arremessa muito longe	Бросает очень далеко	Lance très loin	Lancia lontanissimo
+Dar alan	Small area	小范围	狭い範囲	Kleiner Bereich	Área pequeña	Área pequena	Малая зона	Petite zone	Area piccola
+Alan # m	Area # m	范围 # 米	範囲 # m	Bereich # m	Área # m	Área # m	Зона # м	Zone # m	Area # m
+Gardda %# az hasar	#% less damage while guarding	防御时伤害减少 #%	ガード中ダメージ #% 減	#% weniger Schaden in Deckung	#% menos daño en guardia	#% menos dano na guarda	На #% меньше урона в защите	#% de dégâts en moins en garde	#% di danni in meno in guardia
+Kaçış %# çabuk dolar	Dodge recharges #% faster	闪避恢复快 #%	回避が #% 早く回復	Ausweichen lädt #% schneller	La esquiva recarga #% más rápido	Esquiva recarrega #% mais rápido	Уклон восстанавливается на #% быстрее	L'esquive se recharge #% plus vite	La schivata si ricarica il #% più veloce
+Hasar +%#	Damage +#%	伤害 +#%	ダメージ +#%	Schaden +#%	Daño +#%	Dano +#%	Урон +#%	Dégâts +#%	Danno +#%
+# kişiye zincir	Chains to # rivals	连锁 # 人	# 人に連鎖	Kette auf # Gegner	Cadena a # rivales	Corrente em # rivais	Цепь на # соперников	Chaîne sur # adversaires	Catena su # rivali
+tek rakip	one rival	单个对手	相手1人	ein Gegner	un rival	um rival	один соперник	un adversaire	un rivale
+tek hamle	one move	一招	一撃	ein Move	un movimiento	um golpe	один приём	un coup	una mossa
+# tuzak hakkı	# trap charges	# 次陷阱	トラップ #回	# Fallen	# trampas	# armadilhas	# ловушки	# pièges	# trappole
+ateş topu + yıldırım + sarsıntı + altın patlama	fireball + lightning + quake + gold blast	火球 + 闪电 + 地震 + 黄金爆炸	火の玉 + 雷 + 地震 + 金の爆発	Feuerball + Blitz + Beben + Goldexplosion	bola de fuego + rayo + temblor + explosión dorada	bola de fogo + raio + tremor + explosão dourada	огненный шар + молния + толчок + золотой взрыв	boule de feu + éclair + séisme + explosion dorée	palla di fuoco + fulmine + scossa + esplosione d'oro
+ateş topu + yıldırım + sarsıntı	fireball + lightning + quake	火球 + 闪电 + 地震	火の玉 + 雷 + 地震	Feuerball + Blitz + Beben	bola de fuego + rayo + temblor	bola de fogo + raio + tremor	огненный шар + молния + толчок	boule de feu + éclair + séisme	palla di fuoco + fulmine + scossa
+ateş topu + yıldırım	fireball + lightning	火球 + 闪电	火の玉 + 雷	Feuerball + Blitz	bola de fuego + rayo	bola de fogo + raio	огненный шар + молния	boule de feu + éclair	palla di fuoco + fulmine
+kaçtı	left	离开了	が抜けた	ist weg	se fue	saiu	ушёл	est parti	è uscito
+Önce vur, sonra özür dile	Hit first, apologize later	先打再道歉	まず殴って、あとで謝れ	Erst zuschlagen, dann entschuldigen	Golpea primero, discúlpate después	Bata primeiro, peça desculpas depois	Сначала бей, потом извиняйся	Frappe d'abord, excuse-toi après	Prima colpisci, poi chiedi scusa
+# vuruş	# hits	# 连击	# 連撃	# Treffer	# golpes	# golpes	# ударов	# coups	# colpi
+#s #dk sonra yenilenir	Refreshes in #h #m	#小时#分后刷新	#時間#分後に更新	Neu in #h #m	Se renueva en #h #m	Renova em #h #m	Обновится через #ч #м	Renouvelé dans #h #m	Si rinnova tra #h #m
+YILDIZ ÖDÜLÜ	STAR REWARD	星星奖励	スター報酬	STERNE-BELOHNUNG	PREMIO DE ESTRELLAS	PRÊMIO DE ESTRELAS	НАГРАДА ЗА ЗВЁЗДЫ	RÉCOMPENSE D'ÉTOILES	PREMIO STELLE
+Önce V# al	Get V# first	先获取 V#	先に V# を入手	Erst V# holen	Consigue V# primero	Pegue V# primeiro	Сначала возьми V#	D'abord V#	Prima prendi V#
+#s #dk	#h #m	#小时#分	#時間#分	#h #m	#h #m	#h #m	#ч #м	#h #m	#h #m
+Sıralama için Game Center'a giriş yap	Sign in to Game Center to see rankings	登录 Game Center 查看排行榜	ランキングを見るには Game Center にサインイン	Melde dich bei Game Center an, um die Rangliste zu sehen	Inicia sesión en Game Center para ver la clasificación	Entre no Game Center para ver o ranking	Войди в Game Center, чтобы увидеть рейтинг	Connecte-toi à Game Center pour voir le classement	Accedi a Game Center per vedere la classifica
+Önce:	First:	需先：	先に：	Zuerst:	Primero:	Primeiro:	Сначала:	D'abord :	Prima:
+Süper zor dolar: dolmadan basınca ÖZEL hareket	Super charges slowly: press it before it's full for a SPECIAL move	大招充能很慢：未充满时按下使用特殊招式	スーパーはたまりにくい：たまる前に押すと特殊技	Super lädt langsam: vorher drücken für einen SPEZIAL-Move	El súper carga lento: púlsalo antes para un movimiento ESPECIAL	O super enche devagar: aperte antes para um golpe ESPECIAL	Супер копится медленно: нажми раньше для ОСОБОГО приёма	Le super se charge lentement : appuie avant pour un coup SPÉCIAL	Il super si carica lentamente: premilo prima per una mossa SPECIALE
+VUR	HIT	出拳	パンチ	SCHLAG	GOLPE	GOLPE	УДАР	FRAPPE	COLPO
+VUR düğmesine dokun	Tap the HIT button	点击 出拳 按钮	パンチボタンをタップ	Tippe auf SCHLAG	Toca el botón GOLPE	Toque no botão GOLPE	Нажми кнопку УДАР	Touche le bouton FRAPPE	Tocca il pulsante COLPO
+VUR'u basılı tut, sonra bırak	Hold HIT, then release	按住 出拳 再松开	パンチを長押しして離す	Halte SCHLAG, dann loslassen	Mantén GOLPE y suelta	Segure GOLPE e solte	Удерживай УДАР и отпусти	Maintiens FRAPPE puis relâche	Tieni premuto COLPO e rilascia
+TEKME'ye iki kez hızlı dokun: rakibi yere serer	Double-tap KICK: knocks the rival down	快速点两下 踢：把对手撂倒	キックを素早く2回タップ：相手を倒す	Tippe zweimal schnell auf TRITT: wirft den Gegner um	Toca dos veces PATADA: derriba al rival	Toque duas vezes em CHUTE: derruba o rival	Дважды быстро нажми НОГА: сбивает соперника	Touche deux fois PIED : met l'adversaire au sol	Tocca due volte CALCIO: atterra il rivale
+Çubuğu rakipten geri çek	Pull the stick away from the rival	把摇杆向远离对手方向拉	スティックを相手と逆に引く	Ziehe den Stick vom Gegner weg	Tira del stick lejos del rival	Puxe o direcional para longe do rival	Отведи стик от соперника	Tire le stick à l'opposé de l'adversaire	Tira lo stick lontano dal rivale
+Alttan çelme gelirken geri çek: kendiliğinden eğilir	Pull back when a low trip comes: you duck automatically	下方绊腿来时后拉：自动下蹲	足払いが来たら後ろに引く：自動でしゃがむ	Zieh zurück, wenn ein tiefer Angriff kommt: du duckst dich automatisch	Tira atrás cuando venga una zancadilla: te agachas solo	Puxe para trás quando vier uma rasteira: abaixa sozinho	Отведи назад при подножке: пригнёшься сам	Recule quand un croche-pied arrive : tu t'accroupis tout seul	Tira indietro quando arriva uno sgambetto: ti abbassi da solo
+Geri çek, ileri it + VUR	Pull back, push forward + HIT	后拉再前推 + 出拳	後ろ→前 + パンチ	Zurück, vor + SCHLAG	Atrás, adelante + GOLPE	Trás, frente + GOLPE	Назад, вперёд + УДАР	Arrière, avant + FRAPPE	Indietro, avanti + COLPO
+Rakipten uzaktayken ÖZEL'e dokun	Tap SPECIAL when far from the rival	远离对手时点击 特殊	相手から離れて特殊をタップ	Tippe auf SPEZIAL, wenn du weit weg bist	Toca ESPECIAL cuando estés lejos del rival	Toque ESPECIAL quando estiver longe do rival	Нажми ОСОБОЕ, когда далеко от соперника	Touche SPÉCIAL quand tu es loin de l'adversaire	Tocca SPECIALE quando sei lontano dal rivale
+ÖZEL'i basılı tut: ayağının dibine kurar	Hold SPECIAL: sets it at your feet	按住 特殊：放在脚下	特殊を長押し：足元に設置	Halte SPEZIAL: stellt sie vor deine Füße	Mantén ESPECIAL: la pone a tus pies	Segure ESPECIAL: arma aos seus pés	Удерживай ОСОБОЕ: ставит у ног	Maintiens SPÉCIAL : le pose à tes pieds	Tieni premuto SPECIALE: la piazza ai tuoi piedi
+Rakibe yakınken ÖZEL'e dokun	Tap SPECIAL when close to the rival	靠近对手时点击 特殊	相手の近くで特殊をタップ	Tippe auf SPEZIAL, wenn du nah dran bist	Toca ESPECIAL cuando estés cerca del rival	Toque ESPECIAL quando estiver perto do rival	Нажми ОСОБОЕ рядом с соперником	Touche SPÉCIAL près de l'adversaire	Tocca SPECIALE quando sei vicino al rivale
+Halka dolunca SÜPER'e bas	Press SUPER when the ring is full	光环充满后按 大招	リングが満タンでスーパーを押す	Drück SUPER, wenn der Ring voll ist	Pulsa SÚPER cuando el anillo esté lleno	Aperte SUPER quando o anel encher	Жми СУПЕР, когда кольцо заполнится	Appuie sur SUPER quand l'anneau est plein	Premi SUPER quando l'anello è pieno
+GERİ ÇEK!	PULL BACK!	后拉！	引け！	ZURÜCK!	¡ATRÁS!	PRA TRÁS!	НАЗАД!	RECULE !	INDIETRO!
+MÜZİK AÇIK	MUSIC ON	音乐 开	音楽 オン	MUSIK AN	MÚSICA SÍ	MÚSICA LIGADA	МУЗЫКА ВКЛ	MUSIQUE OUI	MUSICA SÌ
+MÜZİK KAPALI	MUSIC OFF	音乐 关	音楽 オフ	MUSIK AUS	MÚSICA NO	MÚSICA DESLIGADA	МУЗЫКА ВЫКЛ	MUSIQUE NON	MUSICA NO
+ZIPLA	JUMP	跳	ジャンプ	SPRING	SALTAR	PULAR	ПРЫЖОК	SAUTER	SALTA
+EĞİL	DUCK	蹲	しゃがむ	DUCKEN	AGACHAR	ABAIXAR	ПРИСЕСТЬ	SE BAISSER	ABBASSATI
+TUT	GRAB	抓	つかむ	GREIFEN	AGARRAR	AGARRAR	ЗАХВАТ	SAISIR	PRESA
+DAL	DIVE	扑	ダイブ	HECHT	LANCE	MERGULHO	НЫРОК	PLONGEON	TUFFO
+TUTMA	GRAB	抓取	つかみ	GRIFF	AGARRE	AGARRÃO	ЗАХВАТ	PRISE	PRESA
+SÜPER DOLMADI	SUPER NOT READY	超级未满	スーパー未完了	SUPER NICHT BEREIT	SÚPER NO LISTO	SUPER NÃO PRONTO	СУПЕР НЕ ГОТОВ	SUPER PAS PRÊT	SUPER NON PRONTA
+TEKME + EĞİL'e birlikte bas (ya da aradaki ÇELME köprüsü)	Press KICK + DUCK together (or the TRIP bridge between them)	同时按踢腿+蹲下（或中间的绊腿桥）	キック+しゃがむを同時押し（間の足払いブリッジでも）	TRITT + DUCKEN zusammen drücken (oder die FEGER-Brücke dazwischen)	Pulsa PATADA + AGACHAR a la vez (o el puente ZANCADILLA)	Aperte CHUTE + ABAIXAR juntos (ou a ponte RASTEIRA)	Нажми УДАР НОГОЙ + ПРИСЕСТЬ вместе (или мостик ПОДСЕЧКА)	Appuie COUP DE PIED + SE BAISSER ensemble (ou le pont BALAYAGE)	Premi CALCIO + ABBASSATI insieme (o il ponte SGAMBETTO)
+EĞİL'i basılı tut: yumruk üstünden geçer	Hold DUCK: punches fly over you	按住蹲下：拳头从头上飞过	しゃがむを長押し：パンチが頭上を通る	DUCKEN halten: Schläge fliegen drüber	Mantén AGACHAR: los puñetazos pasan por encima	Segure ABAIXAR: os socos passam por cima	Держи ПРИСЕСТЬ: удары пролетают над тобой	Maintiens SE BAISSER : les coups passent au-dessus	Tieni ABBASSATI: i pugni ti passano sopra
+ZIPLA'ya dokun · havadayken TEKME = uçan tekme	Tap JUMP · KICK in the air = flying kick	点跳 · 空中踢腿 = 飞踢	ジャンプをタップ · 空中でキック = 飛び蹴り	SPRING tippen · TRITT in der Luft = Flugtritt	Toca SALTAR · PATADA en el aire = patada voladora	Toque PULAR · CHUTE no ar = voadora	Нажми ПРЫЖОК · УДАР НОГОЙ в воздухе = удар в прыжке	Touche SAUTER · COUP DE PIED en l'air = coup de pied sauté	Tocca SALTA · CALCIO in aria = calcio volante
+Telefonda	On phone	手机上	スマホで	Am Handy	En el móvil	No celular	На телефоне	Sur téléphone	Sul telefono
+Bir yöne kaydırırken EĞİL'e bas: yuvarlanırsın	Press DUCK while moving: you roll away	移动时按蹲下：翻滚闪避	移動中にしゃがむ：転がって回避	Beim Laufen DUCKEN drücken: du rollst weg	Pulsa AGACHAR al moverte: ruedas	Aperte ABAIXAR andando: você rola	Нажми ПРИСЕСТЬ на ходу: перекат	Appuie SE BAISSER en bougeant : tu roules	Premi ABBASSATI mentre ti muovi: rotoli via
+Uzaktayken VUR + TEKME'ye birlikte bas	Far away, press HIT + KICK together	远处时同时按打+踢腿	離れている時にパンチ+キックを同時押し	Aus der Ferne SCHLAG + TRITT zusammen	De lejos, pulsa GOLPE + PATADA a la vez	De longe, aperte BATER + CHUTE juntos	Издалека нажми УДАР + УДАР НОГОЙ вместе	De loin, appuie FRAPPE + COUP DE PIED ensemble	Da lontano, premi COLPO + CALCIO insieme
+SÜPER dolmadan SÜPER'i basılı tut: ayağının dibine kurar	Hold SUPER before it fills: sets a trap at your feet	超级未满时按住超级：在脚下设陷阱	スーパーが溜まる前に長押し：足元に罠	SUPER halten bevor er voll ist: Falle vor deinen Füßen	Mantén SÚPER antes de llenarse: trampa a tus pies	Segure SUPER antes de encher: armadilha aos pés	Держи СУПЕР до заполнения: ловушка у ног	Maintiens SUPER avant qu'il soit plein : piège à tes pieds	Tieni SUPER prima che sia pieno: trappola ai piedi
+Yakındayken VUR + TEKME'ye birlikte bas (ya da aradaki TUT köprüsü)	Up close, press HIT + KICK together (or the GRAB bridge between them)	近身时同时按打+踢腿（或中间的抓取桥）	近くでパンチ+キックを同時押し（間のつかむブリッジでも）	Nah dran SCHLAG + TRITT zusammen (oder die GREIFEN-Brücke)	De cerca, pulsa GOLPE + PATADA a la vez (o el puente AGARRAR)	De perto, aperte BATER + CHUTE juntos (ou a ponte AGARRAR)	Вплотную нажми УДАР + УДАР НОГОЙ вместе (или мостик ЗАХВАТ)	De près, appuie FRAPPE + COUP DE PIED ensemble (ou le pont SAISIR)	Da vicino, premi COLPO + CALCIO insieme (o il ponte PRESA)
+VUR + TEKME birlikte: TUT (uzakta ATIŞ)	HIT + KICK together: GRAB (THROW when far)	打+踢腿同时：抓取（远处投掷）	パンチ+キック同時：つかむ（遠くなら投げ）	SCHLAG + TRITT zusammen: GREIFEN (WURF aus der Ferne)	GOLPE + PATADA a la vez: AGARRAR (LANZAR de lejos)	BATER + CHUTE juntos: AGARRAR (ARREMESSO de longe)	УДАР + УДАР НОГОЙ вместе: ЗАХВАТ (БРОСОК издалека)	FRAPPE + COUP DE PIED ensemble : SAISIR (LANCER de loin)	COLPO + CALCIO insieme: PRESA (LANCIO da lontano)
+TEKME + EĞİL	KICK + DUCK	踢腿+蹲下	キック+しゃがむ	TRITT + DUCKEN	PATADA + AGACHAR	CHUTE + ABAIXAR	УДАР НОГОЙ + ПРИСЕСТЬ	COUP DE PIED + SE BAISSER	CALCIO + ABBASSATI
+EĞİL + yön: yuvarlan	DUCK + direction: roll	蹲下+方向：翻滚	しゃがむ+方向：転がる	DUCKEN + Richtung: rollen	AGACHAR + dirección: rodar	ABAIXAR + direção: rolar	ПРИСЕСТЬ + направление: перекат	SE BAISSER + direction : roulade	ABBASSATI + direzione: rotola
+ZIPLA + TEKME: uçan tekme	JUMP + KICK: flying kick	跳+踢腿：飞踢	ジャンプ+キック：飛び蹴り	SPRING + TRITT: Flugtritt	SALTAR + PATADA: patada voladora	PULAR + CHUTE: voadora	ПРЫЖОК + УДАР НОГОЙ: удар в прыжке	SAUTER + COUP DE PIED : coup de pied sauté	SALTA + CALCIO: calcio volante
+Süper zor dolar: halka dolunca SÜPER	Super fills slowly: press SUPER when the ring is full	超级充得慢：光环满了按超级	スーパーは溜まりにくい：リングが満ちたらスーパー	Super lädt langsam: SUPER drücken, wenn der Ring voll ist	El súper carga lento: pulsa SÚPER con el anillo lleno	O super enche devagar: aperte SUPER com o anel cheio	Супер копится медленно: жми СУПЕР, когда кольцо заполнено	Le super se charge lentement : SUPER quand l'anneau est plein	Il super si carica piano: premi SUPER ad anello pieno
+Süper gelirken geri çek: %# az	Pull back as a super comes: #% less	超级来时后拉：少#%	スーパーが来たら引く：#%軽減	Bei Super zurückziehen: #% weniger	Tira atrás ante un súper: #% menos	Puxe para trás no super: #% a menos	Отступи при супере: на #% меньше	Recule face au super : #% de moins	Tira indietro al super: #% in meno
+VUR + TEKME birlikte: TUT	HIT + KICK together: GRAB	打+踢腿同时：抓取	パンチ+キック同時：つかむ	SCHLAG + TRITT zusammen: GREIFEN	GOLPE + PATADA a la vez: AGARRAR	BATER + CHUTE juntos: AGARRAR	УДАР + УДАР НОГОЙ вместе: ЗАХВАТ	FRAPPE + COUP DE PIED ensemble : SAISIR	COLPO + CALCIO insieme: PRESA
+Geri çek: korun	Pull back: guard	后拉：防御	引く：ガード	Zurückziehen: blocken	Tira atrás: cubrirte	Puxe para trás: defender	Отступи: блок	Recule : garde	Tira indietro: parata
+Rakip yumruk sallarken çubuğu geri çek	Pull the stick back while the opponent swings	对手挥拳时向后拉摇杆	相手がパンチを振る時にスティックを引く	Ziehe den Stick zurück, während der Gegner ausholt	Tira del stick hacia atrás mientras el rival golpea	Puxe o direcional para trás enquanto o rival ataca	Отведи стик назад, когда соперник замахивается	Tire le stick en arrière pendant que l'adversaire frappe	Tira indietro lo stick mentre l'avversario colpisce
+VERİ AÇIK	DATA ON	数据 开	データ オン	DATEN AN	DATOS SÍ	DADOS LIGADOS	ДАННЫЕ ВКЛ	DONNÉES OUI	DATI SÌ
+VERİ KAPALI	DATA OFF	数据 关	データ オフ	DATEN AUS	DATOS NO	DADOS DESLIGADOS	ДАННЫЕ ВЫКЛ	DONNÉES NON	DATI NO
+Anonim kullanım verisi açıldı	Anonymous usage data on	匿名使用数据已开启	匿名の利用データをオンにしました	Anonyme Nutzungsdaten an	Datos de uso anónimos activados	Dados de uso anônimos ligados	Анонимные данные включены	Données d’usage anonymes activées	Dati d’uso anonimi attivati
+Anonim kullanım verisi kapatıldı	Anonymous usage data off	匿名使用数据已关闭	匿名の利用データをオフにしました	Anonyme Nutzungsdaten aus	Datos de uso anónimos desactivados	Dados de uso anônimos desligados	Анонимные данные выключены	Données d’usage anonymes désactivées	Dati d’uso anonimi disattivati
+EĞİL'e dokun, hemen ardından TEKME	Tap DUCK, then KICK right away	点蹲下，紧接着踢腿	しゃがむをタップ、すぐにキック	Tippe DUCKEN, dann sofort TRITT	Toca AGACHAR y enseguida PATADA	Toque ABAIXAR e logo em seguida CHUTE	Нажми ПРИСЕСТЬ, сразу затем УДАР НОГОЙ	Touche SE BAISSER, puis tout de suite COUP DE PIED	Tocca ABBASSATI, subito dopo CALCIO
+Parmağını VUR'dan KAÇ'a kaydır	Slide your finger from HIT to DODGE	手指从打滑到闪避	パンチから回避へ指をスライド	Wische vom SCHLAG zum AUSWEICHEN	Desliza el dedo de GOLPE a ESQUIVAR	Deslize o dedo de BATER para ESQUIVAR	Проведи пальцем от УДАРА к УКЛОНУ	Glisse le doigt de FRAPPE à ESQUIVE	Scorri il dito da COLPO a SCHIVA
+Parmağını TEKME'den ZIPLA'ya kaydır	Slide your finger from KICK to JUMP	手指从踢腿滑到跳	キックからジャンプへ指をスライド	Wische vom TRITT zum SPRING	Desliza el dedo de PATADA a SALTAR	Deslize o dedo de CHUTE para PULAR	Проведи пальцем от УДАРА НОГОЙ к ПРЫЖКУ	Glisse le doigt de COUP DE PIED à SAUTER	Scorri il dito da CALCIO a SALTA
+Parmağını EĞİL'den VUR'a kaydır: ayağının dibine kurar	Slide your finger from DUCK to HIT: sets it at your feet	手指从蹲下滑到打：在脚下布置	しゃがむからパンチへ指をスライド：足元に設置	Wische von DUCKEN zu SCHLAG: landet vor deinen Füßen	Desliza de AGACHAR a GOLPE: se coloca a tus pies	Deslize de ABAIXAR para BATER: fica aos seus pés	Проведи от ПРИСЕСТЬ к УДАРУ: ставится у ног	Glisse de SE BAISSER à FRAPPE : posé à tes pieds	Scorri da ABBASSATI a COLPO: si piazza ai tuoi piedi
+HAVADA DÖNEN TEKME	AIR SPIN KICK	空中旋踢	空中回し蹴り	LUFT-DREHTRITT	PATADA GIRATORIA AÉREA	CHUTE GIRATÓRIO AÉREO	ВЕРТУШКА В ВОЗДУХЕ	COUP DE PIED TOURNANT AÉRIEN	CALCIO ROTANTE IN ARIA
+Dönen yumruk	Spinning punch	旋转拳	回転パンチ	Drehschlag	Puñetazo giratorio	Soco giratório	Удар с разворота	Coup de poing tournant	Pugno rotante
+Havada dönen tekme	Air spin kick	空中旋踢	空中回し蹴り	Luft-Drehtritt	Patada giratoria aérea	Chute giratório aéreo	Вертушка в воздухе	Coup de pied tournant aérien	Calcio rotante in aria
+VUR'dan KAÇ'a kaydır	Slide HIT → DODGE	从打滑到闪避	パンチ→回避へスライド	SCHLAG → AUSWEICHEN wischen	Desliza GOLPE → ESQUIVAR	Deslize BATER → ESQUIVAR	Проведи УДАР → УКЛОН	Glisse FRAPPE → ESQUIVE	Scorri COLPO → SCHIVA
+TEKME'den ZIPLA'ya kaydır	Slide KICK → JUMP	从踢腿滑到跳	キック→ジャンプへスライド	TRITT → SPRING wischen	Desliza PATADA → SALTAR	Deslize CHUTE → PULAR	Проведи УДАР НОГОЙ → ПРЫЖОК	Glisse COUP DE PIED → SAUTER	Scorri CALCIO → SALTA
+EĞİL'den VUR'a kaydır	Slide DUCK → HIT	从蹲下滑到打	しゃがむ→パンチへスライド	DUCKEN → SCHLAG wischen	Desliza AGACHAR → GOLPE	Deslize ABAIXAR → BATER	Проведи ПРИСЕСТЬ → УДАР	Glisse SE BAISSER → FRAPPE	Scorri ABBASSATI → COLPO
+EĞİL, hemen ardından TEKME	DUCK, then KICK right away	蹲下，紧接着踢腿	しゃがむ、すぐにキック	DUCKEN, dann sofort TRITT	AGACHAR y enseguida PATADA	ABAIXAR e logo CHUTE	ПРИСЕСТЬ, сразу УДАР НОГОЙ	SE BAISSER, puis COUP DE PIED	ABBASSATI, subito CALCIO
+Korun · Eğil · Kaç · Zıpla	Guard · Duck · Dodge · Jump	防御 · 蹲下 · 闪避 · 跳	ガード · しゃがむ · 回避 · ジャンプ	Blocken · Ducken · Ausweichen · Springen	Cubrirse · Agacharse · Esquivar · Saltar	Defender · Abaixar · Esquivar · Pular	Блок · Присесть · Уклон · Прыжок	Garde · Se baisser · Esquiver · Sauter	Parata · Abbassati · Schiva · Salta
+Geri çek · EĞİL · KAÇ · ZIPLA	Pull back · DUCK · DODGE · JUMP	后拉 · 蹲下 · 闪避 · 跳	引く · しゃがむ · 回避 · ジャンプ	Zurückziehen · DUCKEN · AUSWEICHEN · SPRING	Atrás · AGACHAR · ESQUIVAR · SALTAR	Puxar · ABAIXAR · ESQUIVAR · PULAR	Назад · ПРИСЕСТЬ · УКЛОН · ПРЫЖОК	Reculer · SE BAISSER · ESQUIVE · SAUTER	Indietro · ABBASSATI · SCHIVA · SALTA
+Shift · Z · Boşluk · —	Shift · Z · Space · —	Shift · Z · 空格 · —	Shift · Z · スペース · —	Shift · Z · Leertaste · —	Shift · Z · Espacio · —	Shift · Z · Espaço · —	Shift · Z · Пробел · —	Shift · Z · Espace · —	Shift · Z · Spazio · —
+Geri, ileri + VUR	Back, forward + HIT	后、前 + 打	後ろ、前 + パンチ	Zurück, vor + SCHLAG	Atrás, adelante + GOLPE	Trás, frente + BATER	Назад, вперёд + УДАР	Arrière, avant + FRAPPE	Indietro, avanti + COLPO
+Uzaktayken ÖZEL	SPECIAL when far	远处时按特殊	離れている時に特殊	SPEZIAL aus der Ferne	ESPECIAL de lejos	ESPECIAL de longe	ОСОБЫЙ издалека	SPÉCIAL de loin	SPECIALE da lontano
+Yakındayken ÖZEL	SPECIAL up close	近身时按特殊	近くで特殊	SPEZIAL aus der Nähe	ESPECIAL de cerca	ESPECIAL de perto	ОСОБЫЙ вплотную	SPÉCIAL de près	SPECIALE da vicino
+Halka dolunca SÜPER	SUPER when the ring is full	光环满了按超级	リングが満ちたらスーパー	SUPER, wenn der Ring voll ist	SÚPER con el anillo lleno	SUPER com o anel cheio	СУПЕР, когда кольцо полное	SUPER quand l'anneau est plein	SUPER ad anello pieno
+EĞİL → VUR kaydır: TUZAK	Slide DUCK → HIT: TRAP	蹲下 → 打 滑动：陷阱	しゃがむ → パンチ スライド：罠	DUCKEN → SCHLAG wischen: FALLE	Desliza AGACHAR → GOLPE: TRAMPA	Deslize ABAIXAR → BATER: ARMADILHA	ПРИСЕСТЬ → УДАР: ЛОВУШКА	SE BAISSER → FRAPPE : PIÈGE	ABBASSATI → COLPO: TRAPPOLA
+VUR → KAÇ kaydır: DÖNEN YUMRUK	Slide HIT → DODGE: SPINNING PUNCH	打 → 闪避 滑动：旋转拳	パンチ → 回避 スライド：回転パンチ	SCHLAG → AUSWEICHEN wischen: DREHSCHLAG	Desliza GOLPE → ESQUIVAR: PUÑETAZO GIRATORIO	Deslize BATER → ESQUIVAR: SOCO GIRATÓRIO	УДАР → УКЛОН: УДАР С РАЗВОРОТА	FRAPPE → ESQUIVE : COUP DE POING TOURNANT	COLPO → SCHIVA: PUGNO ROTANTE
+TEKME → ZIPLA kaydır: havada DÖNEN TEKME	Slide KICK → JUMP: AIR SPIN KICK	踢腿 → 跳 滑动：空中旋踢	キック → ジャンプ スライド：空中回し蹴り	TRITT → SPRING wischen: LUFT-DREHTRITT	Desliza PATADA → SALTAR: PATADA GIRATORIA AÉREA	Deslize CHUTE → PULAR: CHUTE GIRATÓRIO AÉREO	УДАР НОГОЙ → ПРЫЖОК: ВЕРТУШКА В ВОЗДУХЕ	COUP DE PIED → SAUTER : COUP DE PIED TOURNANT AÉRIEN	CALCIO → SALTA: CALCIO ROTANTE IN ARIA
+EĞİL → VUR kaydır: TUZAK  ·  VUR → KAÇ kaydır: DÖNEN YUMRUK	Slide DUCK → HIT: TRAP  ·  HIT → DODGE: SPINNING PUNCH	蹲下 → 打：陷阱  ·  打 → 闪避：旋转拳	しゃがむ → パンチ：罠  ·  パンチ → 回避：回転パンチ	DUCKEN → SCHLAG: FALLE  ·  SCHLAG → AUSWEICHEN: DREHSCHLAG	AGACHAR → GOLPE: TRAMPA  ·  GOLPE → ESQUIVAR: PUÑETAZO GIRATORIO	ABAIXAR → BATER: ARMADILHA  ·  BATER → ESQUIVAR: SOCO GIRATÓRIO	ПРИСЕСТЬ → УДАР: ЛОВУШКА  ·  УДАР → УКЛОН: УДАР С РАЗВОРОТА	SE BAISSER → FRAPPE : PIÈGE  ·  FRAPPE → ESQUIVE : COUP TOURNANT	ABBASSATI → COLPO: TRAPPOLA  ·  COLPO → SCHIVA: PUGNO ROTANTE
+YORULDU!	EXHAUSTED!	累垮了！	バテた！	ERSCHÖPFT!	¡AGOTADO!	EXAUSTO!	ВЫДОХСЯ!	ÉPUISÉ !	SFINITO!
+TEKME → ZIPLA kaydır: DÖNEN TEKME	Slide KICK → JUMP: SPINNING KICK	踢腿 → 跳 滑动：旋风腿	キック → ジャンプ スライド：回し蹴り	TRITT → SPRING wischen: DREHKICK	Desliza PATADA → SALTAR: PATADA GIRATORIA	Deslize CHUTE → PULAR: CHUTE GIRATÓRIO	УДАР НОГОЙ → ПРЫЖОК: ВЕРТУШКА	COUP DE PIED → SAUTER : COUP DE PIED RETOURNÉ	CALCIO → SALTA: CALCIO ROTANTE
+VUR ile TEKME arası kaydır: KOMBO	Slide between HIT and KICK: COMBO	在打和踢腿之间滑动：连击	パンチとキックの間をスライド：コンボ	Zwischen SCHLAG und TRITT wischen: KOMBO	Desliza entre GOLPE y PATADA: COMBO	Deslize entre BATER e CHUTE: COMBO	Проведи между УДАРОМ и УДАРОМ НОГОЙ: КОМБО	Glisse entre FRAPPE et COUP DE PIED : COMBO	Scorri tra COLPO e CALCIO: COMBO
+Çok vuran yorulur: soluklan	Hit too much and you tire: catch your breath	打太多会累：喘口气	打ちすぎるとバテる：息を整えよう	Wer zu viel schlägt, ermüdet: verschnaufen	Quien golpea mucho se cansa: respira	Quem bate demais cansa: respire	Кто много бьёт, устаёт: отдышись	Trop frapper fatigue : reprends ton souffle	Chi colpisce troppo si stanca: riprendi fiato
+VUR → TEKME kaydır: KOMBO YUMRUK	Slide HIT → KICK: PUNCH COMBO	打 → 踢腿 滑动：连环拳	パンチ → キック スライド：パンチコンボ	SCHLAG → TRITT wischen: SCHLAG-KOMBO	Desliza GOLPE → PATADA: COMBO DE PUÑOS	Deslize BATER → CHUTE: COMBO DE SOCOS	УДАР → УДАР НОГОЙ: КОМБО РУКАМИ	FRAPPE → COUP DE PIED : COMBO DE POINGS	COLPO → CALCIO: COMBO DI PUGNI
+TEKME → VUR kaydır: KOMBO TEKME	Slide KICK → HIT: KICK COMBO	踢腿 → 打 滑动：连环踢	キック → パンチ スライド：キックコンボ	TRITT → SCHLAG wischen: KICK-KOMBO	Desliza PATADA → GOLPE: COMBO DE PATADAS	Deslize CHUTE → BATER: COMBO DE CHUTES	УДАР НОГОЙ → УДАР: КОМБО НОГАМИ	COUP DE PIED → FRAPPE : COMBO DE COUPS DE PIED	CALCIO → COLPO: COMBO DI CALCI
+Dönen tekme (yerdekine de)	Spin kick (hits downed foes too)	旋风腿（也能打倒地的人）	回し蹴り（ダウン中にも当たる）	Drehkick (trifft auch am Boden)	Patada giratoria (también al caído)	Chute giratório (acerta quem está no chão)	Вертушка (бьёт и лежачего)	Coup de pied tournant (touche aussi au sol)	Calcio rotante (colpisce anche a terra)
+VUR'dan TEKME'ye kaydır	Slide HIT → KICK	从打滑到踢腿	パンチ→キックへスライド	SCHLAG → TRITT wischen	Desliza GOLPE → PATADA	Deslize BATER → CHUTE	Проведи УДАР → УДАР НОГОЙ	Glisse FRAPPE → COUP DE PIED	Scorri COLPO → CALCIO
+TEKME'den VUR'a kaydır	Slide KICK → HIT	从踢腿滑到打	キック→パンチへスライド	TRITT → SCHLAG wischen	Desliza PATADA → GOLPE	Deslize CHUTE → BATER	Проведи УДАР НОГОЙ → УДАР	Glisse COUP DE PIED → FRAPPE	Scorri CALCIO → COLPO
+Parmağını VUR'dan TEKME'ye kaydır	Slide your finger from HIT to KICK	手指从打滑到踢腿	パンチからキックへ指をスライド	Wische vom SCHLAG zum TRITT	Desliza el dedo de GOLPE a PATADA	Deslize o dedo de BATER para CHUTE	Проведи пальцем от УДАРА к УДАРУ НОГОЙ	Glisse le doigt de FRAPPE à COUP DE PIED	Scorri il dito da COLPO a CALCIO
+Parmağını TEKME'den VUR'a kaydır	Slide your finger from KICK to HIT	手指从踢腿滑到打	キックからパンチへ指をスライド	Wische vom TRITT zum SCHLAG	Desliza el dedo de PATADA a GOLPE	Deslize o dedo de CHUTE para BATER	Проведи пальцем от УДАРА НОГОЙ к УДАРУ	Glisse le doigt de COUP DE PIED à FRAPPE	Scorri il dito da CALCIO a COLPO
+Parmağını TEKME'den ZIPLA'ya kaydır: yerdekine de vurur	Slide your finger from KICK to JUMP: hits downed foes too	手指从踢腿滑到跳：也能打倒地的人	キックからジャンプへ指をスライド：ダウン中にも当たる	Wische vom TRITT zum SPRING: trifft auch am Boden	Desliza el dedo de PATADA a SALTAR: también golpea al caído	Deslize o dedo de CHUTE para PULAR: acerta quem está no chão	Проведи пальцем от УДАРА НОГОЙ к ПРЫЖКУ: бьёт и лежачего	Glisse le doigt de COUP DE PIED à SAUTER : touche aussi au sol	Scorri il dito da CALCIO a SALTA: colpisce anche a terra
+YUMRUK-TEKME	PUNCH-KICK	拳脚连击	パンチ→キック	SCHLAG-TRITT	PUÑO-PATADA	SOCO-CHUTE	РУКА-НОГА	POING-PIED	PUGNO-CALCIO
+YUMRUK-TEKME:	PUNCH-KICK:	拳脚连击：	パンチ→キック：	SCHLAG-TRITT:	PUÑO-PATADA:	SOCO-CHUTE:	РУКА-НОГА:	POING-PIED :	PUGNO-CALCIO:
+TEKME-YUMRUK	KICK-PUNCH	脚拳连击	キック→パンチ	TRITT-SCHLAG	PATADA-PUÑO	CHUTE-SOCO	НОГА-РУКА	PIED-POING	CALCIO-PUGNO
+TEKME-YUMRUK:	KICK-PUNCH:	脚拳连击：	キック→パンチ：	TRITT-SCHLAG:	PATADA-PUÑO:	CHUTE-SOCO:	НОГА-РУКА:	PIED-POING :	CALCIO-PUGNO:
+VUR → TEKME kaydır: YUMRUK-TEKME	Slide HIT → KICK: PUNCH-KICK	打 → 踢腿 滑动：拳脚连击	パンチ → キック スライド：パンチ→キック	SCHLAG → TRITT wischen: SCHLAG-TRITT	Desliza GOLPE → PATADA: PUÑO-PATADA	Deslize BATER → CHUTE: SOCO-CHUTE	УДАР → УДАР НОГОЙ: РУКА-НОГА	FRAPPE → COUP DE PIED : POING-PIED	COLPO → CALCIO: PUGNO-CALCIO
+TEKME → VUR kaydır: TEKME-YUMRUK	Slide KICK → HIT: KICK-PUNCH	踢腿 → 打 滑动：脚拳连击	キック → パンチ スライド：キック→パンチ	TRITT → SCHLAG wischen: TRITT-SCHLAG	Desliza PATADA → GOLPE: PATADA-PUÑO	Deslize CHUTE → BATER: CHUTE-SOCO	УДАР НОГОЙ → УДАР: НОГА-РУКА	COUP DE PIED → FRAPPE : PIED-POING	CALCIO → COLPO: CALCIO-PUGNO
+Yumruk-tekme kombosu:	Punch-kick combo:	拳脚连击：	パンチ→キックコンボ：	Schlag-Tritt-Kombo:	Combo puño-patada:	Combo soco-chute:	Комбо рука-нога:	Combo poing-pied :	Combo pugno-calcio:
+Yumruk-tekme kombosu	Punch-kick combo	拳脚连击	パンチ→キックコンボ	Schlag-Tritt-Kombo	Combo puño-patada	Combo soco-chute	Комбо рука-нога	Combo poing-pied	Combo pugno-calcio
+Tekme-yumruk kombosu:	Kick-punch combo:	脚拳连击：	キック→パンチコンボ：	Tritt-Schlag-Kombo:	Combo patada-puño:	Combo chute-soco:	Комбо нога-рука:	Combo pied-poing :	Combo calcio-pugno:
+Tekme-yumruk kombosu	Kick-punch combo	脚拳连击	キック→パンチコンボ	Tritt-Schlag-Kombo	Combo patada-puño	Combo chute-soco	Комбо нога-рука	Combo pied-poing	Combo calcio-pugno
+çift yumruk bitirişi	double punch finisher	双拳终结	ダブルパンチフィニッシュ	Doppelschlag-Finisher	remate de doble puño	finalização de soco duplo	добивание двойным ударом	final en double coup de poing	finale con doppio pugno
+uçuran aparkat bitirişi	launching uppercut finisher	上勾拳击飞终结	打ち上げアッパーフィニッシュ	Aufwärtshaken-Finisher	remate de gancho que lanza	finalização de gancho que lança	добивание апперкотом в воздух	final en uppercut volant	finale con montante che lancia
+YUMRUK!	PUNCH!	拳！	パンチ！	SCHLAG!	¡PUÑO!	SOCO!	УДАР!	POING !	PUGNO!
+TEKME!	KICK!	踢！	キック！	TRITT!	¡PATADA!	CHUTE!	ПИНОК!	PIED !	CALCIO!
+AÇIK VERDİ!	WIDE OPEN!	露出破绽！	スキあり！	OFFEN!	¡AL DESCUBIERTO!	DESPROTEGIDO!	РАСКРЫЛСЯ!	À DÉCOUVERT !	SCOPERTO!
+SERSEMLET	STUN THEM	打晕对手	スタンさせる	BETÄUBEN	ATÚRDELO	ATORDOE	ОГЛУШИ	ÉTOURDIS-LE	STORDISCILO
+Rakibe art arda 3 kez vur: yıldızlar görür, yere düşer	Hit the opponent 3 times in a row: they see stars and fall	连续打对手 3 次：他会眼冒金星倒地	相手に3回連続で当てよう：星が回って倒れる	Triff den Gegner 3-mal hintereinander: Er sieht Sterne und fällt	Golpea al rival 3 veces seguidas: verá estrellas y caerá	Acerte o rival 3 vezes seguidas: ele vê estrelas e cai	Ударь соперника 3 раза подряд: у него звёзды, и он падает	Frappe l'adversaire 3 fois de suite : il voit des étoiles et tombe	Colpisci l'avversario 3 volte di fila: vede le stelle e cade
+A'ya art arda 3 kez bas	Press A 3 times in a row	连按 A 3 次	A を3回連続で押す	Drücke 3-mal hintereinander A	Pulsa A 3 veces seguidas	Aperte A 3 vezes seguidas	Нажми A 3 раза подряд	Appuie 3 fois de suite sur A	Premi A 3 volte di fila
+KORUN, SONRA VUR	BLOCK, THEN PUNCH	先防守，再出手	ガードして反撃	BLOCKEN, DANN SCHLAGEN	BLOQUEA Y LUEGO GOLPEA	DEFENDA E DEPOIS BATA	БЛОК, ПОТОМ УДАР	BLOQUE, PUIS FRAPPE	PARA, POI COLPISCI
+Rakip kombo yaparken geri çek. Açık verince hemen VUR	Pull back while the opponent combos. When they're wide open, HIT right away	对手连击时向后拉。他露出破绽时立刻打	相手のコンボ中はスティックを引く。スキができたらすぐパンチ	Zieh zurück, während der Gegner kombiniert. Ist er offen, sofort SCHLAG	Tira hacia atrás durante el combo del rival. Cuando quede al descubierto, GOLPEA ya	Puxe para trás durante o combo do rival. Quando ele ficar desprotegido, BATA na hora	Отводи стик назад во время комбо соперника. Раскрылся — сразу УДАР	Tire en arrière pendant le combo adverse. Dès qu'il est à découvert, FRAPPE	Tira indietro durante la combo avversaria. Quando è scoperto, COLPISCI subito
+Kombo gelirken Shift, sonra A	Shift as the combo comes, then A	连击来时按 Shift，然后按 A	コンボが来たら Shift、そのあと A	Shift beim Kombo, dann A	Shift cuando llegue el combo, luego A	Shift quando vier o combo, depois A	Shift во время комбо, потом A	Shift pendant le combo, puis A	Shift durante la combo, poi A
+YORUL, SOLUKLAN	GET TIRED, CATCH YOUR BREATH	累了就喘口气	バテたら息を整える	ERMÜDEN, DURCHATMEN	CÁNSATE Y RESPIRA	CANSE E RESPIRE	УСТАНЬ И ОТДЫШИСЬ	FATIGUE, PUIS RESPIRE	STANCATI, POI RIPRENDI FIATO
+Durmadan vur: yorulunca kolların düşer. Biraz bekle, nefeslen	Keep hitting: when you're tired your arms drop. Wait a bit and catch your breath	不停地打：累了手臂会垂下。稍等一下，喘口气	打ち続けよう：バテると腕が下がる。少し待って息を整えよう	Schlag immer weiter: Wenn du müde bist, sinken deine Arme. Warte kurz und atme durch	Golpea sin parar: al cansarte bajas los brazos. Espera un poco y respira	Bata sem parar: cansado, seus braços caem. Espere um pouco e respire	Бей без остановки: устанешь — руки опустятся. Подожди и отдышись	Frappe sans arrêt : fatigué, tes bras tombent. Attends un peu et respire	Colpisci senza sosta: quando sei stanco abbassi le braccia. Aspetta e riprendi fiato
+A'ya durmadan bas, sonra bekle	Keep pressing A, then wait	不停按 A，然后等待	A を連打して、そのあと待つ	Drück immer wieder A, dann warte	Pulsa A sin parar y luego espera	Aperte A sem parar e depois espere	Жми A без остановки, потом подожди	Appuie sans arrêt sur A, puis attends	Premi A senza sosta, poi aspetta
+Komboyu gardla karşıla: rakip açık verir, hemen vur	Block a combo: the opponent is left wide open, hit right away	挡住连击：对手露出破绽，立刻出手	コンボをガード：相手にスキができる、すぐ反撃	Blocke eine Kombo: Der Gegner ist offen, schlag sofort zu	Bloquea un combo: el rival queda al descubierto, golpea ya	Bloqueie um combo: o rival fica desprotegido, bata na hora	Заблокируй комбо: соперник раскрыт, бей сразу	Bloque un combo : l'adversaire est à découvert, frappe tout de suite	Para una combo: l'avversario resta scoperto, colpisci subito
+DÖNER	SPIN	旋拳	回転拳	DREHER	GIRO	GIRO	РАЗВОРОТ	TOURNANT	GIRO
+TOPAÇ	TWISTER	陀螺	コマ	KREISEL	PEONZA	PIÃO	ЮЛА	TOUPIE	TROTTOLA
+Tut	Grab	抓	つかみ	Griff	Agarre	Agarrão	Захват	Prise	Presa
+Tut:	Grab:	抓：	つかみ：	Griff:	Agarre:	Agarrão:	Захват:	Prise :	Presa:
+ÖZEL'e dokun	Tap SPECIAL	点击 特殊	スペシャルをタップ	Tippe auf SPEZIAL	Toca ESPECIAL	Toque em ESPECIAL	Нажми ОСОБЫЙ	Touche SPÉCIAL	Tocca SPECIALE
+ÖZEL'den ZIPLA'ya kaydır	Slide from SPECIAL to JUMP	从 特殊 滑到 跳	スペシャルからジャンプへスライド	Wische von SPEZIAL zu SPRING	Desliza de ESPECIAL a SALTAR	Deslize de ESPECIAL para PULAR	Проведи от ОСОБОГО к ПРЫЖКУ	Glisse de SPÉCIAL à SAUT	Scorri da SPECIALE a SALTA
+Parmağını ÖZEL'den ZIPLA'ya kaydır	Slide your finger from SPECIAL to JUMP	手指从 特殊 滑到 跳	スペシャルからジャンプへ指をスライド	Wische vom SPEZIAL zum SPRING	Desliza el dedo de ESPECIAL a SALTAR	Deslize o dedo de ESPECIAL para PULAR	Проведи пальцем от ОСОБОГО к ПРЫЖКУ	Glisse ton doigt de SPÉCIAL à SAUT	Scorri il dito da SPECIALE a SALTA
+ÖZEL'e dokun: TUT	Tap SPECIAL: GRAB	点击 特殊：抓	スペシャルをタップ：つかみ	Tippe SPEZIAL: GRIFF	Toca ESPECIAL: AGARRE	Toque ESPECIAL: AGARRÃO	Нажми ОСОБЫЙ: ЗАХВАТ	Touche SPÉCIAL : PRISE	Tocca SPECIALE: PRESA
+ÖZEL → ZIPLA kaydır: ATIŞ	Slide SPECIAL → JUMP: THROW	特殊 → 跳 滑动：投掷	スペシャル → ジャンプ スライド：投げ	SPEZIAL → SPRING wischen: WURF	Desliza ESPECIAL → SALTAR: LANZAR	Deslize ESPECIAL → PULAR: ARREMESSO	ОСОБЫЙ → ПРЫЖОК: БРОСОК	Glisse SPÉCIAL → SAUT : LANCER	Scorri SPECIALE → SALTA: LANCIO
+Parmağını YUMRUK'tan KAÇ'a kaydır	Slide your finger from PUNCH to DODGE	手指从 拳 滑到 闪避	パンチから回避へ指をスライド	Wische vom SCHLAG zum AUSWEICHEN	Desliza el dedo de PUÑO a ESQUIVAR	Deslize o dedo de SOCO para ESQUIVAR	Проведи пальцем от УДАРА к УКЛОНУ	Glisse le doigt de POING à ESQUIVE	Scorri il dito da PUGNO a SCHIVA
+Parmağını YUMRUK'tan TEKME'ye kaydır	Slide your finger from PUNCH to KICK	手指从 拳 滑到 踢腿	パンチからキックへ指をスライド	Wische vom SCHLAG zum TRITT	Desliza el dedo de PUÑO a PATADA	Deslize o dedo de SOCO para CHUTE	Проведи пальцем от УДАРА к УДАРУ НОГОЙ	Glisse le doigt de POING à COUP DE PIED	Scorri il dito da PUGNO a CALCIO
+Parmağını TEKME'den YUMRUK'a kaydır	Slide your finger from KICK to PUNCH	手指从 踢腿 滑到 拳	キックからパンチへ指をスライド	Wische vom TRITT zum SCHLAG	Desliza el dedo de PATADA a PUÑO	Deslize o dedo de CHUTE para SOCO	Проведи пальцем от УДАРА НОГОЙ к УДАРУ	Glisse le doigt de COUP DE PIED à POING	Scorri il dito da CALCIO a PUGNO
+Rakip kombo yaparken geri çek. Açık verince hemen YUMRUK at	Pull back while the opponent combos. When they're wide open, PUNCH right away	对手连击时向后拉。他露出破绽时立刻出拳	相手のコンボ中はスティックを引く。スキができたらすぐパンチ	Zieh zurück, während der Gegner kombiniert. Ist er offen, sofort SCHLAG	Tira hacia atrás durante el combo del rival. Cuando quede al descubierto, PUÑO ya	Puxe para trás durante o combo do rival. Quando ele ficar desprotegido, SOCO na hora	Отводи стик назад во время комбо соперника. Раскрылся — сразу УДАР	Tire en arrière pendant le combo adverse. Dès qu'il est à découvert, POING	Tira indietro durante la combo avversaria. Quando è scoperto, PUGNO subito
+Parmağını EĞİL'den YUMRUK'a kaydır: ayağının dibine kurar	Slide your finger from DUCK to PUNCH: sets it at your feet	手指从 蹲下 滑到 拳：在脚下布置	しゃがむからパンチへ指をスライド：足元に設置	Wische von DUCKEN zu SCHLAG: landet vor deinen Füßen	Desliza de AGACHAR a PUÑO: se coloca a tus pies	Deslize de ABAIXAR para SOCO: fica aos seus pés	Проведи от ПРИСЕСТЬ к УДАРУ: ставится у ног	Glisse de SE BAISSER à POING : posé à tes pieds	Scorri da ABBASSATI a PUGNO: si piazza ai tuoi piedi
+YUMRUK ile TEKME'ye aynı anda bas: yakalar, yere yatırır	Press PUNCH and KICK together: grabs and pins them down	同时按 拳 和 踢腿：抓住并按倒	パンチとキックを同時に押す：つかんで倒す	Drück SCHLAG und TRITT gleichzeitig: packt und drückt zu Boden	Pulsa PUÑO y PATADA a la vez: agarra y tumba	Aperte SOCO e CHUTE juntos: agarra e derruba	Нажми УДАР и УДАР НОГОЙ вместе: хватает и валит	Appuie sur POING et COUP DE PIED ensemble : saisit et plaque au sol	Premi PUGNO e CALCIO insieme: afferra e atterra
+Rakibe yakınken küçük ÖZEL düğmesine dokun	Tap the small SPECIAL button when close to the rival	靠近对手时点击小 特殊 按钮	相手の近くで小さなスペシャルボタンをタップ	Tippe nah am Gegner auf den kleinen SPEZIAL-Knopf	Toca el botón pequeño ESPECIAL cerca del rival	Toque no botão pequeno ESPECIAL perto do rival	Рядом с соперником нажми маленькую кнопку ОСОБЫЙ	Touche le petit bouton SPÉCIAL près de l'adversaire	Tocca il pulsante piccolo SPECIALE vicino al rivale
+Küçük ATIŞ düğmesine dokun	Tap the small SHOT button	点击小 射击 按钮	小さなショットボタンをタップ	Tippe auf den kleinen SCHUSS-Knopf	Toca el botón pequeño DISPARO	Toque no botão pequeno TIRO	Нажми маленькую кнопку ВЫСТРЕЛ	Touche le petit bouton TIR	Tocca il pulsante piccolo TIRO
+YUMRUK → TEKME kaydır: YUMRUK-TEKME	Slide PUNCH → KICK: PUNCH-KICK	拳 → 踢腿 滑动：拳脚连击	パンチ → キック スライド：パンチ→キック	SCHLAG → TRITT wischen: SCHLAG-TRITT	Desliza PUÑO → PATADA: PUÑO-PATADA	Deslize SOCO → CHUTE: SOCO-CHUTE	УДАР → УДАР НОГОЙ: РУКА-НОГА	POING → COUP DE PIED : POING-PIED	PUGNO → CALCIO: PUGNO-CALCIO
+TEKME → YUMRUK kaydır: TEKME-YUMRUK	Slide KICK → PUNCH: KICK-PUNCH	踢腿 → 拳 滑动：脚拳连击	キック → パンチ スライド：キック→パンチ	TRITT → SCHLAG wischen: TRITT-SCHLAG	Desliza PATADA → PUÑO: PATADA-PUÑO	Deslize CHUTE → SOCO: CHUTE-SOCO	УДАР НОГОЙ → УДАР: НОГА-РУКА	COUP DE PIED → POING : PIED-POING	CALCIO → PUGNO: CALCIO-PUGNO
+EĞİL → YUMRUK kaydır: TUZAK	Slide DUCK → PUNCH: TRAP	蹲下 → 拳 滑动：陷阱	しゃがむ → パンチ スライド：罠	DUCKEN → SCHLAG wischen: FALLE	Desliza AGACHAR → PUÑO: TRAMPA	Deslize ABAIXAR → SOCO: ARMADILHA	ПРИСЕСТЬ → УДАР: ЛОВУШКА	SE BAISSER → POING : PIÈGE	ABBASSATI → PUGNO: TRAPPOLA
+YUMRUK → KAÇ kaydır: DÖNEN YUMRUK	Slide PUNCH → DODGE: SPINNING PUNCH	拳 → 闪避 滑动：旋转拳	パンチ → 回避 スライド：回転パンチ	SCHLAG → AUSWEICHEN wischen: DREHSCHLAG	Desliza PUÑO → ESQUIVAR: PUÑO GIRATORIO	Deslize SOCO → ESQUIVAR: SOCO GIRATÓRIO	УДАР → УКЛОН: УДАР С РАЗВОРОТА	POING → ESQUIVE : POING TOURNANT	PUGNO → SCHIVA: PUGNO ROTANTE
+YUMRUK + TEKME aynı anda: TUTMA	PUNCH + KICK together: GRAB	拳 + 踢腿 同时：抓取	パンチ + キック 同時：つかみ	SCHLAG + TRITT gleichzeitig: GRIFF	PUÑO + PATADA a la vez: AGARRE	SOCO + CHUTE juntos: AGARRÃO	УДАР + УДАР НОГОЙ вместе: ЗАХВАТ	POING + COUP DE PIED ensemble : PRISE	PUGNO + CALCIO insieme: PRESA
+Küçük düğmeler: ÖZEL TUTUŞ ve ATIŞ	Small buttons: SPECIAL GRAB and SHOT	小按钮：特殊擒拿 和 射击	小さなボタン：特殊つかみとショット	Kleine Knöpfe: SPEZIALGRIFF und SCHUSS	Botones pequeños: AGARRE ESPECIAL y DISPARO	Botões pequenos: AGARRÃO ESPECIAL e TIRO	Маленькие кнопки: ОСОБЫЙ ЗАХВАТ и ВЫСТРЕЛ	Petits boutons : PRISE SPÉCIALE et TIR	Pulsanti piccoli: PRESA SPECIALE e TIRO
+YUMRUK'tan KAÇ'a kaydır	Slide PUNCH → DODGE	从 拳 滑到 闪避	パンチ→回避へスライド	SCHLAG → AUSWEICHEN wischen	Desliza PUÑO → ESQUIVAR	Deslize SOCO → ESQUIVAR	Проведи УДАР → УКЛОН	Glisse POING → ESQUIVE	Scorri PUGNO → SCHIVA
+YUMRUK'tan TEKME'ye kaydır	Slide PUNCH → KICK	从 拳 滑到 踢腿	パンチ→キックへスライド	SCHLAG → TRITT wischen	Desliza PUÑO → PATADA	Deslize SOCO → CHUTE	Проведи УДАР → УДАР НОГОЙ	Glisse POING → COUP DE PIED	Scorri PUGNO → CALCIO
+TEKME'den YUMRUK'a kaydır	Slide KICK → PUNCH	从 踢腿 滑到 拳	キック→パンチへスライド	TRITT → SCHLAG wischen	Desliza PATADA → PUÑO	Deslize CHUTE → SOCO	Проведи УДАР НОГОЙ → УДАР	Glisse COUP DE PIED → POING	Scorri CALCIO → PUGNO
+EĞİL'den YUMRUK'a kaydır	Slide DUCK → PUNCH	从 蹲下 滑到 拳	しゃがむ→パンチへスライド	DUCKEN → SCHLAG wischen	Desliza AGACHAR → PUÑO	Deslize ABAIXAR → SOCO	Проведи ПРИСЕСТЬ → УДАР	Glisse SE BAISSER → POING	Scorri ABBASSATI → PUGNO
+Tutma: yakala, yere yatır	Grab: catch and pin down	抓取：抓住并按倒	つかみ：つかんで倒す	Griff: packen und zu Boden drücken	Agarre: atrapa y tumba	Agarrão: pega e derruba	Захват: поймай и повали	Prise : saisir et plaquer	Presa: afferra e atterra
+YUMRUK + TEKME aynı anda	PUNCH + KICK together	拳 + 踢腿 同时	パンチ + キック 同時	SCHLAG + TRITT gleichzeitig	PUÑO + PATADA a la vez	SOCO + CHUTE juntos	УДАР + УДАР НОГОЙ вместе	POING + COUP DE PIED ensemble	PUGNO + CALCIO insieme
+Özel tutuş	Special grab	特殊擒拿	特殊つかみ	Spezialgriff	Agarre especial	Agarrão especial	Особый захват	Prise spéciale	Presa speciale
+Küçük ÖZEL düğmesi	Small SPECIAL button	小 特殊 按钮	小さなスペシャルボタン	Kleiner SPEZIAL-Knopf	Botón pequeño ESPECIAL	Botão pequeno ESPECIAL	Маленькая кнопка ОСОБЫЙ	Petit bouton SPÉCIAL	Pulsante piccolo SPECIALE
+Küçük ATIŞ düğmesi	Small SHOT button	小 射击 按钮	小さなショットボタン	Kleiner SCHUSS-Knopf	Botón pequeño DISPARO	Botão pequeno TIRO	Маленькая кнопка ВЫСТРЕЛ	Petit bouton TIR	Pulsante piccolo TIRO
+Başparmağınla YUMRUK ile TEKME'nin tam arasına bas: yakalar, yere yatırır	Press with your thumb right between PUNCH and KICK: grabs and pins them down	用拇指按在 拳 和 踢腿 正中间：抓住并按倒	親指でパンチとキックのちょうど間を押す：つかんで倒す	Drück mit dem Daumen genau zwischen SCHLAG und TRITT: packt und drückt zu Boden	Pulsa con el pulgar justo entre PUÑO y PATADA: agarra y tumba	Aperte com o polegar bem entre SOCO e CHUTE: agarra e derruba	Нажми большим пальцем точно между УДАРОМ и УДАРОМ НОГОЙ: хватает и валит	Appuie du pouce pile entre POING et COUP DE PIED : saisit et plaque au sol	Premi col pollice proprio tra PUGNO e CALCIO: afferra e atterra
+YUMRUK ile TEKME'nin arasına bas	Press between PUNCH and KICK	按在 拳 和 踢腿 之间	パンチとキックの間を押す	Zwischen SCHLAG und TRITT drücken	Pulsa entre PUÑO y PATADA	Aperte entre SOCO e CHUTE	Нажми между УДАРОМ и УДАРОМ НОГОЙ	Appuie entre POING et COUP DE PIED	Premi tra PUGNO e CALCIO
+YUMRUK ile TEKME arasına bas: TUTMA	Press between PUNCH and KICK: GRAB	按在 拳 和 踢腿 之间：抓取	パンチとキックの間を押す：つかみ	Zwischen SCHLAG und TRITT drücken: GRIFF	Pulsa entre PUÑO y PATADA: AGARRE	Aperte entre SOCO e CHUTE: AGARRÃO	Нажми между УДАРОМ и УДАРОМ НОГОЙ: ЗАХВАТ	Appuie entre POING et COUP DE PIED : PRISE	Premi tra PUGNO e CALCIO: PRESA
+Rakibin dibine kadar yürü, YUMRUK'a bas: yakalar, yere yatırır	Walk right up to the rival and press PUNCH: grabs and pins them down	走到对手身边，按 拳：抓住并按倒	相手の目の前まで歩いてパンチ：つかんで倒す	Geh direkt an den Gegner heran und drück SCHLAG: packt und drückt zu Boden	Camina hasta pegarte al rival y pulsa PUÑO: agarra y tumba	Ande até colar no rival e aperte SOCO: agarra e derruba	Подойди вплотную к сопернику и нажми УДАР: хватает и валит	Avance tout contre l'adversaire et appuie sur POING : saisit et plaque au sol	Avvicinati fino a toccare il rivale e premi PUGNO: afferra e atterra
+Rakibin dibinde A	A right next to the rival	贴近对手时按 A	相手の目の前で A	A direkt am Gegner	A pegado al rival	A colado no rival	A вплотную к сопернику	A tout contre l'adversaire	A attaccato al rivale
+Rakibin dibindeyken YUMRUK	PUNCH right next to the rival	贴近对手时 拳	相手の目の前でパンチ	SCHLAG direkt am Gegner	PUÑO pegado al rival	SOCO colado no rival	УДАР вплотную к сопернику	POING tout contre l'adversaire	PUGNO attaccato al rivale
+Dibindeyken A	A when right next to them	贴近时按 A	目の前で A	A direkt dran	A pegado	A colado	A вплотную	A tout contre	A attaccato
+Rakibin dibinde YUMRUK: TUTMA	PUNCH right next to the rival: GRAB	贴近对手 拳：抓取	相手の目の前でパンチ：つかみ	SCHLAG direkt am Gegner: GRIFF	PUÑO pegado al rival: AGARRE	SOCO colado no rival: AGARRÃO	УДАР вплотную: ЗАХВАТ	POING tout contre l'adversaire : PRISE	PUGNO attaccato al rivale: PRESA
